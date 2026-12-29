@@ -1,0 +1,18 @@
+{
+  "scenes": 4,
+  "rounds": 6,
+  "per_group": 4,
+  "same": 1,
+  "cross": 2,
+  "lifetime": 16,
+  "noise": 1,
+  "expand": 0.8,
+  "group_probability": 0.35,
+  "profiles": {
+    "quiet": {"C": [0.65, 0.30, 0.05], "R": [0.55, 0.30, 0.15]},
+    "active": {"C": [0.25, 0.55, 0.20], "R": [0.15, 0.25, 0.60]}
+  },
+  "seed_until": null,
+  "founders_until": null,
+  "replies_until": null
+}

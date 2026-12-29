@@ -1,0 +1,174 @@
+{
+  "seed": 7294311,
+  "stop": 10,
+  "defaults": {
+    "N": 8,
+    "route": "pool",
+    "degree": "fixed",
+    "profile": "fresh",
+    "q": 0.125,
+    "same_keep": 1,
+    "group": 0.35,
+    "rule": "quiet",
+    "transfer": 0.15,
+    "base_R": 1
+  },
+  "levels": [
+    [
+      "base",
+      1024,
+      {}
+    ],
+    [
+      "q01",
+      1024,
+      {
+        "q": 0.01
+      }
+    ],
+    [
+      "q02",
+      1024,
+      {
+        "q": 0.02
+      }
+    ],
+    [
+      "q05",
+      1024,
+      {
+        "q": 0.05
+      }
+    ],
+    [
+      "prefer",
+      1024,
+      {
+        "same_keep": 0.25
+      }
+    ],
+    [
+      "later0",
+      1024,
+      {
+        "group": 0
+      }
+    ],
+    [
+      "low",
+      1024,
+      {
+        "q": 0.02,
+        "same_keep": 0.25,
+        "group": 0
+      }
+    ],
+    [
+      "lessR",
+      1024,
+      {
+        "base_R": 0.5
+      }
+    ],
+    [
+      "fixed",
+      1024,
+      {
+        "route": "fixed"
+      }
+    ],
+    [
+      "tree",
+      256,
+      {
+        "route": "tree"
+      }
+    ],
+    [
+      "q00",
+      80,
+      {
+        "q": 0
+      }
+    ],
+    [
+      "off",
+      80,
+      {
+        "transfer": 0
+      }
+    ],
+    [
+      "half",
+      256,
+      {
+        "transfer": 0.075
+      }
+    ],
+    [
+      "stable",
+      256,
+      {
+        "profile": "stable"
+      }
+    ],
+    [
+      "talk",
+      256,
+      {
+        "rule": "talk"
+      }
+    ],
+    [
+      "pool20",
+      192,
+      {
+        "N": 20,
+        "degree": "all"
+      }
+    ],
+    [
+      "deg20",
+      192,
+      {
+        "N": 20,
+        "route": "fixed"
+      }
+    ],
+    [
+      "den20",
+      192,
+      {
+        "N": 20,
+        "route": "fixed",
+        "degree": "density"
+      }
+    ]
+  ],
+  "follow": [
+    [
+      "qlessX",
+      512,
+      {
+        "q": 0.02,
+        "same_keep": 0.25
+      }
+    ],
+    [
+      "qlessG",
+      512,
+      {
+        "q": 0.02,
+        "group": 0
+      }
+    ],
+    [
+      "xlessG",
+      512,
+      {
+        "same_keep": 0.25,
+        "group": 0
+      }
+    ]
+  ]
+}

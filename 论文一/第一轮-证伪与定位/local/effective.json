@@ -1,0 +1,164 @@
+{
+ "qlessX": {
+  "options": {
+   "N": 8,
+   "route": "pool",
+   "degree": "fixed",
+   "profile": "fresh",
+   "q": 0.02,
+   "same_keep": 0.25,
+   "group": 0.35,
+   "rule": "quiet",
+   "transfer": 0.15,
+   "base_R": 1
+  },
+  "config": {
+   "scenes": 512,
+   "rounds": 10,
+   "per_group": 4,
+   "same": 1,
+   "cross": 2,
+   "lifetime": 16,
+   "noise": 1,
+   "expand": 0.8,
+   "group_probability": 0.35,
+   "profiles": {
+    "quiet": {
+     "C": [
+      0.65,
+      0.34199999999999997,
+      0.008
+     ],
+     "R": [
+      0.55,
+      0.3,
+      0.15
+     ]
+    },
+    "active": {
+     "C": [
+      0.25,
+      0.7180000000000001,
+      0.032
+     ],
+     "R": [
+      0.15,
+      0.25,
+      0.6
+     ]
+    }
+   },
+   "seed_until": 8,
+   "founders_until": 0,
+   "replies_until": null
+  }
+ },
+ "qlessG": {
+  "options": {
+   "N": 8,
+   "route": "pool",
+   "degree": "fixed",
+   "profile": "fresh",
+   "q": 0.02,
+   "same_keep": 1,
+   "group": 0,
+   "rule": "quiet",
+   "transfer": 0.15,
+   "base_R": 1
+  },
+  "config": {
+   "scenes": 512,
+   "rounds": 10,
+   "per_group": 4,
+   "same": 1,
+   "cross": 2,
+   "lifetime": 16,
+   "noise": 1,
+   "expand": 0.8,
+   "group_probability": 0,
+   "profiles": {
+    "quiet": {
+     "C": [
+      0.65,
+      0.34199999999999997,
+      0.008
+     ],
+     "R": [
+      0.55,
+      0.3,
+      0.15
+     ]
+    },
+    "active": {
+     "C": [
+      0.25,
+      0.7180000000000001,
+      0.032
+     ],
+     "R": [
+      0.15,
+      0.25,
+      0.6
+     ]
+    }
+   },
+   "seed_until": 8,
+   "founders_until": 0,
+   "replies_until": null
+  }
+ },
+ "xlessG": {
+  "options": {
+   "N": 8,
+   "route": "pool",
+   "degree": "fixed",
+   "profile": "fresh",
+   "q": 0.125,
+   "same_keep": 0.25,
+   "group": 0,
+   "rule": "quiet",
+   "transfer": 0.15,
+   "base_R": 1
+  },
+  "config": {
+   "scenes": 512,
+   "rounds": 10,
+   "per_group": 4,
+   "same": 1,
+   "cross": 2,
+   "lifetime": 16,
+   "noise": 1,
+   "expand": 0.8,
+   "group_probability": 0,
+   "profiles": {
+    "quiet": {
+     "C": [
+      0.65,
+      0.3,
+      0.05
+     ],
+     "R": [
+      0.55,
+      0.3,
+      0.15
+     ]
+    },
+    "active": {
+     "C": [
+      0.25,
+      0.55,
+      0.2
+     ],
+     "R": [
+      0.15,
+      0.25,
+      0.6
+     ]
+    }
+   },
+   "seed_until": 8,
+   "founders_until": 0,
+   "replies_until": null
+  }
+ }
+}

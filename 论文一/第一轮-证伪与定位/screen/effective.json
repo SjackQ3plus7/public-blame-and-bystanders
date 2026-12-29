@@ -1,0 +1,974 @@
+{
+ "base": {
+  "options": {
+   "N": 8,
+   "route": "pool",
+   "degree": "fixed",
+   "profile": "fresh",
+   "q": 0.125,
+   "same_keep": 1,
+   "group": 0.35,
+   "rule": "quiet",
+   "transfer": 0.15,
+   "base_R": 1
+  },
+  "config": {
+   "scenes": 1024,
+   "rounds": 10,
+   "per_group": 4,
+   "same": 1,
+   "cross": 2,
+   "lifetime": 16,
+   "noise": 1,
+   "expand": 0.8,
+   "group_probability": 0.35,
+   "profiles": {
+    "quiet": {
+     "C": [
+      0.65,
+      0.3,
+      0.05
+     ],
+     "R": [
+      0.55,
+      0.3,
+      0.15
+     ]
+    },
+    "active": {
+     "C": [
+      0.25,
+      0.55,
+      0.2
+     ],
+     "R": [
+      0.15,
+      0.25,
+      0.6
+     ]
+    }
+   },
+   "seed_until": 8,
+   "founders_until": 0,
+   "replies_until": null
+  }
+ },
+ "q01": {
+  "options": {
+   "N": 8,
+   "route": "pool",
+   "degree": "fixed",
+   "profile": "fresh",
+   "q": 0.01,
+   "same_keep": 1,
+   "group": 0.35,
+   "rule": "quiet",
+   "transfer": 0.15,
+   "base_R": 1
+  },
+  "config": {
+   "scenes": 1024,
+   "rounds": 10,
+   "per_group": 4,
+   "same": 1,
+   "cross": 2,
+   "lifetime": 16,
+   "noise": 1,
+   "expand": 0.8,
+   "group_probability": 0.35,
+   "profiles": {
+    "quiet": {
+     "C": [
+      0.65,
+      0.346,
+      0.004
+     ],
+     "R": [
+      0.55,
+      0.3,
+      0.15
+     ]
+    },
+    "active": {
+     "C": [
+      0.25,
+      0.7340000000000001,
+      0.016
+     ],
+     "R": [
+      0.15,
+      0.25,
+      0.6
+     ]
+    }
+   },
+   "seed_until": 8,
+   "founders_until": 0,
+   "replies_until": null
+  }
+ },
+ "q02": {
+  "options": {
+   "N": 8,
+   "route": "pool",
+   "degree": "fixed",
+   "profile": "fresh",
+   "q": 0.02,
+   "same_keep": 1,
+   "group": 0.35,
+   "rule": "quiet",
+   "transfer": 0.15,
+   "base_R": 1
+  },
+  "config": {
+   "scenes": 1024,
+   "rounds": 10,
+   "per_group": 4,
+   "same": 1,
+   "cross": 2,
+   "lifetime": 16,
+   "noise": 1,
+   "expand": 0.8,
+   "group_probability": 0.35,
+   "profiles": {
+    "quiet": {
+     "C": [
+      0.65,
+      0.34199999999999997,
+      0.008
+     ],
+     "R": [
+      0.55,
+      0.3,
+      0.15
+     ]
+    },
+    "active": {
+     "C": [
+      0.25,
+      0.7180000000000001,
+      0.032
+     ],
+     "R": [
+      0.15,
+      0.25,
+      0.6
+     ]
+    }
+   },
+   "seed_until": 8,
+   "founders_until": 0,
+   "replies_until": null
+  }
+ },
+ "q05": {
+  "options": {
+   "N": 8,
+   "route": "pool",
+   "degree": "fixed",
+   "profile": "fresh",
+   "q": 0.05,
+   "same_keep": 1,
+   "group": 0.35,
+   "rule": "quiet",
+   "transfer": 0.15,
+   "base_R": 1
+  },
+  "config": {
+   "scenes": 1024,
+   "rounds": 10,
+   "per_group": 4,
+   "same": 1,
+   "cross": 2,
+   "lifetime": 16,
+   "noise": 1,
+   "expand": 0.8,
+   "group_probability": 0.35,
+   "profiles": {
+    "quiet": {
+     "C": [
+      0.65,
+      0.32999999999999996,
+      0.020000000000000004
+     ],
+     "R": [
+      0.55,
+      0.3,
+      0.15
+     ]
+    },
+    "active": {
+     "C": [
+      0.25,
+      0.67,
+      0.08000000000000002
+     ],
+     "R": [
+      0.15,
+      0.25,
+      0.6
+     ]
+    }
+   },
+   "seed_until": 8,
+   "founders_until": 0,
+   "replies_until": null
+  }
+ },
+ "prefer": {
+  "options": {
+   "N": 8,
+   "route": "pool",
+   "degree": "fixed",
+   "profile": "fresh",
+   "q": 0.125,
+   "same_keep": 0.25,
+   "group": 0.35,
+   "rule": "quiet",
+   "transfer": 0.15,
+   "base_R": 1
+  },
+  "config": {
+   "scenes": 1024,
+   "rounds": 10,
+   "per_group": 4,
+   "same": 1,
+   "cross": 2,
+   "lifetime": 16,
+   "noise": 1,
+   "expand": 0.8,
+   "group_probability": 0.35,
+   "profiles": {
+    "quiet": {
+     "C": [
+      0.65,
+      0.3,
+      0.05
+     ],
+     "R": [
+      0.55,
+      0.3,
+      0.15
+     ]
+    },
+    "active": {
+     "C": [
+      0.25,
+      0.55,
+      0.2
+     ],
+     "R": [
+      0.15,
+      0.25,
+      0.6
+     ]
+    }
+   },
+   "seed_until": 8,
+   "founders_until": 0,
+   "replies_until": null
+  }
+ },
+ "later0": {
+  "options": {
+   "N": 8,
+   "route": "pool",
+   "degree": "fixed",
+   "profile": "fresh",
+   "q": 0.125,
+   "same_keep": 1,
+   "group": 0,
+   "rule": "quiet",
+   "transfer": 0.15,
+   "base_R": 1
+  },
+  "config": {
+   "scenes": 1024,
+   "rounds": 10,
+   "per_group": 4,
+   "same": 1,
+   "cross": 2,
+   "lifetime": 16,
+   "noise": 1,
+   "expand": 0.8,
+   "group_probability": 0,
+   "profiles": {
+    "quiet": {
+     "C": [
+      0.65,
+      0.3,
+      0.05
+     ],
+     "R": [
+      0.55,
+      0.3,
+      0.15
+     ]
+    },
+    "active": {
+     "C": [
+      0.25,
+      0.55,
+      0.2
+     ],
+     "R": [
+      0.15,
+      0.25,
+      0.6
+     ]
+    }
+   },
+   "seed_until": 8,
+   "founders_until": 0,
+   "replies_until": null
+  }
+ },
+ "low": {
+  "options": {
+   "N": 8,
+   "route": "pool",
+   "degree": "fixed",
+   "profile": "fresh",
+   "q": 0.02,
+   "same_keep": 0.25,
+   "group": 0,
+   "rule": "quiet",
+   "transfer": 0.15,
+   "base_R": 1
+  },
+  "config": {
+   "scenes": 1024,
+   "rounds": 10,
+   "per_group": 4,
+   "same": 1,
+   "cross": 2,
+   "lifetime": 16,
+   "noise": 1,
+   "expand": 0.8,
+   "group_probability": 0,
+   "profiles": {
+    "quiet": {
+     "C": [
+      0.65,
+      0.34199999999999997,
+      0.008
+     ],
+     "R": [
+      0.55,
+      0.3,
+      0.15
+     ]
+    },
+    "active": {
+     "C": [
+      0.25,
+      0.7180000000000001,
+      0.032
+     ],
+     "R": [
+      0.15,
+      0.25,
+      0.6
+     ]
+    }
+   },
+   "seed_until": 8,
+   "founders_until": 0,
+   "replies_until": null
+  }
+ },
+ "lessR": {
+  "options": {
+   "N": 8,
+   "route": "pool",
+   "degree": "fixed",
+   "profile": "fresh",
+   "q": 0.125,
+   "same_keep": 1,
+   "group": 0.35,
+   "rule": "quiet",
+   "transfer": 0.15,
+   "base_R": 0.5
+  },
+  "config": {
+   "scenes": 1024,
+   "rounds": 10,
+   "per_group": 4,
+   "same": 1,
+   "cross": 2,
+   "lifetime": 16,
+   "noise": 1,
+   "expand": 0.8,
+   "group_probability": 0.35,
+   "profiles": {
+    "quiet": {
+     "C": [
+      0.65,
+      0.3,
+      0.05
+     ],
+     "R": [
+      0.55,
+      0.375,
+      0.075
+     ]
+    },
+    "active": {
+     "C": [
+      0.25,
+      0.55,
+      0.2
+     ],
+     "R": [
+      0.15,
+      0.55,
+      0.3
+     ]
+    }
+   },
+   "seed_until": 8,
+   "founders_until": 0,
+   "replies_until": null
+  }
+ },
+ "fixed": {
+  "options": {
+   "N": 8,
+   "route": "fixed",
+   "degree": "fixed",
+   "profile": "fresh",
+   "q": 0.125,
+   "same_keep": 1,
+   "group": 0.35,
+   "rule": "quiet",
+   "transfer": 0.15,
+   "base_R": 1
+  },
+  "config": {
+   "scenes": 1024,
+   "rounds": 10,
+   "per_group": 4,
+   "same": 1,
+   "cross": 2,
+   "lifetime": 16,
+   "noise": 1,
+   "expand": 0.8,
+   "group_probability": 0.35,
+   "profiles": {
+    "quiet": {
+     "C": [
+      0.65,
+      0.3,
+      0.05
+     ],
+     "R": [
+      0.55,
+      0.3,
+      0.15
+     ]
+    },
+    "active": {
+     "C": [
+      0.25,
+      0.55,
+      0.2
+     ],
+     "R": [
+      0.15,
+      0.25,
+      0.6
+     ]
+    }
+   },
+   "seed_until": 8,
+   "founders_until": 0,
+   "replies_until": null
+  }
+ },
+ "tree": {
+  "options": {
+   "N": 8,
+   "route": "tree",
+   "degree": "fixed",
+   "profile": "fresh",
+   "q": 0.125,
+   "same_keep": 1,
+   "group": 0.35,
+   "rule": "quiet",
+   "transfer": 0.15,
+   "base_R": 1
+  },
+  "config": {
+   "scenes": 256,
+   "rounds": 10,
+   "per_group": 4,
+   "same": 1,
+   "cross": 2,
+   "lifetime": 16,
+   "noise": 1,
+   "expand": 0.8,
+   "group_probability": 0.35,
+   "profiles": {
+    "quiet": {
+     "C": [
+      0.65,
+      0.3,
+      0.05
+     ],
+     "R": [
+      0.55,
+      0.3,
+      0.15
+     ]
+    },
+    "active": {
+     "C": [
+      0.25,
+      0.55,
+      0.2
+     ],
+     "R": [
+      0.15,
+      0.25,
+      0.6
+     ]
+    }
+   },
+   "seed_until": 8,
+   "founders_until": 0,
+   "replies_until": null
+  }
+ },
+ "q00": {
+  "options": {
+   "N": 8,
+   "route": "pool",
+   "degree": "fixed",
+   "profile": "fresh",
+   "q": 0,
+   "same_keep": 1,
+   "group": 0.35,
+   "rule": "quiet",
+   "transfer": 0.15,
+   "base_R": 1
+  },
+  "config": {
+   "scenes": 80,
+   "rounds": 10,
+   "per_group": 4,
+   "same": 1,
+   "cross": 2,
+   "lifetime": 16,
+   "noise": 1,
+   "expand": 0.8,
+   "group_probability": 0.35,
+   "profiles": {
+    "quiet": {
+     "C": [
+      0.65,
+      0.35,
+      0.0
+     ],
+     "R": [
+      0.55,
+      0.3,
+      0.15
+     ]
+    },
+    "active": {
+     "C": [
+      0.25,
+      0.75,
+      0.0
+     ],
+     "R": [
+      0.15,
+      0.25,
+      0.6
+     ]
+    }
+   },
+   "seed_until": 8,
+   "founders_until": 0,
+   "replies_until": null
+  }
+ },
+ "off": {
+  "options": {
+   "N": 8,
+   "route": "pool",
+   "degree": "fixed",
+   "profile": "fresh",
+   "q": 0.125,
+   "same_keep": 1,
+   "group": 0.35,
+   "rule": "quiet",
+   "transfer": 0,
+   "base_R": 1
+  },
+  "config": {
+   "scenes": 80,
+   "rounds": 10,
+   "per_group": 4,
+   "same": 1,
+   "cross": 2,
+   "lifetime": 16,
+   "noise": 1,
+   "expand": 0.8,
+   "group_probability": 0.35,
+   "profiles": {
+    "quiet": {
+     "C": [
+      0.65,
+      0.3,
+      0.05
+     ],
+     "R": [
+      0.55,
+      0.3,
+      0.15
+     ]
+    },
+    "active": {
+     "C": [
+      0.25,
+      0.55,
+      0.2
+     ],
+     "R": [
+      0.15,
+      0.25,
+      0.6
+     ]
+    }
+   },
+   "seed_until": 8,
+   "founders_until": 0,
+   "replies_until": null
+  }
+ },
+ "half": {
+  "options": {
+   "N": 8,
+   "route": "pool",
+   "degree": "fixed",
+   "profile": "fresh",
+   "q": 0.125,
+   "same_keep": 1,
+   "group": 0.35,
+   "rule": "quiet",
+   "transfer": 0.075,
+   "base_R": 1
+  },
+  "config": {
+   "scenes": 256,
+   "rounds": 10,
+   "per_group": 4,
+   "same": 1,
+   "cross": 2,
+   "lifetime": 16,
+   "noise": 1,
+   "expand": 0.8,
+   "group_probability": 0.35,
+   "profiles": {
+    "quiet": {
+     "C": [
+      0.65,
+      0.3,
+      0.05
+     ],
+     "R": [
+      0.55,
+      0.3,
+      0.15
+     ]
+    },
+    "active": {
+     "C": [
+      0.25,
+      0.55,
+      0.2
+     ],
+     "R": [
+      0.15,
+      0.25,
+      0.6
+     ]
+    }
+   },
+   "seed_until": 8,
+   "founders_until": 0,
+   "replies_until": null
+  }
+ },
+ "stable": {
+  "options": {
+   "N": 8,
+   "route": "pool",
+   "degree": "fixed",
+   "profile": "stable",
+   "q": 0.125,
+   "same_keep": 1,
+   "group": 0.35,
+   "rule": "quiet",
+   "transfer": 0.15,
+   "base_R": 1
+  },
+  "config": {
+   "scenes": 256,
+   "rounds": 10,
+   "per_group": 4,
+   "same": 1,
+   "cross": 2,
+   "lifetime": 16,
+   "noise": 1,
+   "expand": 0.8,
+   "group_probability": 0.35,
+   "profiles": {
+    "quiet": {
+     "C": [
+      0.65,
+      0.3,
+      0.05
+     ],
+     "R": [
+      0.55,
+      0.3,
+      0.15
+     ]
+    },
+    "active": {
+     "C": [
+      0.25,
+      0.55,
+      0.2
+     ],
+     "R": [
+      0.15,
+      0.25,
+      0.6
+     ]
+    }
+   },
+   "seed_until": 8,
+   "founders_until": 0,
+   "replies_until": null
+  }
+ },
+ "talk": {
+  "options": {
+   "N": 8,
+   "route": "pool",
+   "degree": "fixed",
+   "profile": "fresh",
+   "q": 0.125,
+   "same_keep": 1,
+   "group": 0.35,
+   "rule": "talk",
+   "transfer": 0.15,
+   "base_R": 1
+  },
+  "config": {
+   "scenes": 256,
+   "rounds": 10,
+   "per_group": 4,
+   "same": 1,
+   "cross": 2,
+   "lifetime": 16,
+   "noise": 1,
+   "expand": 0.8,
+   "group_probability": 0.35,
+   "profiles": {
+    "quiet": {
+     "C": [
+      0.65,
+      0.3,
+      0.05
+     ],
+     "R": [
+      0.55,
+      0.3,
+      0.15
+     ]
+    },
+    "active": {
+     "C": [
+      0.25,
+      0.55,
+      0.2
+     ],
+     "R": [
+      0.15,
+      0.25,
+      0.6
+     ]
+    }
+   },
+   "seed_until": 8,
+   "founders_until": 0,
+   "replies_until": null
+  }
+ },
+ "pool20": {
+  "options": {
+   "N": 20,
+   "route": "pool",
+   "degree": "all",
+   "profile": "fresh",
+   "q": 0.125,
+   "same_keep": 1,
+   "group": 0.35,
+   "rule": "quiet",
+   "transfer": 0.15,
+   "base_R": 1
+  },
+  "config": {
+   "scenes": 192,
+   "rounds": 10,
+   "per_group": 10,
+   "same": 1,
+   "cross": 2,
+   "lifetime": 40,
+   "noise": 1,
+   "expand": 0.8,
+   "group_probability": 0.35,
+   "profiles": {
+    "quiet": {
+     "C": [
+      0.65,
+      0.3,
+      0.05
+     ],
+     "R": [
+      0.55,
+      0.3,
+      0.15
+     ]
+    },
+    "active": {
+     "C": [
+      0.25,
+      0.55,
+      0.2
+     ],
+     "R": [
+      0.15,
+      0.25,
+      0.6
+     ]
+    }
+   },
+   "seed_until": 20,
+   "founders_until": 0,
+   "replies_until": null
+  }
+ },
+ "deg20": {
+  "options": {
+   "N": 20,
+   "route": "fixed",
+   "degree": "fixed",
+   "profile": "fresh",
+   "q": 0.125,
+   "same_keep": 1,
+   "group": 0.35,
+   "rule": "quiet",
+   "transfer": 0.15,
+   "base_R": 1
+  },
+  "config": {
+   "scenes": 192,
+   "rounds": 10,
+   "per_group": 10,
+   "same": 1,
+   "cross": 2,
+   "lifetime": 40,
+   "noise": 1,
+   "expand": 0.8,
+   "group_probability": 0.35,
+   "profiles": {
+    "quiet": {
+     "C": [
+      0.65,
+      0.3,
+      0.05
+     ],
+     "R": [
+      0.55,
+      0.3,
+      0.15
+     ]
+    },
+    "active": {
+     "C": [
+      0.25,
+      0.55,
+      0.2
+     ],
+     "R": [
+      0.15,
+      0.25,
+      0.6
+     ]
+    }
+   },
+   "seed_until": 20,
+   "founders_until": 0,
+   "replies_until": null
+  }
+ },
+ "den20": {
+  "options": {
+   "N": 20,
+   "route": "fixed",
+   "degree": "density",
+   "profile": "fresh",
+   "q": 0.125,
+   "same_keep": 1,
+   "group": 0.35,
+   "rule": "quiet",
+   "transfer": 0.15,
+   "base_R": 1
+  },
+  "config": {
+   "scenes": 192,
+   "rounds": 10,
+   "per_group": 10,
+   "same": 3,
+   "cross": 5,
+   "lifetime": 40,
+   "noise": 1,
+   "expand": 0.8,
+   "group_probability": 0.35,
+   "profiles": {
+    "quiet": {
+     "C": [
+      0.65,
+      0.3,
+      0.05
+     ],
+     "R": [
+      0.55,
+      0.3,
+      0.15
+     ]
+    },
+    "active": {
+     "C": [
+      0.25,
+      0.55,
+      0.2
+     ],
+     "R": [
+      0.15,
+      0.25,
+      0.6
+     ]
+    }
+   },
+   "seed_until": 20,
+   "founders_until": 0,
+   "replies_until": null
+  }
+ }
+}

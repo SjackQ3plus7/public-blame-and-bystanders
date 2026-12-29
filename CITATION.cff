@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the working paper and identify the version used."
+title: "How Does a Public Dispute Change When a Reply Blames an Entire Group? A Paired Simulation Study of Bystander Participation and Cross-Group Attack Sequences"
+authors:
+  - family-names: "Cody"
+version: "1.0"
+date-released: 2026-12-29
+repository-code: "https://github.com/SjackQ3plus7/public-blame-and-bystanders"
+url: "https://github.com/SjackQ3plus7/public-blame-and-bystanders/tree/v1.0"
+preferred-citation:
+  type: unpublished
+  title: "How Does a Public Dispute Change When a Reply Blames an Entire Group? A Paired Simulation Study of Bystander Participation and Cross-Group Attack Sequences"
+  authors:
+    - family-names: "Cody"
+  year: 2026
+  version: "1.0"
+  notes: "Working paper. Chinese original with an English translation."
+  url: "https://github.com/SjackQ3plus7/public-blame-and-bystanders/tree/v1.0"
