@@ -117,9 +117,9 @@ def check_paths(fixed, added):
 if __name__ == "__main__":
     if not __debug__ or sys.argv[1:] not in ([], ["--traces"]):
         raise SystemExit("Run without -O: python -B -X utf8 check_brief.py [--traces]")
-    # Require the v1.0 release manifest before invoking the original verifier.
+    # Require the v1.1 release manifest before invoking the original verifier.
     manifest = VERIFY.with_name("evidence.sha256").read_text(encoding="utf-8").splitlines()
-    assert len(manifest) == len({line.split("  ", 1)[1] for line in manifest}) == 51
+    assert len(manifest) == len({line.split("  ", 1)[1] for line in manifest}) == 85
     runpy.run_path(str(VERIFY), run_name="__main__")
     fixed, base = scenes()
     check_paths(fixed, check_counts(fixed, base))

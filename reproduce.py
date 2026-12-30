@@ -32,7 +32,9 @@ def main():
     assert totals == [4096, 29, 4, 11, 2, 1], totals
     print("Fixed network: 166 -> 181, strict: same 20 scenarios.")
     print("Four additional batches: 29 gains, 4 losses, 11/4096 qualifying paths.")
-    print("Exactly three ordinary replies: 1/4096. All checks passed.")
+    print("Exactly three ordinary replies: 1/4096.")
+    check(ROOT / "v1.1" / "reproduce.py")
+    print("All checks passed.")
 
 
 if __name__ == "__main__":

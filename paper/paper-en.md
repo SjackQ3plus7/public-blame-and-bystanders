@@ -1,22 +1,20 @@
 # How Does a Public Dispute Change When a Reply Blames an Entire Group?
 
-**A paired simulation study of bystander participation and cross-group attack sequences**
+**Bystander participation and attacks by authors from alternating groups in a paired simulation**
 
-Cody · Working paper v1.0 · 29 December 2026 · AI-assisted translation of the author-approved Chinese original · No human peer review
+Cody · Working paper v1.1 · 30 December 2026 · AI-assisted revision approved for release · No human peer review
 
 ## Abstract
 
-When someone responds to a public accusation by blaming the accuser’s entire group, do more bystanders join the attacks? Once the two original speakers stop posting, are attacks by bystanders from alternating groups also more likely to reach the second half of the exchange?
+When a public reply blames an entire group instead of one opponent, do more bystanders attack members of the other group? Once the original speakers stop posting and their posts expire, do attacks by authors from alternating groups more often reach the second half of the dispute?
 
-We simulated each dispute twice, changing only the scope of blame in the first response. We held visibility ties, the order of visits by the eight participants and the underlying random draws constant. The model assumes that readers are more likely to attack on a visit if they actually read an attack on themselves or their group. We counted how many of the six bystanders attacked. We also checked for three attacks posted after the opening posts expired, linked by what the authors read, alternating between groups and ending in the second half of the exchange.
+We simulated each eight-person dispute twice, holding visibility ties, visit order and random draws fixed. By assumption, reading an attack on oneself or one’s group raised the probability of attacking at that visit. A late sequence comprised three attacks after the opening posts expired, linked by actual reading, with authors alternating between groups and the third attack occurring in the second half. After comparing nine original settings, we tested three changes separately and together in 8,192 new scenarios. We blocked within-group attacks, fixed the probability of entering the dispute whenever posts were available, and kept ordinary replies visible while preventing readers from responding to them.
 
-We simulated 1,024 pairs of scenarios in each of nine settings. Group blame increased the mean number of bystanders who attacked by 0.078 to 0.192 per dispute. The approximate simultaneous 95% confidence intervals for all nine mean differences lay above zero. In the baseline setting where anyone could read anyone else’s posts, we found 128 person–scenario pairs in which a bystander read the opening response on the same visit under both conditions, remained silent under individual blame and attacked under group blame. In 98 of these pairs the bystander would have attacked later under individual blame. In the other 30 the bystander attacked only under group blame.
+With all three changes, group blame increased the mean number of bystanders attacking the other group by 0.179 per dispute in a fixed network and raised late sequence incidence by 0.781 percentage points. In a public pool the corresponding increases were 0.224 bystanders and 1.501 percentage points. In the pool, incidence fell from over 40% to about 11–12% under both openings. It fell further under individual blame, widening the gap by 0.989 percentage points relative to the original rules.
 
-Only in the fixed network did the increase in the incidence of late cross-group sequences survive adjustment for multiple comparisons. Incidence rose from 166/1,024 to 181/1,024, a difference of 1.465 percentage points (simultaneous 95% confidence interval, 0.127 to 3.090 percentage points). When we required three distinct authors who had each read an attack on themselves or their group, the same 20 scenarios qualified under both openings.
+We separately examined two earlier scenarios in which three ordinary replies intervened between an early attack and a late sequence. In a condition that hid all ordinary replies but retained shared draws, scenario 446, selected after inspecting the original results, still had a sequence with the same authors, timing and targets along a different reading path. Scenario 902 from a subsequent replication no longer had a late sequence.
 
-Of the 15 fixed-network scenarios that gained a late sequence, six led back to an ordinary reply on every branch traced through consecutive attacks. In five of those six, no bystander posted under individual blame. Conversely, of 63 scenarios in which an unbroken chain of attacks reached an early bystander attack under group blame, 54 already had a late sequence under individual blame. After this exploratory finding we specified criteria and simulated 4,096 further pairs with different seeds. In 11 pairs no bystander posted under individual blame, all late sequences under group blame began anew after an ordinary reply, and at least one path led back to a bystander who switched from silence to attack on reading the opening response.
-
-Participation changed in the same direction in all nine settings. Evidence for late sequences depended on the setting and the definition. Tracing consecutive attacks alone cannot tell us whether changing the opening changed the outcome of the dispute. Estimating the difference across all openings also requires retaining disputes in which no bystander replied.
+Both average increases persisted across the individual and combined changes under the assumed response to being targeted. Alternating authorship alone does not establish that each author was targeted. These simulations cannot identify retaliatory motives or predict the net effects of interventions on real platforms.
 
 **Keywords**  Public blame, intergroup conflict, bystander participation, observed reading, paired simulation
 
@@ -26,15 +24,17 @@ In a public discussion, A accuses B of shirking responsibility. B could reply, �
 
 A fellow member of A’s group starts out as a bystander. On reading the second response, that person becomes a target too. Suppose a bystander is more likely to attack when targeted. Widening the accusation could then provoke an immediate attack. Would the difference last through the entire dispute?
 
-Even if B had singled out A, the same bystander might have attacked a few rounds later. An immediate attack would change when the bystander first attacked, yet leave the final number of attackers unchanged. The earlier post would also enter other readers’ feeds. One person might see an attack that would never have been written. Another might miss a post they would otherwise have read.
+Suppose the same bystander would have attacked a few rounds later had B singled out A. That person would count once under either opening. Yet posting earlier could change who else attacks. One reader might see an attack that would never have been written. Another might miss a post they would otherwise have read.
 
 How much of the initial difference persists once A and B stop posting and their posts expire? Even if later authors attack in succession along a single reply path, a different opening might have produced another sequence of attacks. Conversely, an exchange that appears to have settled into ordinary conversation might never have started under the other opening.
 
-We examine two consequences of a public response for bystanders. First, does widening blame from one person to the entire group increase the number of bystanders who attack over the course of the dispute? Second, once the original speakers stop posting and the opening posts expire, do consecutive attacks by alternating groups of bystanders more often reach the second half?
+We ask whether widening blame draws more bystanders into attacking and whether attacks by authors from alternating groups more often reach the second half after the opening posts expire. The original study counted all bystanders who attacked, including those who attacked only their own group. To examine participation across group lines, the new study focuses on bystanders who attacked the other group at least once.
 
 Even disputes in which bystanders never speak matter for both questions. In scenario 446, selected after inspecting the simulations, bystanders wrote 24 posts under group blame. Under individual blame they wrote none. A sample restricted to discussions with bystander replies could preserve every one of the 24 posts while losing the entire comparison case.
 
 This example illustrates what selection can discard. To estimate the typical difference between openings, we simulate each dispute twice and compare outcomes across all scenarios. We then use individual and post records to check how many additional immediate attackers would have attacked later under the other opening, and whether tracing the surviving chains of attacks identifies the scenarios that gained a late sequence.
+
+Three features of the model might shape these contrasts. An attack on a fellow group member leaves another attack to read. An extra post increases the chance of reading the dispute. An ordinary reply can elicit another post. We vary these rules separately and jointly in fresh scenarios, comparing both how often a late sequence occurs under each opening and how far apart those rates are.
 
 ## 2  What observed attacks tell us about the opening
 
@@ -64,7 +64,7 @@ Bakshy et al. (2012) distinguished the source of an information cascade from the
 
 Bystanders respond after the opening reply. Conditioning on their participation may change the composition of the two samples (Montgomery et al., 2018). Observing posting under both openings also lets us distinguish scenarios in which bystanders post under both, just one or neither opening (Frangakis & Rubin, 2002). We can thus compare three sampling rules directly. We retain all openings, select disputes with bystander posts separately in each condition, or retain only pairs with bystander posts under both openings.
 
-These distinctions come together within a single dispute. A new post records an action and changes what later visitors may read. Given that dual role, what comparisons do we need to infer participation from posts, identify additional sequences from their origins or estimate the overall difference from discussions that received replies?
+Each post records an action and changes what the next visitor can read. We link each author to the post they read and to their own record under the alternative opening. This lets us distinguish earlier participation from new participation, identify disputes that gained a late sequence and locate those lost when sampling on replies.
 
 ## 3  Design and methods
 
@@ -72,11 +72,11 @@ Even if openings can be randomized, researchers usually observe each dispute und
 
 ### 3.1  Two openings for the same dispute
 
-Groups A and B each have four members. A0 opens by attacking B0 by name. B0 responds publicly. Under individual blame B0 singles out A0. Under group blame B0 accuses all of group A, including A0, A1, A2 and A3. Both replies are attacks subject to the same display rules. **The only intervention is to change whom B0’s reply blames.**
+Groups A and B each have four members. A0 opens by attacking B0 by name. B0 responds publicly. Under individual blame B0 singles out A0. Under group blame B0 accuses all of group A, including A0, A1, A2 and A3. Both replies are attacks subject to the same display rules. Within each pair, the only intervention is to change whom B0’s reply blames.
 
 A0 and B0 continue to visit and read but can no longer post. The other six participants are bystanders. Each of ten rounds puts the eight participants in random order and gives each one visit. Visit 7 means the seventh visit across all participants. It occurs in round one and is that participant’s first visit.
 
-The simulations share participants, visibility ties, visit order and underlying random draws. The same person uses the same action draw at the same visit. Posts written at the same time share their corresponding random ranking draws even when their content differs. Once an earlier visitor posts differently, later visitors may read different content. **Shared draws let us compare individuals while allowing discussions to diverge after the first change of action.** This coupling determines how we classify an earlier attack or an attack under only one opening.
+The simulations share participants, visibility ties, visit order and underlying random draws. The same person uses the same action draw at the same visit. Posts written at the same time share their corresponding random ranking draws even when their content differs. Once an earlier visitor posts differently, later visitors may read different content. Shared draws let us compare individuals while allowing discussions to diverge after the first change of action. This coupling determines how we classify an earlier attack or an attack under only one opening.
 
 ### 3.2  What bystanders can read
 
@@ -112,9 +112,9 @@ The immediate increase in a targeted reader’s attack probability is an input. 
 
 ### 3.4  Two primary outcomes and supplementary criteria
 
-**Count participants once.** We include all six bystanders, even those who never read or wrote a dispute post. Anyone who attacks at least once counts, including those who attack their own group. Ten attacks by one person still count as one attacker. Across disputes, one bystander in one scenario contributes one person–scenario record. Each main setting yields 1,024 × 6 = 6,144 such records paired across openings.
+**Participation.** All six bystanders enter the analysis, including those who never speak or never read a dispute post. The original study counts anyone who attacks at least once, including within-group attacks. Ten attacks by one person still count as one attacker. One bystander in one scenario contributes one person–scenario record. Each of the nine primary settings in the original validation batch yields 1,024 × 6 = 6,144 records paired across openings. Section 3.6 defines the separate count of outgroup attackers in the new sample.
 
-**Count late sequences by scenario.** All three attacks must occur after visit 8. The second author must have read the first attack and the third author the second. Authors’ groups must alternate A–B–A or B–A–B. The first and third authors may be the same person. We count a scenario as having a late cross-group sequence if at least one such triple ends at visits 41–80.
+**Count late sequences by scenario.** All three attacks must occur after visit 8. The second author must have read the first attack and the third author the second. Authors’ groups must alternate A–B–A or B–A–B. The first and third authors may be the same person. We count a scenario as having a late sequence if at least one such triple ends at visits 41–80. The alternation concerns authorship. An attack can target a member of the author’s own group.
 
 Why start at visit 41? Direct replies to the opening posts can appear as late as visit 8 and remain readable through visit 24. Replies to those posts can appear as late as visit 24 and remain readable through visit 40. By visit 41 the opening posts and the first two generations of replies have all expired.
 
@@ -122,7 +122,7 @@ A stricter criterion requires three distinct authors. Each must have just read a
 
 **Trace origins through actual reading.** Starting from the first attack in a triple, we follow the posts that successive authors read, working backward. An unbroken series of attacks reaching a bystander attack in visits 1–8 is a continuing chain. If we encounter an ordinary reply first, we classify the sequence as a restart. A restart marks a break in attacks on that branch alone. Attacks may continue elsewhere. A dispute may contain only continuing chains, only restarts, both origins or no late sequence.
 
-### 3.5  Planned comparisons and follow-up checks
+### 3.5  Planned comparisons and follow-up checks in the original study
 
 Two early simulation batches informed the questions. We then fixed the primary outcomes, sample sizes, comparison methods and stopping rules and ran the original validation batch with seed 7294311. The seed determines the batch’s random draws. A seed and scenario number identify a reproducible scenario within a setting.
 
@@ -131,6 +131,26 @@ The formal comparisons cover the fixed network and eight public-pool settings, e
 Before running the validation batch we also defined strict sequences, origins, first-attack timing and direct changes in action for descriptive and sensitivity analyses. The nine main settings yielded 9,216 pairs and supplementary settings another 1,760, totaling 10,976. Three local comparisons triggered by prespecified conditions added 512 pairs each, or 1,536 pairs. Settings share scenario numbers. The combined 12,512 pairs therefore cannot be treated as that many independent disputes.
 
 After seeing the original results, we examined sequence authors, changes in origin and the consequences of selecting scenarios by posting status. To check whether one reading path would recur with different random draws, we specified further criteria and used four new seeds in the same fixed-network setting, with 1,024 pairs per batch. We report those batches separately from the original 18 comparisons. Appendix Table C lists the original validation settings and local comparisons.
+
+### 3.6  Testing three rules in a new sample
+
+After the original comparisons, we wrote a separate protocol addressing three challenges to the model. We had already examined the original validation batch and the path checks in Section 6. The new comparisons form a separate family. We recorded the protocol locally before generating the new trajectories. There was no public preregistration.
+
+**Allow only outgroup attacks.** All conditions in the new sample retained the same behavioral assumption. Reading an attack directed at oneself or one’s group shifted 15 percentage points of probability from silence to attack. Only then did the model determine whether that attack could be posted. The original rules allowed attacks on a fellow group member or on the entire group. Excluding such attacks from the count would still leave them available to other readers. We therefore blocked them before posting. The main intervention substituted silence. A supplementary condition preserved the post as an ordinary reply. Neither redirected the attack toward the other group.
+
+**Decide first whether to read the dispute.** With k eligible posts for a particular reader at a visit, the original probability of reading the dispute is k/(k+1). The marginal increase from one more post is 1/[(k+1)(k+2)]. Under the new rule, visitors still read unrelated content if nothing is available. Otherwise a fixed probability determines whether they enter the dispute. If they do, they read the highest-ranked eligible post. We averaged k/(k+1) across all bystander visits with eligible posts under individual blame in the original validation batch. This gave 59.92% in the fixed network and 80.25% in the public pool. Both openings reuse the rank draw for the unrelated item at each visit. Additional conditions set entry to 50% or 75%. Calibration preserves a conditional average. Entry can rise with one post and fall with many. Total exposure remains free to change. Visits stay scheduled throughout, with no permanent exit.
+
+**Visible replies with no response.** Ordinary replies keep their ranking draws and remain available for 16 visits. A visitor who enters the dispute and reads an ordinary reply stays silent and cannot read a second post on that visit. We call this the read-only condition. In a hidden condition the reply is recorded but never shown. In a conversation-only condition the reader may stay silent or write another ordinary reply. Every draw that would have produced an attack produces an ordinary reply instead, preserving the immediate probability of posting. A final condition shortens availability from 16 visits to one with no other change. Ordinary replies carry no semantic label.
+
+**Sample and pairing.** We used seeds 7294316–7294323, with scenario numbers 0–1023 for each. Every scenario served in the fixed network and the public pool. Combining three binary changes gave eight settings, plus the six supplementary settings above. The 14 settings in each of two environments yielded 229,376 paired observations based on 8,192 independent scenario keys. All conditions sharing a key used common draws. Separate checks of scenarios 446 and 902 are excluded from these samples.
+
+**Outcomes.** Blocking within-group attacks directly removes one form of participation counted in the original study. To compare the same behavior across conditions, we now count bystanders who attack a member of the other group or that group as a whole at least once. Table D retains the count of all attackers. The other primary outcome remains the occurrence of a late sequence defined by alternating authorship.
+
+Within each scenario we subtract the outcome under individual blame from that under group blame. This is the opening contrast. To estimate how much a rule change alters that contrast, we subtract the contrast under the original rules from the contrast under the changed rules for the same scenario.
+
+In each environment and for each outcome, we estimate five opening contrasts under the original rules, each single change and all three changes together. We also compare the four modified contrasts with the original, giving 36 intervals in all. We divide the sample standard deviation of the scenario-level differences by the square root of 8,192 and use the standard normal 1 − 0.05/72 quantile of approximately 3.197 for approximate simultaneous 95% intervals. The protocol limits comparisons with fewer than 30 nonzero contributions to descriptive reporting. The minimum observed count was 35, where the normal approximation calls for particular caution. Intervals condition on calibrated entry probabilities and omit calibration uncertainty. The original binary tests and intervals retain their earlier method. We report the two families separately.
+
+Before generating new data, we matched all visits and posts in 4,096 original histories across the two environments and separately checked scenario 902. A separate program then reconstructed outcomes from actual authors, targets and read posts across all 458,752 new histories. We rechecked every eligible set and rank in every 128th scenario within each seed and in all pairs discordant on either the broad or strict sequence measure.
 
 **Table 2. What each comparison can establish**
 
@@ -142,10 +162,11 @@ After seeing the original results, we examined sequence authors, changes in orig
 | Post hoc inspection of pairs | Which scenarios does selection by origin or posting miss? | What independent effect does a particular reply have? |
 | Four further batches under written criteria | Does a specified reading path recur under different draws? | Does it recur under different behavioral rules? |
 | Supplementary parameter and size comparisons | Which rankings reverse under the tested changes? | Which parameters best fit real platforms? |
+| 36 comparisons in the new sample | Does the opening contrast persist, and how much does it change? | What happens if bystanders leave or the platform makes group accusations less visible? |
 
-*The additional batches remain separate from the 18 primary comparisons. Counts of scenarios meeting the path criteria and the net change in scenarios with a sequence are calculated separately.*
+*For participation, the original set of 18 comparisons counts all bystanders who attack. The new set of 36 counts those who attack the other group at least once. We adjust for multiplicity separately within each set of comparisons. Four additional batches used to check reading paths are reported separately. Counts of matching paths and net gains in scenarios with a sequence are distinct.*
 
-## 4  Paired results for participation and late sequences
+## 4  Participation and late sequences in the original validation batch
 
 ### 4.1  Participation rose in all nine settings. Only the fixed network showed an adjusted increase in late sequences
 
@@ -190,13 +211,13 @@ The 81 who attacked only under group blame wrote 160 attacks, including 79 repea
 | Never attacked under either | 978 | 3,403 |
 | Total | 6,144 | 6,144 |
 
-*Six bystanders per scenario, paired by scenario number, person, visit order and random draws. We compare timing only among those who attack under both openings. “Only” refers to the 80 visits observed. The two cumulative counts alone cannot recover these categories (Section 8.3).*
+*Six bystanders per scenario, paired by scenario number, person, visit order and random draws. We compare timing only among those who attack under both openings. “Only” refers to the 80 visits observed. The two cumulative counts alone cannot recover these categories (Section 9.3).*
 
 Some bystanders read the opening response on the same visit in both simulations and switched from silence under individual blame to attack under group blame. Of 128 such records in the public pool, 98 would also have attacked later under individual blame. Only 30 never attacked under individual blame. Counting each immediate switch as an additional attacker over the whole dispute would include 98 cases of earlier action.
 
 The ordering reversed in the fixed network. Of 95 such switches from silence to attack, 28 would have attacked later under individual blame and 67 attacked only under group blame. Even with the same immediate action rule, the result over the full window depends on the opportunities available under the other opening.
 
-The aggregate ranking in the public pool also differed across subsets. Removing the 128 direct switches left 37 earlier first attacks under group blame and 51 attacks confined to group blame. This decomposition conditions on behavior after the opening. New posts change both available content and the chances that other posts are read. We cannot attribute all remaining differences to indirect transmission.
+The ordering reverses once we set those 128 person–scenario records aside in the public pool. In 37 of the remaining records the bystander attacked earlier under group blame. In 51 the bystander attacked only under group blame. This grouping depends on behavior after the opening. Additional posts change both what is available and which other posts get read, so we cannot attribute all remaining changes to indirect transmission.
 
 ### 4.3  Who produced the sequences gained in 15 fixed-network scenarios?
 
@@ -218,7 +239,7 @@ How often did a third author enter a sequence? Seven scenarios had only two-pers
 
 B3 belongs to group B and A1 to group A. Each read an attack on the opposite group. The third author, B1, shares a group with B3, but A1 named only B3. Authors alternated B–A–B. None of the three readings triggered the adjustment for being targeted.
 
-Applying the strict criterion to all 1,024 fixed-network pairs identified the same 20 scenarios under both openings, with none unique to either. Scenarios with a late sequence but no strict sequence rose from 146 to 161. **The observed increase occurred only under the broader definition.**
+Applying the strict criterion to all 1,024 fixed-network pairs identified the same 20 scenarios under both openings, with none unique to either. Scenarios with a late sequence but no strict sequence rose from 146 to 161. The observed increase occurred only under the broader definition.
 
 ## 5  Can tracing attacks identify which scenarios gained a sequence?
 
@@ -240,7 +261,7 @@ We can trace the origin of a sequence through the posts its authors read. To tel
 
 In the first row of Table 6, 15 scenarios had no sequence under individual blame but did under group blame. Nine had only continuing chains and six only restarts. In the latter six, tracing any late sequence backward through consecutive attacks led first to an ordinary reply.
 
-The bottom row shows 63 scenarios with continuing chains under group blame, 59 with only continuing chains and four with both origins. **Of those 63, 54 already had a sequence under individual blame.** Using the presence of a continuing chain to identify a gain would correctly identify just nine of the 63 and miss six gains elsewhere. We compare whether any sequence occurred in a dispute. Different people may have produced different sequences under the two openings.
+Under group blame, 63 scenarios had a chain of attacks traceable to the early period, 59 with continuing chains alone and four with both origins. Using those 63 to identify gains would include 54 scenarios that already had a sequence under individual blame, find only nine gains and miss six others. The comparison concerns whether any late sequence occurred. Its authors and path can differ across openings.
 
 One scenario retained a sequence but changed its mix of origins. Scenario 509 had only restarts under individual blame and gained a continuing chain under group blame, moving into “both.” The number with a continuing chain thus rose from 53 to 63, a net increase of ten, of which only nine went from no sequence to a sequence. The restart-only count rose from 113 to 118, a net increase of five despite six newly positive scenarios with only restarts.
 
@@ -331,7 +352,7 @@ Five scenarios in the original validation batch met the three conditions. Only s
 
 Across the four additional batches, 29 scenarios had a sequence only under group blame and four only under individual blame, a net gain of 25. Eleven of the 29 met all three conditions, or 11/4,096 (0.27%) of all additional pairs. In just two, at least three ordinary replies immediately followed the switch, four replies in one case and three in the other. Only one of the four new seeds produced the exact three-reply arrangement.
 
-In the last batch, for example, seven scenarios had a sequence only under group blame and four of the seven met the path criteria. Four other scenarios had a sequence only under individual blame. The batch thus gained just three scenarios with sequences on balance. Path counts and net gains measure different quantities.
+In the last batch, for example, seven scenarios had a sequence only under group blame and four of the seven met the path criteria. Four other scenarios had a sequence only under individual blame. The batch thus gained just three scenarios with sequences on balance. The number of scenarios meeting the path criteria can therefore exceed the net gain for the batch.
 
 ### 6.3  Two reading paths, post by post
 
@@ -353,9 +374,9 @@ The four-reply case was scenario 1013 under seed 7294312. The exact three-reply 
 
 In scenario 902, A2 read the opening response at visit 8. A2 remained silent under individual blame, attacked B0 under group blame and later wrote the second ordinary reply on this path. A2 read B1’s post from visit 16 at the last visit when it was still available.
 
-At visit 48, A1 read A3’s ordinary reply and attacked A3. B2 then attacked all of group A and A1 attacked all of group B. Those three attacks formed a late sequence. The three ordinary replies occupy the same positions in both scenarios, though the authors and targets differ (Section 8.4).
+At visit 48, A1 read A3’s ordinary reply and attacked A3. B2 then attacked all of group A and A1 attacked all of group B. Those three attacks formed a late sequence. The three ordinary replies occupy the same positions in both scenarios, though the authors and targets differ (Section 9.4).
 
-A path meeting all three criteria occurred in each new batch. We observed the exact three-reply arrangement just once in 4,096 pairs (0.024%). The check establishes recurrence within this model. It cannot estimate the contribution of ordinary replies to the overall gain in sequences.
+All four new seeds produced paths meeting the three criteria. Scenario 902 also reproduced the run of exactly three ordinary replies seen in scenario 446, the only such case in 4,096 pairs (0.024%). A second occurrence establishes that the pattern can recur under different draws. Its frequency and its response to rule changes are separate questions.
 
 ## 7  Which findings depend on the behavioral assumptions?
 
@@ -363,7 +384,7 @@ A path meeting all three criteria occurred in each new batch. We observed the ex
 
 Readers in the model can attack after reading an ordinary reply. Setting that probability to zero closes the only route by which attacks can resume after an ordinary reply. The absence of restarts then follows by construction.
 
-If such attacks remain possible but become less likely, do earlier attacks still outnumber attacks confined to group blame? What happens to restarts and continuing chains? Table 11 compares four public-pool settings. The probability removed from attack goes to ordinary replies, leaving silence unchanged. These comparisons cover the public pool as a whole. We did not re-estimate how often the two specific fixed-network paths occur under changed parameters.
+If attacks after ordinary replies remain possible but become less likely, do more bystanders still attack earlier under group blame than attack only under that opening? How often do attacks restart, and how often do they follow an unbroken chain? Table 11 compares four settings in the public pool. We transferred the probability removed from attack to ordinary replies, leaving silence unchanged. This comparison covers the whole pool. We did not re-estimate the frequency of the two selected fixed-network paths under these parameter changes.
 
 **Table 11. First-attack timing and sequence origins as the probability of attacking after an ordinary reply varies in the public pool**
 
@@ -376,7 +397,7 @@ If such attacks remain possible but become less likely, do earlier attacks still
 
 *The two timing and participation columns use shared draws to pair 6,144 person–scenario records per row. The last two columns classify all 1,024 group-blame scenarios in each setting, omitting those with both origins or no sequence. These counts describe origins under one opening. Table 6 also identifies changes from no sequence to a sequence across openings.*
 
-When the mean probability of attacking after an ordinary reply fell from 12.5% to 5%, attacks confined to group blame already outnumbered earlier first attacks under group blame. At 2% the counts were 131 and 78. The net gain in attackers under group blame was then 129 person–scenario records, exceeding the baseline gain of 80. Participation still rose, even as the relative frequencies of new and earlier participation reversed.
+At a mean attack probability of 5% after reading an ordinary reply, more bystanders attacked only under group blame than attacked earlier under group blame. At 2% the corresponding counts were 131 and 78 person–scenario records. The net increase was 129 records, compared with 80 at baseline. Overall participation still rose even as the ordering of new and earlier participation reversed.
 
 The origin ranking reversed between different values. At 5%, scenarios with only restarts still outnumbered those with only continuing chains under group blame. At 2% the counts were 78 and 114. Under individual blame the corresponding counts changed from 162 versus 105 to 79 versus 109.
 
@@ -384,7 +405,7 @@ The rankings reversed at different steps among the values tested. These results 
 
 ### 7.2  Post content, visibility and how many bystanders have yet to join
 
-A bystander who would attack under individual blame can attack earlier without increasing the total number of attackers. Under individual blame, 5,085 of 6,144 person–scenario records in the baseline public pool already showed attacks, compared with 2,544 in the fixed network. Both the number yet to participate and opportunities to read differed.
+A bystander who would also attack under individual blame counts once under each opening. An earlier post may still change whether others attack. Under individual blame, 5,085 of 6,144 person–scenario records in the baseline public pool already showed attacks, compared with 2,544 in the fixed network. Both the number yet to participate and opportunities to read differed.
 
 Exploratory 20-person scenarios had 18 bystanders and 200 visits over ten rounds. We compared the same first 192 scenario numbers, giving 192 × 18 = 3,456 person–scenario records per setting. With three authors visible per reader, 1,183 records showed attacks under individual blame. Under group blame, six attacked earlier and 90 attacked only in that condition. With three same-group and five other-group authors visible, 3,066 attacked under individual blame, 50 attacked earlier under group blame and 14 attacked only under group blame. Wider visibility changed both baseline participation and the content available to readers. The reversal cannot be attributed solely to the number who had yet to join.
 
@@ -392,33 +413,180 @@ A further public-pool comparison changed three rules together. The mean attack p
 
 As planned, we used the first 512 of these pairs as a common reference and removed one restriction at a time. With all three restrictions, group blame produced eight more scenarios with only restarts than with only continuing chains (24 versus 16). Removing the restriction on within-group attacks raised those counts to 35 and 48, respectively, leaving 13 fewer with only restarts. Appendix Table C compares the same scenarios.
 
-A blocked within-group attack becomes an ordinary reply. Restricting within-group attacks therefore also increases opportunities for ordinary replies to enter the set of readable posts. The changes cannot be attributed solely to stronger outgroup hostility.
+In this earlier comparison, an intercepted within-group attack became an ordinary reply. Restricting within-group attacks therefore also increases opportunities for ordinary replies to enter the set of readable posts. The changes cannot be attributed solely to stronger outgroup hostility.
 
-## 8  Discussion
+## 8  Participation and late sequences under three rule changes
 
-### 8.1  What can one attack or one chain of attacks tell us?
+We now turn to the 8,192 new scenarios in Section 3.6. The first change blocks all within-group attacks and leaves the would-be attacker silent. The second fixes entry probability whenever a post is available. The third keeps ordinary replies visible but prevents readers from responding to them. In this section, ‘all three’ refers to these changes together.
 
-We began with the consequences of a public response for bystanders. Knowing that targets are more likely to attack immediately still leaves open how many additional people attack over the full dispute. Someone who would have attacked under individual blame may simply act a few rounds earlier under group blame. The individual comparisons in the baseline public pool and fixed network show that even among readers who switched directly from silence to attack on reading the opening reply, the relative frequencies of the two histories can reverse.
+### 8.1  Fewer late sequences, a wider gap between openings
 
-Late sequences pose a similar problem. Tracing what each author read identifies who continued the exchange and whether ordinary replies intervened. Deciding whether the dispute gained a sequence also requires knowing what would have happened under the alternative opening. In the fixed network, 54 of 63 scenarios with chains reaching back to early attacks had a sequence under the other opening too. Conversely, six of the 15 gains could not be traced back to early attacks through consecutive attacks. Even a complete reading history under one opening leaves the other outcome unobserved.
+Among 8,192 public-pool pairs, late sequences occurred in 3,630 scenarios under individual blame and 3,672 under group blame with the original rules. With all three changes, the counts fell to 895 and 1,018. The fall was larger under individual blame, 2,735 scenarios compared with 2,654 under group blame. The gap therefore widened from 42 to 123 scenarios, a change of 0.989 percentage points (approximate simultaneous 95% confidence interval 0.442 to 1.535).
 
-Both outcomes come from the same opening contrast. Of 73 scenarios that gained attackers, 58 showed no change in whether a sequence occurred. This design cannot attribute the difference in sequences to additional attackers or establish that a particular ordinary reply was indispensable. Removing a reply would also change the chances of reading other posts. Estimating its independent effect would require varying its visibility while holding the opening fixed and specifying how the freed reading opportunity would be allocated.
+**Table 12. Opening contrasts under each intervention**
 
-### 8.2  Why retain disputes that draw no replies?
+| Setting | Rule | Difference in bystanders attacking the other group per dispute | Scenarios gained / lost | Incidence gap (percentage points) |
+|---|---|---|---|---|
+| Fixed | Original | +0.1537 [+0.1298, +0.1775] | 80 / 7 | +0.8911 [+0.5285, +1.2538] |
+| Fixed | Block within-group attacks | +0.1594 [+0.1360, +0.1829] | 69 / 4 | +0.7935 [+0.4612, +1.1257] |
+| Fixed | Fixed entry | +0.1589 [+0.1349, +0.1829] | 81 / 8 | +0.8911 [+0.5243, +1.2580] |
+| Fixed | Read-only replies | +0.1526 [+0.1302, +0.1750] | 70 / 4 | +0.8057 [+0.4711, +1.1402] |
+| Fixed | All three | +0.1788 [+0.1554, +0.2022] | 66 / 2 | +0.7812 [+0.4606, +1.1019] |
+| Pool | Original | +0.0878 [+0.0693, +0.1063] | 49 / 7 | +0.5127 [+0.2212, +0.8042] |
+| Pool | Block within-group attacks | +0.1570 [+0.1309, +0.1830] | 94 / 11 | +1.0132 [+0.6149, +1.4115] |
+| Pool | Fixed entry | +0.0664 [+0.0514, +0.0815] | 29 / 6 | +0.2808 [+0.0501, +0.5114] |
+| Pool | Read-only replies | +0.1624 [+0.1364, +0.1883] | 123 / 8 | +1.4038 [+0.9599, +1.8477] |
+| Pool | All three | +0.2244 [+0.1944, +0.2543] | 141 / 18 | +1.5015 [+1.0122, +1.9907] |
 
-Selecting branches with replies can suit a study of language change in existing discussions. When the question concerns how the opening affects the probability of a late sequence across disputes, the opening itself may influence whether bystanders reply. Selection on that response can leave the two conditions with different sets of scenarios (Montgomery et al., 2018).
+*Each row covers 8,192 pairs. Differences subtract individual from group blame. Brackets give approximate simultaneous 95% confidence intervals. Gains and losses count scenarios with late sequences under group blame alone and individual blame alone, respectively.*
+
+Across the five sets of rules in each environment, group blame increased both the mean number of bystanders attacking the other group and the incidence of late sequences. All 20 simultaneous intervals in Table 12 had lower bounds above zero. The comparisons shared the same scenarios and the same assumed response to being targeted, so they do not constitute 20 independent replications.
+
+In the fixed network the counts fell from 1,318 and 1,391 to 282 and 346. Here the gap narrowed from 73 to 64 scenarios, a change of −0.110 percentage points. The interval from −0.546 to 0.326 percentage points is compatible with a narrower or a wider gap.
+
+**Table 13. Changes in the opening contrast relative to the original rules**
+
+| Setting | Change | Change in the gap in bystanders attacking the other group per dispute | Change in the incidence gap (percentage points) |
+|---|---|---|---|
+| Fixed | Block within-group attacks | +0.0057 [−0.0063, +0.0178] | −0.0977 [−0.3680, +0.1727] |
+| Fixed | Fixed entry | +0.0052 [−0.0163, +0.0268] | 0.0000 [−0.4381, +0.4381] |
+| Fixed | Read-only replies | −0.0011 [−0.0123, +0.0101] | −0.0854 [−0.3852, +0.2143] |
+| Fixed | All three | +0.0251 [+0.0031, +0.0472] | −0.1099 [−0.5462, +0.3265] |
+| Pool | Block within-group attacks | +0.0692 [+0.0497, +0.0887] | +0.5005 [+0.0972, +0.9038] |
+| Pool | Fixed entry | −0.0214 [−0.0375, −0.0053] | −0.2319 [−0.5465, +0.0826] |
+| Pool | Read-only replies | +0.0746 [+0.0542, +0.0950] | +0.8911 [+0.4222, +1.3600] |
+| Pool | All three | +0.1366 [+0.1084, +0.1648] | +0.9888 [+0.4421, +1.5354] |
+
+*Within each scenario we subtract the original opening contrast from the modified contrast. Negative values indicate attenuation. All 36 intervals in Tables 12 and 13 share one multiplicity adjustment.*
+
+With all three changes, the mean difference in the number of bystanders attacking the other group rose from 0.154 to 0.179 per dispute in the fixed network and from 0.088 to 0.224 in the public pool. These increases of 0.025 and 0.137 bystanders per dispute both had simultaneous intervals above zero (Table 13). Thus, in the fixed network the participation gap widened even though the direction of change in the late sequence gap remained uncertain.
+
+In the original validation batch, only the fixed network showed an increase in late sequence incidence that survived multiplicity adjustment. Under the original rules in the new batches, the opening contrasts for late sequences were positive in both environments, with both lower bounds above zero in Table 12. Sample size, seeds, the number of comparisons and interval construction all changed. These results do not imply that the original analysis should have detected the same differences or establish which network amplifies the effect more. By seed, all eight original-rule contrasts were positive in the fixed network, while seven were positive and one zero in the public pool. With all three changes, all eight were positive in each environment.
+
+### 8.2  What replaces a blocked attack?
+
+Under the original rules in the fixed network, person–scenario records with attacks on the other group rose from 16,143 to 17,402. Blocking within-group attacks and substituting silence reduced those totals to 11,705 and 13,011, leaving an opening contrast of 0.159 per scenario. In the public pool the contrast increased from 0.088 to 0.157.
+
+What replaces an intercepted attack matters. In the public pool, substituting silence yielded a late sequence gap of 83 scenarios. Substituting ordinary replies yielded a gap of 29, below the original 42. Both rules eliminated within-group attacks but left different posts for later readers. The second rule is a supplementary comparison. The increase under the first should not be treated as a general consequence of blocking attacks within groups.
+
+### 8.3  Does a fixed chance of entry also fix the total number of reads?
+
+In the fixed network, fixing entry raised the number of scenarios with late sequences from 1,318 to 1,556 under individual blame and from 1,391 to 1,629 under group blame. Equal net increases of 238 left the gap at 73 scenarios. Yet the opening contrast changed in 120 scenarios, increasing in 60 and decreasing in 60. One scenario switched from a sequence under individual blame alone to one under group blame alone. Another switched in the opposite direction. The changes cancelled exactly in aggregate.
+
+In the public pool the gap in the number of bystanders attacking the other group narrowed by 0.021 per dispute, with a simultaneous interval excluding zero. Under fixed entry, 29 scenarios had late sequences only under group blame and six only under individual blame. The net gain of 23 corresponds to a difference of 0.281 percentage points. Only these 35 scenarios contributed a nonzero opening contrast, warranting particular caution with the normal approximation. One of the eight batches showed a net loss of one scenario.
+
+Compared with the net gain of 42 under the original rules, the estimated gap narrowed by 0.232 percentage points. For this comparison, the relevant count is the 62 scenarios in which the opening contrast changed across rules. The simultaneous interval for the change ran from −0.546 to 0.083 percentage points, leaving its direction uncertain.
+
+In the first round of the public pool, bystanders could read both opening posts and any posts left by earlier visitors. With two to seven eligible posts, the original probability of entering the dispute ranged from 66.7% to 87.5%. Fixing it at 80.25% raised the chance of entry with two to four posts and lowered it with five to seven.
+
+Raising a fixed entry probability from 50% to 75% increased the late sequence gap from 55 to 103 scenarios in the fixed network and reduced it from 48 to 33 in the public pool. Fixed entry removes the direct effect of an additional post on entry once one is available. Entry still requires an available post, and the total number of reads can still change.
+
+### 8.4  An ordinary reply can sustain conversation or displace another post
+
+**Table 14. Late sequence incidence under different display and response rules for ordinary replies**
+
+| Setting | Ordinary replies | Individual blame | Group blame | Gap (percentage points) | Attack reads per dispute under group blame |
+|---|---|---|---|---|---|
+| Fixed | Hide replies | 9.23% | 10.23% | +1.001 | 7.33 |
+| Fixed | Read-only replies | 6.70% | 7.51% | +0.806 | 6.15 |
+| Fixed | Conversation only | 5.03% | 5.64% | +0.610 | 5.69 |
+| Fixed | Original | 16.09% | 16.98% | +0.891 | 8.22 |
+| Fixed | One-visit lifetime | 9.25% | 10.27% | +1.013 | 7.29 |
+| Pool | Hide replies | 52.83% | 55.22% | +2.393 | 30.59 |
+| Pool | Read-only replies | 23.62% | 25.02% | +1.404 | 16.10 |
+| Pool | Conversation only | 10.03% | 10.63% | +0.598 | 10.98 |
+| Pool | Original | 44.31% | 44.82% | +0.513 | 21.16 |
+| Pool | One-visit lifetime | 50.54% | 52.91% | +2.368 | 29.08 |
+
+*The final column averages attack reads by all six bystanders per scenario, including repeats, across 8,192 scenarios. Both rates include all openings. Contrasts outside Tables 12 and 13 are descriptive.*
+
+Compare hidden and read-only replies first. Neither permits a response. Under group blame in the public pool, making these replies visible reduced mean attack reads per dispute from 30.59 to 16.10 and late sequence incidence from 55.22% to 25.02%. When an ordinary reply ranks first, a visitor loses the chance to read an attack at that visit. The estimates also include subsequent changes in what gets posted.
+
+Restoring the original response rules raised late sequence incidence under group blame in the pool to 44.82%. The increase was larger under individual blame, 20.69 percentage points compared with 19.80 under group blame. The gap therefore narrowed. Changing only how long ordinary replies remained visible produced opposite patterns across settings. Shortening availability from 16 visits to one reduced incidence under group blame from 16.98% to 10.27% in the fixed network but raised it from 44.82% to 52.91% in the pool. The outcome records whether a sequence occurred in the specified window. The duration of the dispute remains unknown.
+
+When readers could continue an ordinary conversation but could not attack after reading an ordinary reply, 871 public-pool scenarios under group blame still had late sequences. All traced back to early attacks. The read-only, hidden and conversation-only conditions rule out restarts by construction. How often a continuing chain occurs and how the openings differ still depend on the full exchange. The model cannot distinguish the effects of conciliatory, supportive and off-topic replies.
+
+### 8.5  Different paths to the same three attacks
+
+Under group blame in scenario 446, hiding all ordinary replies increased bystander attacks from 8 to 13 and late sequences from one to three. One sequence contained the same three attacks as in Figure 1. B2 attacked group A at visit 46, A3 attacked B2 at visit 49, and B2 attacked group A again at visit 64.
+
+At visit 46, B2 still read the post A3 had written at visit 35. What had been an ordinary reply was now an attack on group B. Further back along this path, A2 attacked B0 at visit 7, B3 attacked A2 at visit 22 and B1 attacked all of group B at visit 27. A3 read that last attack. The three ordinary replies in Figure 1 were absent from this path. Shared draws let us compare corresponding visits, but the posts available to readers had changed. The draws did not guarantee that the three attacks would recur.
+
+Blocking within-group attacks alone preserved the three ordinary replies and the subsequent sequence in scenario 446. With read-only replies, just two bystander posts remained under group blame and there was no late sequence. Fixed entry changed what A2 read at visit 7. A2 missed the opening response, both openings produced 17 bystander posts and neither produced a late sequence.
+
+In scenario 902 the sequence began when A1 attacked A3, a fellow group member, at visit 48. Blocking within-group attacks rules out that sequence by definition. Inspection of the entire dispute shows that no other branch produced a late sequence either. Fixed entry, read-only replies and hidden replies each separately left the dispute without a late sequence. Both examples were selected from earlier results. Each change applied throughout the dispute, leaving open what removing a single reply would do.
+
+### 8.6  What changes under stricter criteria?
+
+**Table 15. Scenario counts by authorship, target and exposure to blame**
+
+| Setting | Rule | Alternating groups | All attacks outward | Outward and three authors | Three targeted authors |
+|---|---|---|---|---|---|
+| Fixed | Original | 1,318 → 1,391 | 1,107 → 1,171 | 741 → 785 | 100 → 107 |
+| Fixed | All three | 282 → 346 | 282 → 346 | 211 → 255 | 57 → 69 |
+| Pool | Original | 3,630 → 3,672 | 2,588 → 2,626 | 2,007 → 2,030 | 201 → 203 |
+| Pool | All three | 895 → 1,018 | 895 → 1,018 | 784 → 887 | 213 → 243 |
+
+*Arrows run from individual to group blame. Each column counts a scenario at most once. In the last column three distinct authors each read an attack targeting them or their group. The targeting rule then implies that all three attacks are directed outward and the second targets the first author’s entire group. Every scenario in the last column therefore also appears in the preceding column.*
+
+First compare openings. In the original fixed-network validation batch exactly the same 20 scenarios met the strict criterion under both openings. In the new sample with the original rules, switching to group blame yielded eight gains and one loss in the fixed network, four gains and two losses in the public pool. With all three changes the pool gained 34 and lost four. The original zero difference does not hold across samples.
+
+Now hold the opening fixed and compare rules. In the pool the three changes together reduced the number of scenarios with alternating authorship by more than 2,000 under each opening. Yet strict counts rose from 201 to 213 under individual blame and from 203 to 243 under group blame.
+
+Matching scenarios by seed and scenario number revealed substantial turnover. Under individual blame, 29 of the original 201 scenarios still qualified, 172 ceased to qualify and 184 newly qualified. Under group blame, 31 of 203 still qualified, 172 ceased to qualify and 212 newly qualified. Even when a scenario qualified under both sets of rules, the sequences themselves could differ. Strict outcomes fell outside the 36 primary comparisons and are descriptive.
+
+### 8.7  Earlier attacks and sample selection in the new data
+
+Counting all attackers as in the original study, the public pool under the original rules yielded 995 person–scenario records with earlier attacks under group blame, 605 with attacks only under group blame and 13 with attacks only under individual blame. With all three changes these counts were 219, 1,989 and 151. Subtracting losses from gains gives the net increases of 592 and 1,838 records in Table D.
+
+In the fixed network under the original rules, 38 of the 80 scenarios that gained a late sequence had no bystander posts under individual blame. Requiring a bystander post under both openings would exclude all 38 pairs. Table 16 compares the two filters in the new sample and the original validation batch from Section 5.
+
+**Table 16. Late sequence incidence in the fixed network after selection on bystander posting**
+
+| Sample | Inclusion rule | Individual blame | Group blame | Difference (percentage points) |
+|---|---|---|---|---|
+| Original | All openings | 166/1,024 | 181/1,024 | +1.465 |
+| Original | Filter separately | 166/811 | 181/839 | +1.105 |
+| Original | Posts under both | 166/811 | 174/811 | +0.986 |
+| New | All openings | 1,318/8,192 | 1,391/8,192 | +0.891 |
+| New | Filter separately | 1,318/6,700 | 1,391/6,897 | +0.497 |
+| New | Posts under both | 1,318/6,700 | 1,353/6,700 | +0.522 |
+
+*Both samples use the original rules. Numerators count scenarios with late sequences and denominators count retained scenarios. Separate filtering retains disputes with at least one bystander post within each opening. Differences subtract individual from group blame.*
+
+## 9  Discussion
+
+### 9.1  How participation and late sequences respond to rule changes
+
+In both settings the additional number of bystanders attacking the other group under group blame was larger after the three changes than under the original rules. The corresponding pattern for late sequences was less uniform. In the fixed network the estimated shift in the gap remained compatible with either a widening or a narrowing.
+
+In the public pool the three changes sharply reduced late sequence incidence under both, with a larger fall under individual blame. The increment associated with widening blame therefore grew. Looking only at disputes that opened with group blame would miss that contrast. Looking only at authors’ groups would obscure another change. Under both openings, more scenarios included a sequence in which three different authors had each been targeted.
+
+What replaces a blocked attack matters for later readers. In the public pool the two openings differed by 83 scenarios with a late sequence when a blocked attack gave way to silence, but by 29 when it became an ordinary reply. Even when visitors could not respond to ordinary replies, showing them and hiding them produced different results. The comparisons change both the immediate choice and later reading opportunities. They cannot apportion the effect between the two.
+
+Does an immediate attack by a newly targeted reader add an attacker over the whole dispute? In the original public pool, 98 of the 128 person–scenario records with a switch from silence to attack on reading the opening reply showed an earlier first attack. In the fixed network only 28 of 95 did. The remaining 67 never attacked under individual blame. Even for these immediate reactions, what readers encounter later under the alternative opening matters for interpreting their response.
+
+Late sequences pose a similar problem. Tracing what each author read identifies who continued the exchange and whether ordinary replies intervened. Deciding whether the dispute gained a sequence also requires knowing what would have happened under the alternative opening. In the original fixed network, 54 of 63 scenarios with chains reaching back to early attacks had a sequence under the other opening too. Conversely, six of the 15 gains could not be traced back to early attacks through consecutive attacks. Even a complete reading history under one opening leaves the other outcome unobserved.
+
+Both original outcomes come from the same opening contrast. Of 73 fixed-network scenarios that gained attackers, 58 showed no change in whether a sequence occurred. This design cannot attribute the difference in sequences to additional attackers or establish that a particular ordinary reply was indispensable. Removing a reply would also change the chances of reading other posts. Estimating its independent effect would require varying its visibility while holding the opening fixed and specifying how the freed reading opportunity would be allocated.
+
+### 9.2  Why retain disputes that draw no replies?
+
+Restricting a study of language change to branches with replies can suit the question. For the effect of an opening on late sequence incidence, however, the opening itself may affect whether anyone replies. Conditioning on that response can change which scenarios enter the two groups (Montgomery et al., 2018).
+
+In Table 16 the filters differ over disputes with bystander posts only under group blame. Separate filtering adds these disputes to the group-blame side alone. In the original batch their late sequence rate (7/28) exceeded the rate in disputes with posts under both openings (174/811), so separate filtering gave the larger gap. In the new sample the first rate (38/197) fell slightly below the second (1,353/6,700), reversing the ranking. Both filters gave smaller gaps than retaining all openings in both samples. Which filter gives the larger gap depends on how often late sequences occur in the additional disputes.
 
 We can stratify jointly by posting under the two openings because the model generates two records for every dispute. In an observed dispute that attracted replies, researchers generally cannot tell whether the alternative opening would have elicited any.
 
-Posts alone also miss some targets. In the baseline public pool we checked each bystander’s reading history from the opening through the visit of their first post, or through the end for those who never posted. Under individual and group blame, respectively, 461 and 1,224 person–scenario records included at least one reading of an attack on the reader or their group during that period. Of those, four and 18 remained silent throughout.
+Posts alone also miss some targets. In the original baseline public pool we checked each bystander’s reading history from the opening through the visit of their first post, or through the end for those who never posted. Under individual and group blame, respectively, 461 and 1,224 person–scenario records included at least one reading of an attack on the reader or their group during that period. Of those, four and 18 remained silent throughout.
 
 If the target population covers all such openings, eligibility should be determinable when the opening response occurs. Researchers can also sample retrospectively from complete archives, provided they can recover the openings that later drew no replies. Even the correct denominator still requires a credible comparison design to estimate the effect of widening blame.
 
-### 8.3  Can aggregate counts identify who acted earlier and who joined?
+### 9.3  Can aggregate counts identify who acted earlier and who joined?
 
-Consider three bystanders and three periods, early, middle and late. Table 12 is a constructed example. We hold first-attack times under group blame fixed and match people to times under individual blame in two ways.
+Consider three bystanders and three periods, early, middle and late. Table 17 is a constructed example. We hold first-attack times under group blame fixed and match people to times under individual blame in two ways.
 
-**Table 12. Identical cumulative counts can correspond to different individual histories**
+**Table 17. Identical cumulative counts can correspond to different individual histories**
 
 | Bystander | Group blame | Individual blame, pairing one | Individual blame, pairing two |
 |---|---|---|---|
@@ -433,37 +601,33 @@ The issue lies in matching people across conditions. Marginal distributions gene
 
 The same limitation applies to sequences by scenario. Totals of 166 and 181 identify a net increase of 15. Those totals alone are compatible with some scenarios gaining a sequence while others lose one. Paired records establish that there were no losses in the original validation batch. They also reveal the four losses in the last additional batch.
 
-### 8.4  Cross-group exchanges, being targeted and motives for retaliation
+### 9.4  Cross-group exchanges, being targeted and motives for retaliation
 
 In scenario 902, A1 first attacked A3, a fellow group member. B2 read the attack, which did not target B2, then blamed all of group A. The authors alternated A–B–A even though the first attack occurred within a group. In scenario 324 the three authors were distinct and none was targeted by the post they read. We must check the author’s group, the target of the attack and whether the reader was targeted separately.
 
-The strict criterion also imposes a structural restriction. The model allows attacks only on the author just read or that author’s group. If the second author names only the first, the only possible third author targeted by that attack is the first author again. For three different authors to have each read an attack targeting them, the second author must attack the entire group. Tightening the criterion thus changes requirements for the number of participants, their exposure as targets and the scope of an attack together.
+The strict criterion also constrains the targets. Consider three distinct authors from groups A, B and A. The second author, from B, must be targeted by the first attack. That attack must therefore cross group lines. If the second author singled out the first, another member of A would not be targeted. The second attack must thus target all of A. The third can target only the second author or group B. The criterion jointly constrains the number of authors, the direction and scope of attacks, and who was targeted.
 
 In the original fixed-network validation batch, the same scenarios qualified under both openings by the strict criterion. This finding establishes neither equivalence of the openings nor the absence of effects of being targeted on other behavior. Even when all three readers are targeted, reading and posting records alone cannot establish their motives for responding.
 
-### 8.5  Scope of inference
+### 9.5  Scope of inference
 
-The eight-person network stays fixed throughout the dispute. Bystanders cannot block others or leave, and the platform never hides a post because its accusation is broad. If widening blame also drives readers away or reduces visibility, the assumed response to being targeted would operate alongside reduced exposure. These results cannot determine the direction of their combined effect.
+All three changes preserved the assumption that a reader targeted individually or as a group member becomes more likely to attack at that visit. Visibility ties remain fixed throughout a dispute in the two main settings, the fixed network and the public pool. Bystanders cannot block others or leave, and the platform never hides a post because its accusation is broad. If widening blame also drives readers away or reduces visibility, the assumed response to being targeted would operate alongside reduced exposure. These results cannot determine the direction of their combined effect.
 
 “Late” refers to the final attack falling within a particular window of visits. Observation ends at visit 80, when readable posts may still invite further replies. Confidence intervals describe simulation sampling variability under the specified model. They cannot estimate how long disputes last on real platforms or turn differences in model probabilities into effects of real interventions.
 
-## 9  Conclusion
+## 10  Conclusion
 
-In this eight-person model, actually reading an attack on oneself or one’s group raises the probability of attacking on that visit. Under this assumption, widening the scope of the opening response increased the number of bystanders who attacked across the full dispute in all nine settings, by an average of 0.078 to 0.192 per scenario. Who acted earlier and who attacked within the observation window under only one opening depended on the reading environment, behavioral probabilities and coupling.
+In this eight-person model, bystanders are more likely to attack immediately after reading an attack directed at them or their group. Under that assumption, widening blame increased both the mean number of bystanders attacking the other group and the incidence of late sequences with alternating authorship in both settings. These differences persisted when we blocked within-group attacks, fixed entry given available posts and made ordinary replies read-only, separately and together.
 
-The evidence for late sequences is narrower. Only the fixed network showed an increase surviving adjustment for multiple comparisons across the nine settings, a gain of 1.465 percentage points. Requiring three different authors who each read an attack on themselves or their group identified the same 20 scenarios under both openings. We did not compare the increases across display environments directly, so the study cannot establish which environment amplifies the consequences of group blame more.
+Together the three changes widened the gap in the number of bystanders attacking the other group in both environments. Late sequences responded differently. In the public pool their incidence fell under both openings, but more under individual blame, widening the gap by 0.989 percentage points. In the fixed network the estimated gap narrowed by 0.110 percentage points. The approximate simultaneous 95% interval for the change ranged from −0.546 to 0.326 percentage points, leaving room for change in either direction.
 
-Under group blame, 63 scenarios had unbroken chains reaching early bystander attacks. Of these, 54 already had a sequence under individual blame. In other scenarios no bystander replied under individual blame, yet under group blame a path ran from a bystander who switched to attack on reading the opening response, through ordinary replies, to a late sequence. Eleven scenarios across four additional batches met all criteria in Section 6.1. They establish that this path can recur. The number of recurrences cannot be converted into a net gain in sequences.
-
-Estimating the consequences of a public response across disputes requires including openings that later receive no replies. To identify individuals who acted earlier or scenarios that had a sequence under just one opening, we also need to match histories across openings. We did so by sharing random draws in the model. Even complete posting records on real platforms cannot recover these matches.
-
-The results are conditional on the specified visibility ties, reading opportunities and behavioral rules. They cannot identify bystanders’ psychological motives in real disputes or predict whether a platform’s change in display rules would increase or reduce conflict.
+A reading path tells us what each author saw before attacking. Identifying a sequence gained under one opening requires a comparison across openings that retains disputes in which no bystander spoke. Establishing whether each author was targeted requires checking the objects of the attacks. Even with both records, we cannot infer retaliatory motives or predict the net effect of changing how a real platform displays posts.
 
 ## Materials, contributions and review status
 
-Cody formulated the research question, designed and refined the research workflow, contributed to model design, defined the scope, redirected the experiments, reviewed the existing code, calculations and literature, and reviewed and approved the final Chinese manuscript. Cody takes responsibility for the paper. AI assisted with literature organization, model and software implementation, simulation, statistical checks, figures and tables, writing and cross-checking. AI assisted in running the four additional batches. The study used only synthetic materials, received no external funding and has no conflicts of interest to disclose. It has not undergone human peer review.
+Cody formulated the research question, designed and refined the workflow, contributed to model design, determined the scope, redirected the experiments, reviewed existing code, calculations and literature, and approved the Chinese v1.0 manuscript. AI assisted with literature organization, model and software implementation, simulations, statistical checks, figures, writing and cross-checking, including the original four additional batches. Cody requested the present tests. AI carried out the detailed design, implementation, runs, calculations and bilingual revision for v1.1. Cody approved this version for release and takes responsibility for the paper. It has not undergone human peer review.
 
-No human participants were recruited and no real accounts were subject to intervention. Model documentation draws on the agent-based modeling protocol of Grimm et al. (2020). The [public repository](https://github.com/SjackQ3plus7/public-blame-and-bystanders) contains the paper, synthetic data, code and verification instructions. The paper, figures, tables, documentation and synthetic data are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and the code under the [MIT License](https://opensource.org/license/mit), to the extent that the author can grant these rights.
+All materials are synthetic. The original version reported no external funding or conflicts of interest. Model documentation draws on Grimm et al. (2020). The [public v1.0 archive](https://github.com/SjackQ3plus7/public-blame-and-bystanders/tree/v1.0) retains the original paper, evidence and licenses. The new protocol, trajectories, tables and code accompany this revision.
 
 ## References
 
@@ -484,7 +648,7 @@ No human participants were recruited and no real accounts were subject to interv
 
 ## Appendix. Primary comparisons and supplementary analyses
 
-Each row of Tables A and B uses 1,024 pairs from the original validation seed 7294311. All rows except the fixed network use the public pool. The three joint changes reduce the mean probability of attacking after an ordinary reply to 2%, retain one quarter of within-group attacks and restrict subsequent attacks to named individuals. Arrows run from individual to group blame.
+Each row of Tables A and B uses 1,024 pairs from the original validation seed 7294311. All rows except the fixed network use the public pool. The three joint changes in these tables reduce the mean probability of attacking after an ordinary reply to 2%, retain one quarter of within-group attacks and restrict subsequent attacks to named individuals. Arrows run from individual to group blame.
 
 **Table A. Change in the number of bystanders who attacked**
 
@@ -502,7 +666,7 @@ Each row of Tables A and B uses 1,024 pairs from the original validation seed 72
 
 *Gains and losses compare distinct attackers within each pair. The standard error is the sample standard deviation of paired differences divided by the square root of 1,024. Approximate simultaneous intervals use the mean difference plus or minus 2.9913 standard errors. The critical value is the 1 − 0.05/36 quantile of the standard normal distribution.*
 
-**Table B. Scenarios with late cross-group sequences and risk differences**
+**Table B. Scenarios with late sequences and differences in incidence**
 
 | Setting | Scenarios with sequences | Group only | Individual only | Gain (pp) | Conservative simultaneous 95% CI | Adjusted p |
 |---|---:|---:|---:|---:|---:|---:|
@@ -555,4 +719,31 @@ At baseline, after an ordinary reply the two profiles give probabilities of sile
 
 In the expandable reply tree, nodes with children expand with probability 80%. A post is eligible only if every level along its path expands. The dispute and unrelated content each have one entry point. Expired ancestors may retain their structural position. The 20-person settings keep ten rounds with 20 visits each. Opening posts last through visit 20, bystander posts last 40 visits and late sequences end during visits 101–200.
 
-Halving the target adjustment transfers 7.5 percentage points from silence to attack. Drawing the adjustment from ordinary replies instead transfers 15 percentage points. With fixed individual profiles, each person retains the profile drawn in round one. The last three rows undo one joint change at a time and must be compared with the first 512 pairs under the joint changes. The trigger for this local analysis was a change in earlier attacks minus attacks confined to group blame from +54 in the baseline public pool to −124 under the joint changes.
+Halving the target adjustment transfers 7.5 percentage points from silence to attack. Drawing the adjustment from ordinary replies instead transfers 15 percentage points. With fixed individual profiles, each person retains the profile drawn in round one. The last three rows undo one joint change at a time and must be compared with the first 512 pairs under the joint changes. We undertook this local analysis after the difference between two counts changed from +54 in the baseline pool to −124 under the joint changes. Both count person–scenario records. We subtracted the number with attacks only under group blame from the number with earlier first attacks under group blame.
+
+### New batches across all conditions
+
+**Table D. Net differences for every condition in the new batches**
+
+| Rule | Network, all attackers | Network, attacking the other group | Network, late sequences | Network, strict sequences | Pool, all attackers | Pool, attacking the other group | Pool, late sequences | Pool, strict sequences |
+|---|---|---|---|---|---|---|---|---|
+| Original | 1298 | 1259 | 73 | 7 | 592 | 719 | 42 | 2 |
+| Block within-group attacks | 1306 | 1306 | 65 | 8 | 1286 | 1286 | 83 | 11 |
+| Fixed entry | 1287 | 1302 | 73 | 7 | 408 | 544 | 23 | 0 |
+| Read-only replies | 1318 | 1250 | 66 | 9 | 1373 | 1330 | 115 | 16 |
+| All three | 1465 | 1465 | 64 | 12 | 1838 | 1838 | 123 | 30 |
+| Replace within-group attacks with ordinary replies | 1242 | 1242 | 55 | 7 | 824 | 824 | 29 | 1 |
+| 50% entry | 1148 | 1116 | 55 | 3 | 893 | 856 | 48 | 2 |
+| 75% entry | 1258 | 1312 | 103 | 15 | 485 | 600 | 33 | 1 |
+| Hide replies | 1423 | 1355 | 82 | 11 | 1487 | 1492 | 196 | 29 |
+| Conversation only | 1269 | 1205 | 50 | 6 | 1288 | 1235 | 49 | 2 |
+| One-visit lifetime | 1422 | 1348 | 83 | 11 | 1490 | 1488 | 194 | 23 |
+| Block within-group attacks + fixed entry | 1501 | 1501 | 88 | 10 | 1059 | 1059 | 68 | 5 |
+| Block within-group attacks + read-only replies | 1248 | 1248 | 49 | 8 | 1711 | 1711 | 86 | 21 |
+| Fixed entry + read-only replies | 1397 | 1367 | 70 | 12 | 1337 | 1281 | 108 | 15 |
+
+*Entries are group-blame totals minus individual-blame totals over 8,192 pairs. The first two columns for each setting count person–scenario records with any attack and with at least one attack on the other group. The next two count scenarios meeting the late and strict sequence criteria.*
+
+Fixed entry uses the calibrated probability for each setting unless specified. In combinations, blocking an attack replaces it with silence. Reading a read-only reply ends the visit without a post. The companion tables give totals under each opening, seed-specific results and intervals.
+
+**Supplementary comparison across environments.** The joint rule change widened the late sequence gap by 1.099 percentage points more in the public pool than in the fixed network. A conservative approximate range of 0.116 to 2.082 percentage points follows from the simultaneous intervals in Table 13. We paired the pool’s lower bound with the network’s upper bound and vice versa. This post hoc comparison incorporates the separately calibrated entry probabilities and cannot isolate the contribution of network structure.

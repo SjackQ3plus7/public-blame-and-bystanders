@@ -1,163 +1,149 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>从点名到指责整个群体，公开争执会怎样改变？</title><style>*{box-sizing:border-box} :root{--ink:#172b2b;--line:#ced9d6;--accent:#185e56;--soft:#eaf3f0;--pale:#f5f8f7;--paper:#fffefa;--red:#893c25;--faint:#fbefe9;--sub:#516460;--sans:"Microsoft YaHei","PingFang SC",Arial,sans-serif}
-html{scroll-padding-top:4.5rem}body{margin:0;color:var(--ink);background:var(--paper);font:18.5px/1.95 "Source Han Serif SC","Noto Serif SC","Songti SC",SimSun,serif}
-nav,.bar,header,h2,h3,figure,.refs,.keywords{font-family:var(--sans)}
-a{color:var(--accent);text-underline-offset:.16em}a:hover{color:#a23e2a}
-.bar{position:sticky;top:0;z-index:10;background:#fffefaf5;border-bottom:1px solid var(--line);font-size:14px;}
-.bar>div{max-width:1140px;padding:0 24px;margin:auto;display:flex;justify-content:space-between;align-items:center;min-height:52px}
-.bar>div>div{display:flex;gap:1.4em;align-items:center}
-.bar a,nav a{text-decoration:none}
-button{color:var(--accent);font:inherit;border:1px solid #a2c0b7;background:none;padding:0 .75em;border-radius:3px;cursor:pointer}
-.layout{display:grid;max-width:1140px;padding:0 24px;margin:auto;grid-template-columns:190px minmax(0,785px);gap:64px}
-nav{position:sticky;align-self:start;top:78px;max-height:calc(100vh - 100px);overflow:auto;padding:.4em 0 .7em;border-right:1px solid var(--line);font-size:14px}
-nav a{display:block;color:#344d47;padding:.3em 0}
-nav a:hover{background:var(--soft)}
-nav span{display:inline-block;width:2.1rem;font-size:.8em;color:#57736d;font-variant-numeric:tabular-nums}
-nav small,.kicker{letter-spacing:.06em;color:var(--accent)}nav small{display:block;padding-bottom:.7em}
-main{min-width:0;margin-bottom:8rem}
-header{padding:3.1rem 0 2.2rem;border-bottom:2px solid var(--accent)}
-.kicker{font-size:.83rem}h1{font-size:clamp(1.72rem,3.5vw,2.25rem);line-height:1.45;margin:.55em 0 .3em;text-wrap:balance}
-.subtitle{font-size:1.06rem;color:var(--sub)}
-h2,h3{line-height:1.55;letter-spacing:.008em;text-wrap:pretty}
-h2{margin:2.35em 0 .85em;font-size:1.43em;padding-top:.72em;border-top:1px solid var(--line);font-weight:700}
-#s1{border:0;margin-top:1em}h3{font-size:1.13em;margin:1.7em 0 .7em;color:var(--accent)}
-p{margin:.75em 0 1em;text-align:justify;overflow-wrap:break-word}strong{color:#104d46}
-.keywords{font-size:.83em;color:var(--sub)}ol{padding-left:1.6em}ol li{padding-left:.25em;margin:.4em 0}
-li::marker{color:var(--accent)}
-figure{margin:1.9em 0;line-height:1.65;font-size:.87em}figcaption{font-weight:600;margin:.6em 0}
-.wide{overflow:auto}table{font-size:.92em;width:100%;border-collapse:collapse;border-top:2px solid var(--accent);border-bottom:1.25px solid var(--accent);font-variant-numeric:tabular-nums}
-th,td{padding:.62em .6em;white-space:nowrap;border-bottom:1px solid var(--line);text-align:left}th{background:var(--soft);line-height:1.5;white-space:normal}
-tr:last-child td{border-bottom:0}td:first-child,th:first-child{text-align:left;white-space:normal;min-width:7em}
-.foot{color:var(--sub);font-size:.91em;margin:.6em 0 0}.foot em{font-style:normal}
-.old{background:#f6f6f4;color:#455c56}.accent{background:var(--soft);font-weight:600}
-.rnormal td:first-child{color:var(--accent);background:var(--soft)}.rattack td:first-child{color:var(--red);background:var(--faint)}
-.chain{min-width:575px;display:grid;grid-template-columns:repeat(7,1fr);gap:1em;margin:.55em 0;font-size:.95em}
-.node{text-align:center;padding:.55em .1em;position:relative;border-top:2px solid;line-height:1.6}
-.node b{display:block;font:600 1.13em var(--sans);margin:.34em 0}.node small{font-size:.87em}
-.node:not(:last-child):after{content:"→";position:absolute;top:50%;transform:translateY(-50%);right:-1em;width:1em;color:#52726b;font-family:SimSun}
-.attack{background:var(--faint);color:var(--red)}.ordinary{background:var(--soft);color:var(--accent)}
-.refs{list-style:none;margin:1em 0;padding:0;font-size:.82em;line-height:1.65;overflow-wrap:anywhere}.refs li{margin:0 0 1em;padding-left:1.1em;text-indent:-1.1em}
-@media(max-width:995px){.layout{display:block;max-width:830px}nav{display:none}}
-@media(max-width:620px){body{font-size:17px;line-height:1.85}.layout,.bar>div{padding:0 16px}.bar{font-size:12px}.bar>div>div{gap:.8em}.bar>div{min-height:46px}header{padding:2em 0 1.25em}.subtitle{font-size:.88em}.kicker{font-size:.75rem}h2{font-size:1.29em}figure{font-size:.82em}.wide table{min-width:max-content}.wide th{white-space:nowrap}.refs{font-size:.87em}}
-@page{size:A4;margin:20mm 19mm 20mm}
-@media print{
-*{print-color-adjust:exact;-webkit-print-color-adjust:exact}
-body{background:white;color:#162524;font:11.6pt/1.66 SimSun,serif}
-.layout{display:block;margin:0;padding:0;max-width:none}nav,.bar{display:none}main{margin:0}
-header{padding:0 0 1em}.kicker{font-size:9pt}h1{font-size:21pt;line-height:1.4}.subtitle{font-size:11pt}
-h2{font-size:15pt;line-height:1.45;margin:1.36em 0 .58em;padding-top:.44em}h3{font-size:12.4pt;margin:1.1em 0 .55em}
-p{margin:.58em 0;widows:2;orphans:2}strong{font-family:var(--sans);font-size:.96em}
-figure{font-size:10pt;margin:1em 0;break-inside:avoid}figcaption{margin:.4em 0}
-table{font-size:9.4pt}th,td{padding:.43em .55em;white-space:normal}th:first-child,td:first-child{min-width:unset}
-.dense table{font-size:8.9pt;line-height:1.45}.dense td,.dense th{padding:.42em .44em}
-.dense th{max-width:9em}.dense td:not(:first-child){white-space:nowrap}
-.wide{overflow:visible}table{min-width:auto!important}.foot{font-size:9.2pt}.chain{min-width:auto}
-h1,h2,h3,figcaption{break-after:avoid}li{break-inside:avoid}
-.refs{font-size:9.3pt;line-height:1.53}a{color:inherit;text-decoration:none}
-}
-@media screen and (max-width:700px) {
-  .wide table{min-width:100%!important;font-size:13px}
-  .wide th{white-space:normal;min-width:6em}
-  .wide th:first-child,.wide td:first-child{position:sticky;left:0;min-width:6.8em;max-width:9em;background:#f0f5f3;box-shadow:1px 0 #ccd9d3}
-  .wide .chain{min-width:535px}
-  .wide{padding-bottom:.4em}
-}
-@media print{
-#s12,#s13{break-before:page;margin:0 0 .5em;border:0;padding-top:0}
-#s13~.dense{margin:.65em 0}
-#s13~.dense td,#s13~.dense th{padding:.30em .47em}
-#s13~p{font-size:10.4pt;line-height:1.6}
-#s13~.dense .foot{font-size:9.1pt;line-height:1.45}
-#s12+.refs{margin-top:1.3em}
-#s12+.refs li{margin:.85em 0}
-#s13~.dense .foot em{color:#30443f}
-#f3 td:nth-child(1),#f5 td:first-child,#f12 td:not(:first-child){white-space:nowrap}
-}
-.separate td{border-top:1.5px solid #638f89}
-@media print{
-#s13~h3{break-before:page;margin-top:.2em}
-#s13~.dense#f16 td:first-child{min-width:13em}
-#s13~.dense#f16 td:not(:first-child){text-align:center!important}
-#s13~.dense#f16 th{text-align:center!important}
-#s13~.dense#f16 th:first-child{text-align:left!important}
-#s13~.dense#f14 th:first-child,#s13~.dense#f15 th:first-child{min-width:10.7em}
-#s8~p{line-height:1.59}
-#s1~p:not(.foot){widows:3;orphans:3}
-#s2+p,#s2+p+p,#s2+p+p+p,#s2+p+p+p+p{break-inside:avoid}
-#s1~p strong{font-size:.955em}
-h1{font-size:20.5pt}
-}@media print{
-#s13~p{font-size:9.85pt;line-height:1.49}
-#s13~.dense td,#s13~.dense th{padding:.26em .42em}
-#s13~.dense#f16 td:first-child{min-width:12em}
-#s13~h3{margin-bottom:.25em}
-h1{font-size:18.3pt}
-#s1~p{widows:2!important;orphans:2!important}
-th,td{white-space:normal}
-#f1 td:not(:first-child),#f3 td,#f14 td,#f15 td,#f16 td{white-space:nowrap;font-variant-numeric:tabular-nums}
-#f1 th{white-space:nowrap}
-}
-#f2 td,#f2 th{white-space:normal;text-align:left;line-height:1.65}
-#f2 td:first-child{width:23%}
-#f2 td:nth-child(2){width:42%}
-#f2 td:nth-child(3){width:35%}
-#f2 tbody td:first-child{font-weight:bold;color:#185e56;}
-#f9 tr:last-child{font-weight:600}
-#f3 td,#f4 td,#f5 td,#f6 td,#f8 td,#f9 td,#f10 td,#f12 td,#f13 td{font-variant-numeric:tabular-nums}
-@media screen and (max-width:700px){#f2 table{min-width:565px!important}#f2 td:first-child{max-width:7em}}
-@media print{#f2 td{padding:.4em .55em}#f2 td:first-child{width:21%}#f2 th{white-space:normal} #s13~p{line-height:1.46}}
 
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="Cody" name="author"/><title>从点名到指责整个群体，公开争执会怎样改变？</title><style>
+*{box-sizing:border-box}body{background:#f5f6f2;color:#192d31;margin:0;font-family:Georgia,'Times New Roman',serif;font-size:18px;line-height:1.62}
+a{color:#006d61;text-underline-offset:3px}header,main,nav{max-width:940px;margin:auto}
+header{padding:48px 55px 30px;border-bottom:3px solid #21786e}header p{margin:0}
+h1,h2,h3,header,nav,figcaption,table,.note,.kw{font-family:Arial,sans-serif}
+h1,h2,h3{color:#102a30;line-height:1.22;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:2.1em;margin:10px 0 12px;max-width:22em}header .sub{font-size:1.11em;color:#2a5254;line-height:1.38}
+header .who{font-size:14px;font-weight:bold;color:#1d7265;letter-spacing:.01em}
+nav{padding:14px 55px;background:#e4eeea;display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px}
+main{background:white;padding:20px 55px 60px}h2{margin:1.7em 0 .55em;font-size:1.54em}h3{font-size:1.15em;margin:1.4em 0 .5em}
+p{margin:0 0 .8em}ol,ul{padding-left:1.35em}li{margin:0 0 .55em}.refs{font-size:.91em;list-style:none;padding-left:1.2em;text-indent:-1.2em}
+.kw,.note{font-size:.85em;color:#395958;line-height:1.48}.kw strong{margin-right:.45em}
+figure{margin:1.45em 0}figcaption{font-size:.93em;color:#14584f;line-height:1.35;margin:0 0 .55em}
+.scroll{overflow-x:auto}table{font-size:.85em;line-height:1.4;width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:right;border-bottom:1px solid #d3deda;padding:7px 9px}th{color:#15463e;background:#e4f0ed;border-top:2px solid #187569;vertical-align:bottom}
+th:first-child,td:first-child,#f2 :is(td,th),#f5 :is(td,th),#f11 :is(td,th){text-align:left}
+tr:nth-child(even){background:#f6f8f7}.note{margin:.55em 0 0}
+#f7 td,#f7 th{text-align:center}#f7 tr:last-child td:nth-child(n+2),#f11 tr:nth-child(n+5) td{color:#913d22;background:#f6ebe4}
+#f7 tr:last-child td:nth-child(n+3):nth-child(-n+5),#f11 tr:nth-child(n+2):nth-child(-n+4) td{color:#14665e;background:#e4f2ed}
+#f10 tbody tr:nth-child(4) td,#f20 tbody tr:nth-child(10) td,#f20 tbody tr:nth-child(19) td{border-top:2px solid #73928d}
+#f18 td:not(:first-child),#f19 td:not(:first-child),#f20 td:not(:first-child){white-space:nowrap}
+@media(max-width:720px){body{font-size:17px}header,main,nav{padding:20px}h1{font-size:1.68em}header .who{font-size:12px}h2{font-size:1.38em}table{min-width:590px}#f10 table,#f20 table{min-width:770px}}
+@page{size:A4;margin:17mm 19mm 20mm}
 @media print{
-#s8~p,#s8~p strong{line-height:1.53}
-#s8~p{margin:.46em 0;font-size:11.25pt}
-#s8~h3{margin-top:.9em}
-#s13~p{font-size:9.85pt;line-height:1.49}
-#s8~#s11,#s8~#s9,#s8~#s10{padding-top:.3em;margin-top:1.2em}
-#s13~.dense .foot{font-size:9.1pt;line-height:1.45}
-#s11+p,#s11+p+p{break-inside:avoid}
+body{background:white;font:11.7pt/1.39 'Times New Roman',serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+header,main{max-width:none;padding:0}header{padding:0 0 4mm;margin:0 0 5mm}header .who{font-size:9pt}header .sub{font-size:12pt}h1{font-size:22pt;max-width:none;margin:3mm 0}
+h2{font-size:16pt;margin:5mm 0 2.6mm}h3{font-size:12pt;margin:4mm 0 2.1mm}#s1{margin-top:0}
+h1,h2,h3,figcaption{break-after:avoid}nav{display:none}p{margin:0 0 2.6mm;orphans:3;widows:3}
+figure,li,table,tr{break-inside:avoid}.scroll{overflow:visible}figure{margin:3.7mm 0}
+table{font-size:9.1pt;line-height:1.22}td,th{padding:4pt 5pt}#f2 table,#f10 table,#f18 table,#f19 table,#f20 table{font-size:8.35pt}#f10 :is(td,th),#f19 :is(td,th),#f20 :is(td,th){padding:3.3pt 3.8pt}
+.note,.kw{font-size:9pt;line-height:1.36}.refs{font-size:10.3pt;line-height:1.32}.refs li{margin-bottom:2.8mm}
+figcaption{font-size:10.7pt}#s2,#s13,#s14,#sub35{break-before:page}
+#s1~p:nth-of-type(-n+6){font-size:11.1pt;line-height:1.29;margin-bottom:2mm}header .who{font-size:8.5pt}h1{font-size:20pt;margin:2.2mm 0}header{padding-bottom:3mm;margin-bottom:3mm}#s1{font-size:14pt}
+#f18 td,#f19 td{padding:2.6pt 4pt}#f18,#f19{margin:2.2mm 0}#f18 .note,#f19 .note{font-size:8.6pt}#f19~p{font-size:11pt;line-height:1.25}
+#f20 td{padding:2.35pt 3.5pt}#f20 td:first-child{width:34%}#f20~p{font-size:10.8pt;line-height:1.25}#f20 .note{font-size:8.5pt}
+#sub35{font-size:13pt}#f20{margin:2.5mm 0}
+#f18 table,#f19 table{font-size:8.25pt;line-height:1.19;width:100%}#f18 td:first-child,#f19 td:first-child{width:32%}#f18 td,#f19 td{padding:2.45pt 3.5pt}#f18 th,#f19 th{padding:3pt}#s14{font-size:14pt;margin:0 0 2mm}#s14+p,#f19+p{font-size:10.5pt;line-height:1.23}#f18 .note,#f19 .note{margin:1.5mm 0;line-height:1.24}#f18 figcaption,#f19 figcaption{margin:0 0 1.6mm}
+header .who{font-size:8pt;letter-spacing:0;text-wrap:balance}header .sub{font-size:11.45pt;text-wrap:balance}#f7 thead tr th{background:#e4f0ed!important;color:#15463e!important}
+}
+
+nav{position:sticky;top:0;z-index:3;border-bottom:1px solid #c6d9d5}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+h2,h3{scroll-margin-top:7em}h3{line-height:1.35}
+#f13 tbody tr:nth-child(6) td,#f14 tbody tr:nth-child(5) td,#f15 tbody tr:nth-child(6) td,#f16 tbody tr:nth-child(3) td{border-top:2px solid #72928e}
+#f13 tbody tr:nth-child(5n) td,#f16 tbody tr:nth-child(even) td,#f21 tbody tr:nth-child(5) td{background:#e0efeb;color:#164b48;font-weight:600}
+:is(#f13,#f14,#f15,#f16) :is(td,th):nth-child(-n+2){text-align:left}
+:is(#f13,#f14,#f15,#f16) td:nth-child(n+3){white-space:nowrap}
+#f7 tbody tr:last-child td:nth-child(n+2){color:#913d22;background:#f6ebe4}
+#f7 tbody tr:last-child td:nth-child(n+3):nth-child(-n+5){color:#14665e;background:#e4f2ed}
+#f7 thead th{color:#15463e!important;background:#e4f0ed!important}
+:lang(zh-CN) body{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif;line-height:1.84}
+:lang(zh-CN) :is(h1,h2,h3,p,li,nav,table,figcaption){font-family:"Microsoft YaHei",sans-serif}
+:lang(zh-CN) h1{font-size:1.8em}
+:lang(zh-CN) .refs li{font-family:Arial,sans-serif}
+:lang(zh-CN) a{word-break:break-word}
+@media print{
+ :lang(zh-CN) body{font-size:10.5pt;line-height:1.53}
+ :lang(zh-CN) header h1{font-size:18.5pt}
+ :lang(zh-CN) header .sub{font-size:12pt}
+ :lang(zh-CN) header .who{font-size:9pt}
+ :lang(zh-CN) header{margin-bottom:4.5mm;padding-bottom:4mm}
+ :lang(zh-CN) #s1~p:nth-of-type(-n+6){font-size:10.8pt;line-height:1.58;margin-bottom:3.2mm}
+ :lang(zh-CN) #s1{font-size:15pt}
+ :lang(zh-CN) .refs{font-size:9.6pt;line-height:1.31}
+ :lang(zh-CN) .refs li{margin-bottom:2.9mm}
+ :lang(zh-CN) h2{font-size:14pt}
+ :lang(zh-CN) h3{font-size:11.6pt}
+ :lang(zh-CN) :is(td,th){line-height:1.37;font-size:8.6pt}
+ :lang(zh-CN) :is(#f18,#f19,#f20,#f21) :is(td,th){line-height:1.18;font-size:8.1pt;padding:2.8pt 3.6pt}
+ :lang(zh-CN) #f20 td:first-child{width:29%}
+ :lang(zh-CN) :is(#f18,#f19) td:first-child{width:26%}
+ :lang(zh-CN) :is(#f19,#f20)~p{font-size:10.3pt;line-height:1.46}
+ :lang(zh-CN) #f13 td:nth-child(n+3),:lang(zh-CN) #f14 td:nth-child(n+3){font-family:Arial,sans-serif}
+ #f13 table,#f14 table,#f15 table,#f16 table,#f21 table{font-size:8.3pt;line-height:1.2}
+ :is(#f13,#f14,#f15,#f16,#f21) :is(td,th){padding:3.6pt 3.9pt}
+ #s9,#sub36{break-before:page}#s9,#sub36,#sub34,#s2,#s13{margin-top:0}
+ .scroll{overflow:visible}
 }
 @media print{
-#sub11~p{widows:2!important;orphans:2!important}
-#s5~p{line-height:1.60}
-#s8~p{line-height:1.52}
-#s13~p{font-size:9.75pt;line-height:1.46}
-#f3,#f4,#f5,#f6,#f7{margin:.75em 0}
-#f10 th,#f10 td{padding:.5em}
-#f14 th,#f15 th,#f16 th{padding:.38em .34em}
-#f15 td,#f16 td{font-size:.98em}
-#s12+.refs li{margin:.79em 0}
+ #s11{break-before:page;margin-top:0}
+ :lang(zh-CN) #s1~p:nth-of-type(-n+5){font-size:11.4pt;line-height:1.71;margin-bottom:4mm}
+ :lang(zh-CN) #s11~p{line-height:1.61}
+ :lang(zh-CN) #s12{margin-top:9mm}
+ :lang(zh-CN) #s13~p{line-height:1.42}
 }
-@media print{
-#s2{break-before:page;margin:0 0 .8em;border:none;padding:0}
-#s1~p:nth-child(-n+8){font-size:11.85pt;line-height:1.73;margin:.73em 0}
-#s1~p.keywords{font:10.4pt/1.65 var(--sans);margin-top:1.5em}
-#s2~p:nth-child(-n+68){margin:.52em 0;line-height:1.61}
-#s2~h2:nth-child(-n+67){margin-top:1em}
-#s2~h3:nth-child(-n+67){margin-top:.95em}
-#s5{break-before:page;margin:0 0 .7em;padding:0;border:none}
-#s7{break-before:page;margin:0 0 .7em;padding:0;border:none}
-#s8{break-before:page;margin:0 0 .7em;padding:0;border:none}
-#s8~p{line-height:1.53}
-#s13~p{font-size:9.75pt;line-height:1.45}
-#f2{margin:.8em 0}
-#f2 td{white-space:normal;font-size:9.1pt}
-#f12~p{widows:3;orphans:3}
-}</style></head><body id="top"><div class="bar"><div><a href="#top">群际冲突研究　/　论文一</a><div><a href="#s5">主要结果</a><a href="#s7">路径核查</a><a href="#s13">附录</a><button onclick="window.print()" type="button">打印</button></div></div></div><div class="layout"><nav><small>全文目录</small><a href="#s1"><span>·</span>摘要</a><a href="#s2"><span>01</span>引言</a><a href="#s3"><span>02</span>已有研究</a><a href="#s4"><span>03</span>研究设计</a><a href="#s5"><span>04</span>参与和接力</a><a href="#s6"><span>05</span>来源与筛选</a><a href="#s7"><span>06</span>跨种子核查</a><a href="#s8"><span>07</span>改变行为假设</a><a href="#s9"><span>08</span>讨论</a><a href="#s10"><span>09</span>结论</a><a href="#s11"><span>·</span>研究责任</a><a href="#s12"><span>·</span>参考文献</a><a href="#s13"><span>·</span>统计附录</a></nav><main><header><div class="kicker">Cody · 中文工作论文 v1.0 · 2026-12-29 · 未经真人同行评审</div><h1>从点名到指责整个群体，公开争执会怎样改变？</h1><div class="subtitle">旁人参与与跨组攻击接力的配对仿真研究</div></header><h2 id="s1">摘要</h2>
-<p>在一场公开争执中，把回击对象从对手个人扩大到对方整个群体，是否会让更多旁人加入攻击？当事双方停止发言后，两组旁人的攻击往来是否也更容易延续到后半场？</p>
-<p>我们将同一场争执模拟两次，只改变第一次回击的指责范围，固定八位参与者的可见关系、到场次序和随机抽签。模型假定，读者实际读到针对本人或本组的攻击时，当次攻击概率上升。每场记录六位旁人中攻击过的人数，并核对开场帖过期后，是否有三条攻击沿实际阅读关系相接，由两组作者交替发出，末条落在后半场。</p>
-<p>九种设定各模拟 1,024 对场景。指责整个群体时，平均每场多 0.078 至 0.192 位旁人发起攻击，九项均差的近似 95% 同时置信区间均在零以上。在所有人都有机会读到彼此帖子的基准设定中，按人逐场核对，有 128 人场在两种开场的同一次到场中都读到了回击，由点名时沉默转为群体指责时攻击。其中 98 人场在点名条件下稍后也会攻击，另外 30 人场仅在群体指责下攻击。</p>
-<p>晚期接力发生率仅在固定关系网中检出经多重比较校正的增幅，从 166/1,024 升至 181/1,024，增加 1.465 个百分点（95% 同时置信区间为 0.127 至 3.090 个百分点）。若要求三位不同作者各自读到针对本人或本组的攻击，两种开场下符合条件的是同一批 20 场。</p>
-<p>固定关系网新增的 15 场接力中，6 场沿连续攻击回溯都会先遇到普通回复，其中 5 场在点名时无人接话。反过来，群体指责下能沿连续攻击追到早期旁人攻击的 63 场中，54 场在点名时已有接力。针对这一事后发现，我们写定判据，更换随机种子追加 4,096 对场景。其中 11 场在点名时无人接话，群体指责时所有晚期接力都在普通回复后新起，至少有一条路径能追溯到一位因读到开场回击而由沉默改为攻击的旁人。</p>
-<p>在这些设定下，参与攻击的人数变化方向一致，晚期接力的证据则随设定和判据而变。沿连续攻击追溯来源，无法代替对两种开场下整场结果的比较。估计全部开场的差异还须保留后来无人接话的争执。</p>
-<p class="keywords"><strong>关键词</strong>　公开指责、群际冲突、旁人参与、实际阅读、配对仿真</p>
+
+@media print {
+  html:lang(zh-CN) main > p { line-height:1.50; margin-bottom:2.45mm }
+  html:lang(zh-CN) #s11 { break-before:auto; margin-top:5mm }
+  html:lang(zh-CN) #s11~p { line-height:1.54 }
+  html:lang(en) #f20 td { padding:2.05pt 3.35pt }
+  html:lang(en) #f20~p { font-size:10.6pt; line-height:1.20; margin-bottom:2mm }
+  html:lang(en) #f20 .note { font-size:8.6pt; line-height:1.21 }
+  #f21 thead th { text-align:center; vertical-align:middle }
+  #f21 thead th:first-child { text-align:left }
+  #f21 td:first-child { width:23% }
+  #f21 td:nth-child(6),#f21 th:nth-child(6) { border-left:1px solid #b1c8c5 }
+  #f21 td:not(:first-child) { text-align:center }
+  #f15 th:last-child { width:21% }
+  #f15 td:nth-child(2) { white-space:normal }
+  #sub22 {break-before:page}
+}
+
+@media print {
+ #f13 thead th,#f14 thead th { vertical-align:bottom; white-space:normal !important; }
+ html:lang(en) #f13 th:nth-child(3), html:lang(en) #f14 th:nth-child(3) {width:28%}
+ html:lang(en) #f13 th:nth-child(5), html:lang(en) #f14 th:nth-child(4) {width:26%}
+ html:lang(en) #f21 thead th {line-height:1.23}
+ html:lang(zh-CN) #f21 thead th {word-break:keep-all;overflow-wrap:normal;white-space:normal}
+ html:lang(zh-CN) #f21 thead th:not(:first-child) {word-break:normal}
+ html:lang(en) #s11 {break-before:auto;margin-top:5mm}
+ html:lang(en) #filters thead th {white-space:normal;vertical-align:bottom}
+ html:lang(en) #filters thead th:last-child {width:24%}
+ html:lang(zh-CN) #sub29 {break-before:page;margin-top:0}
+ #filters td:nth-child(2) {text-align:left}
+ #sub30+p,#sub30+p+p,#sub30+p+p+p {break-inside:avoid}
+ #s9 + p {break-after:avoid}
+}
+
+@media print {
+  html:lang(zh-CN) #s10 {break-before:auto;margin-top:5mm}
+  #s10+p, #s10+p+p, #s10+p+p+p, #s11+p {break-inside:avoid}
+  html:lang(en) #sub25 {break-before:page;margin-top:0}
+  #sub29+p {break-inside:avoid}
+  html:lang(zh-CN) :is(#f13,#f14) thead th:first-child { min-width:4em; }
+  html:lang(zh-CN) #f21 thead th:first-child {min-width:10em}
+  html:lang(en) #f21 thead th {hyphens:none}
+}
+</style></head><body><header><p class="who">Cody · 中文工作论文 v1.1 · 2026-12-30 · AI 辅助修订 · 作者已核准公开 · 未经真人同行评审</p><h1>从点名到指责整个群体，公开争执会怎样改变？</h1><p class="sub"><strong>旁人参与和两组作者交替攻击的配对仿真研究</strong></p></header><nav><a href="#s1">摘要</a><a href="#sub10">新实验设计</a><a href="#s5">原验证</a><a href="#s9">三项实验</a><a href="#sub27">两条路径</a><a href="#s11">结论</a><a href="#s13">文献</a><a href="#sub36">全条件表</a></nav><main><h2 id="s1">摘要</h2>
+<p>在公开争执中，把回击从点名对手扩大到指责对方整个群体，会让更多旁人攻击外组吗？等最初两人停止发言、开场帖过期后，两组旁人交替发出的攻击会不会更常接续到后半场？</p>
+<p>我们把同一场八人争执模拟两次，固定可见关系、到场次序和随机抽签。模型假定旁人实际读到针对本人或本组的攻击时，当次更可能攻击。晚期接力要求三条攻击都在开场帖过期后发出，第二、第三位作者都实际读了前一条攻击，作者组别交替，最后一条出现在后半场。原研究比较了九种设定。我们另取 8,192 个场景，逐项检验以下三种改动，并考察三项合用的结果。第一，禁止组内攻击。第二，在有帖可读时固定进入争执的概率。第三，保留普通回复，但读到的人当次不再发言。</p>
+<p>三项合用后，与点名相比，群体指责使固定关系网中每场攻击外组的旁人平均多 0.179 人，晚期接力发生率高 0.781 个百分点。公共信息池中的相应差值为 0.224 人和 1.501 个百分点。在这个环境中，两种开场下的接力发生率都从四成以上降到了约 11% 至 12%。点名时降得更多，开场差因而比原规则下扩大了 0.989 个百分点。</p>
+<p>另有两场争执，早期攻击与晚期接力之间都隔着三条普通回复。我们在这两场中单独检验了隐藏全部普通回复的后果。在共用抽签下，原研究事后选出的第 446 场仍有一条接力的作者、时点和目标与原来相同，阅读路径却变了。追加核查中的第 902 场则没有留下晚期接力。</p>
+<p>在保留受指时更容易攻击这一假设的条件下，三项规则分别或同时改变后，两项平均增量都仍为正。作者组别交替不保证每位作者都曾受到指责。仿真无法识别报复动机或预测现实平台的净效果。</p>
+<p class="kw"><strong>关键词</strong>　公开指责、群际冲突、旁人参与、实际阅读、配对仿真</p>
 <h2 id="s2">1　引言</h2>
 <p>甲在公开讨论中指责乙推卸责任。乙可以回一句“推卸责任的是你”，也可以说“你们这群人都在推卸责任”。</p>
 <p>甲的同组成员原本只是旁人。读到第二句话，他也成了被指责的人。假定一位旁人受到指责时更容易发起攻击。单看这一次反应，乙扩大指责范围便可能招来更多回击。把时间拉长到整场争执，结果还会一样吗？</p>
-<p>假如这位旁人即使只看到乙点名甲，也会在几轮之后发起攻击，那么让他立即出手，改变了首次攻击的时间，却未必改变最后参与攻击的人数。他提前发出的帖子又会进入其他人的阅读范围。有人因此看到一条原本不存在的攻击，也有人错过了原本会读到的另一条帖子。</p>
+<p>假如乙只点名甲，这位旁人也可能在几轮之后发起攻击。那样一来，他在两种开场下都只算一名攻击者。提前发出的帖子却可能改变别人是否出手。有人因此看到一条原本不存在的攻击，也有人错过了原本会读到的帖子。</p>
 <p>当甲乙停止发言，最初的帖子也已过期，早期形成的差别还能留下多少？后来的人即使沿着同一条回复路径接连发起攻击，换一种开场也可能出现另一串攻击。反过来，一段看起来已经转为普通交谈的对话，换一种开场甚至可能不会形成。</p>
-<p>本文考察一次公开回击给旁人带来的影响。第一，把指责范围从个人扩大到整个群体，会不会增加整场参与攻击的旁人数？第二，最初两人停止发言、开场帖过期后，两组旁人交替发出的连续攻击是否更容易接续到后半场？</p>
+<p>本文问两个问题。扩大指责范围后，整场参与攻击的旁人会不会更多？开场帖过期后，两组旁人交替发出的攻击会不会更常接续到后半场？原研究计入所有发起攻击的旁人，其中有人只攻击过同组成员。为判断跨组参与是否也增加，新批次主要考察至少攻击过一次外组的旁人。</p>
 <p>要回答这两个问题，就连旁人始终没有开口的争执也值得记录。在事后选取的第 446 场仿真中，群体指责之后，旁人留下了 24 条帖子。换成点名回击，旁人一条也没有发。如果只收集有人接话的讨论，24 条帖子可以一条不漏地保留下来，与它对照的那场争执却会消失。</p>
 <p>这个例子只说明筛选可能丢失什么。要知道两种开场通常相差多少，我们把同一场争执模拟两次，对照所有场景的结果。再利用逐人逐帖的记录，检查开场时多出来的攻击者有多少在另一种开场下也会稍后出手，以及沿着后来留下的攻击链回溯，能否辨认哪些接力是改变开场后才出现的。</p>
+<p>这些差异可能依赖模型允许的行为。攻击同组成员会留下新的攻击帖。多一条帖子会提高读到争执的机会。一条普通回复也可能引出下一条发言。我们在新场景中分别和同时改变这三条规则，考察每种开场下接力有多常见，以及两种开场相差多少。</p>
 <h2 id="s3">2　从已发生的攻击到开场的影响</h2>
 <h3 id="sub1">2.1　旁人也可能成为指责对象</h3>
 <p>代理报复研究讨论的是，一名群体成员在原先的伤害发生后，向没有直接参与施害的另一群体成员实施报复（Lickel 等，2006）。Nawata 与 Yamaguchi（2011）在临时分组实验中考察对未直接施害者的处罚，并在第二项实验中允许参与者不罚，另行测量报复动机。</p>
@@ -172,13 +158,13 @@ th,td{white-space:normal}
 <p>Bakshy 等（2012）在信息分享研究中区分了信息的传播来源与接触信息的影响，后者通过随机改变展示机会来估计。本文改变的是开场指责范围，后续帖子由模型中的互动产生。我们据此分别记录接力沿哪条阅读路径形成，以及换一种开场后同一场争执还有没有接力。即使两次都有接力，作者和路径也可以不同。</p>
 <h3 id="sub4">2.4　为什么从开场取样</h3>
 <p>旁人是否接话发生在回击之后，以它为条件筛选可能改变两组的构成（Montgomery 等，2018）。若能同时观察两种开场下的发帖情况，还可以把两边都有人接话、只有一边有人接话和两边都没人接话的场景分开（Frangakis 与 Rubin，2002）。这使我们可以直接比较三种做法，即保留所有开场、每边分别保留有人接话的开场、只保留两边都有人接话的开场。</p>
-<p>本文把上述区分放进同一场公开争执。一条新帖既记录了一个人的行动，也改变了后来的人可能读到的内容。我们考察这种双重作用下，从发帖记录判断参与，从攻击来源辨认接力增量，以及从有人回复的讨论估计整体差异，各自需要哪些对照。</p>
+<p>一条新帖记录了作者的行动，也改变了下一位读者的选择。我们把写帖的人、他实际读到的帖子和另一种开场下同一人的经历对应起来。这样可以区分谁只是提前出手、哪场争执多了接力，以及哪些争执会在按回复取样时消失。</p>
 <h2 id="s4">3　研究设计与比较方法</h2>
 <p>即使能随机分配开场，研究者通常也只能看到一场争执在其中一种开场下的经过。两组总量可以用来估计平均差，却不足以把同一人的两种经历一一配上（Lu 等，2018）。配对仿真允许我们在写明配对规则后同时生成两种经历，并记录每次阅读和沉默。选用八人的有限场景，是为了能逐条核对分岔发生在哪里。这里用仿真考察给定行为规则可能产生的集体结果，不作真实平台的效果预测。</p>
 <h3 id="sub5">3.1　同一场争执的两种开场</h3>
-<p>模型有 A、B 两组，每组四人。开场时，A0 点名攻击 B0。随后 B0 公开回击。在点名条件下，B0 只指责 A0。在群体指责条件下，B0 指责整个 A 组，包括 A0、A1、A2 和 A3。两次回击同为攻击帖，展示规则相同。<strong>两次模拟唯一主动改变的是 B0 这条帖子的指责范围。</strong></p>
+<p>模型有 A、B 两组，每组四人。开场时，A0 点名攻击 B0。随后 B0 公开回击。在点名条件下，B0 只指责 A0。在群体指责条件下，B0 指责整个 A 组，包括 A0、A1、A2 和 A3。两次回击同为攻击帖，展示规则相同。每组开场对照中唯一主动改变的是 B0 这条帖子的指责范围。</p>
 <p>此后，A0 和 B0 仍会到场阅读，但不能再发帖。其余六人是旁人。每轮将八人随机排序，每人到场一次，共十轮。下文的“第 7 次到场”指全场第七次有人到场。此时仍在第一轮，这个人刚刚第一次到场。</p>
-<p>两次模拟共用人物、可见关系、到场次序和底层抽签。同一个人在同一次到场时，使用相同的行动随机数。同一时点发出的帖子即使内容不同，也共用相应的随机排序值。前面的人只要发了不同的帖子，后面的人就可能读到不同内容。<strong>固定抽签保留了逐人对照，也允许两场讨论从第一次行动变化后逐步分岔。</strong> 这种配对决定了怎样认定某个人提前出手或只在一种开场下攻击。</p>
+<p>两次模拟共用人物、可见关系、到场次序和底层抽签。同一个人在同一次到场时，使用相同的行动随机数。同一时点发出的帖子即使内容不同，也共用相应的随机排序值。前面的人只要发了不同的帖子，后面的人就可能读到不同内容。固定抽签保留了逐人对照，也允许两场讨论从第一次行动变化后逐步分岔。 这种配对决定了怎样认定某个人提前出手或只在一种开场下攻击。</p>
 <h3 id="sub6">3.2　旁人能读到什么</h3>
 <p>开场两帖只在前 8 次到场时可读。旁人新发的帖子从下一次到场起，最多保留 16 次到场。例如，第 7 次发出的帖子可读到第 23 次。只要有人在它过期前读到并回复，新的回复就有自己的可读期限。</p>
 <p>每位读者只能读别人的帖子。在<strong>固定关系网</strong>（下称固定网）中，每人能看到一名同组成员和两名外组成员的帖子。两组成员分别随机排成环，每人可见本组下一位、对组同一位置和下一位置的成员。可见关系有方向，读者能看到一位作者，这位作者未必也能看到他。在<strong>公共信息池</strong>（下称公共池）中，其余七人的帖子都可以进入阅读范围。</p>
@@ -186,7 +172,7 @@ th,td{white-space:normal}
 <h3 id="sub7">3.3　读到之后怎样行动</h3>
 <p>旁人读到争执帖后，可以沉默、作普通回复或发起攻击。普通回复是模型中不含攻击的发言。模型不判断它是在劝和、附和还是谈论别的事。</p>
 <p>旁人每次到场时，以相同概率抽取两套行动倾向中的一套。以读到普通回复为例，两套倾向下的攻击概率分别为 5% 和 20%，平均为 12.5%。表 1 给出两套倾向的平均概率。具体抽签方法见附录。</p>
-<figure id="f1"><figcaption><strong>表 1　固定网与公共池基准设定下，旁人读帖后的行动概率</strong></figcaption><div aria-label="表 1　固定网与公共池基准设定下，旁人读帖后的行动概率" class="wide" role="region" tabindex="0"><table>
+<figure id="f1"><figcaption><strong>表 1　固定网与公共池基准设定下，旁人读帖后的行动概率</strong></figcaption><div aria-label="表 1　固定网与公共池基准设定下，旁人读帖后的行动概率" class="scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">实际读到的内容</th>
@@ -222,17 +208,27 @@ th,td{white-space:normal}
 <p>指责范围只有在实际读者对受指与否作出不同反应时，才会改变发帖行为。关闭这项反应，旁人只按所读内容是攻击还是普通回复来行动。两次模拟的首次行动相同，以后面对的可读帖子和抽签也相同，因而发帖行为始终一致。80 对公共池检查场景符合这项预期。</p>
 <p>提高受指读者当次攻击的概率是模型输入。它没有规定这位旁人本场会不会另找机会出手，也没有规定一条新帖会让下一位读者看到什么。模型中的概率用于比较这些可能性，未经真实平台数据校准。</p>
 <h3 id="sub8">3.4　两项主要结果与补充判据</h3>
-<p><strong>参与按人计。</strong> 每场六位旁人，不论是否读到争执、是否发言，均纳入观察。每人只要发起过一次攻击就计一人，攻击同组成员也计入。同一人在一场内发十条攻击帖仍只计一人。跨场加总时，一名旁人在一场中的记录称为一个人场。每种主要设定可逐一对照 1,024 × 6 = 6,144 个人场。</p>
-<p><strong>接力按场计。</strong> 三条攻击须全部发于第 8 次到场之后。第二条的作者实际读了第一条，第三条的作者实际读了第二条。三条帖子的作者所属组别依次为 A、B、A 或 B、A、B。第一条和第三条可以由同一个人发出。只要有一次这样的接力以第 41 至 80 次到场中的攻击收尾，就记这一场有晚期跨组接力。</p>
+<p><strong>参与按人计。</strong> 六位旁人均纳入观察，包括从未发言和从未读到争执的人。原研究中，每人只要发起过一次攻击就计一人，攻击同组成员也计入。同一人在一场内发十条攻击帖仍只计一人。一名旁人在一场中的记录称为一个人场。原验证批次的九种主要设定中，每种各有 1,024 × 6 = 6,144 个人场，逐一对照两种开场。第 3.6 节说明新批次如何另计攻击外组的人数。</p>
+<p><strong>接力按场计。</strong> 三条攻击须全部发于第 8 次到场之后。第二条的作者实际读了第一条，第三条的作者实际读了第二条。三条帖子的作者所属组别依次为 A、B、A 或 B、A、B。第一条和第三条可以由同一个人发出。只要有一次这样的接力以第 41 至 80 次到场中的攻击收尾，就记这一场有晚期接力。这里的交替指作者的组别，不要求每一击都指向外组。</p>
 <p>为什么从第 41 次开始计末条？直接回复开场帖的发言最晚出现在第 8 次到场，可读至第 24 次。回复这些发言的帖子最晚出现在第 24 次，可读至第 40 次。因此，到了第 41 次，开场帖及前两代回复均已退出阅读范围。</p>
 <p>另设一项更严格的判据。三条攻击必须出自三位不同作者，而且每位作者当次读到的攻击都指向本人或本组。要核对第一位作者是否受到了指责，需要再向前查一条帖子。</p>
 <p><strong>来源沿实际阅读路径判定。</strong> 从一条接力的第一条攻击向前追查当时读到的帖子。若能沿连续的攻击追到前 8 次到场中某位旁人的攻击，就称为旧链。若先遇到普通回复，就称为新起。新起只说明这一条分支上连续攻击曾经中断，其他分支上可能一直有人在攻击。一场争执中可以只有旧链、只有新起、两类都有，或没有晚期接力。</p>
-<h3 id="sub9">3.5　预定比较与事后核查</h3>
+<h3 id="sub9">3.5　原研究的预定比较与事后核查</h3>
 <p>两批早期仿真用于形成研究问题。随后固定主要结果、样本量、比较方法和停止条件，使用随机种子 7294311 运行原验证批次。随机种子用来确定整批模拟的抽签序列。相同种子和场号下可以重建同一场景。</p>
 <p>正式比较包括固定网和八种公共池设定，每种各 1,024 对场景。两项主要结果共 18 项比较，按 Bonferroni 方法共同控制 5% 的名义错误率。以场景为配对单位，差值一律用群体指责减点名。人数差用逐场差值的样本标准误计算近似同时置信区间。接力只记有无，采用双侧精确 McNemar 检验，报告校正后的概率值及发生率差的保守同时置信区间。发生率的分母包含开场后无人发帖的场景。</p>
 <p>严格接力、来源分类、首次攻击的早晚和直接改变行动的判据也在运行前写定，用于描述和检查结果对设定的依赖。九种主要设定共 9,216 对，另有补充设定 1,760 对，合计 10,976 对。按事前条件触发的三项局部比较各 512 对，另计 1,536 对。各设定共享场号，不能把合计的 12,512 对视作同样多的独立争执。</p>
 <p>看到原结果后，我们逐场检查了接力作者、来源的变化以及按发帖情况筛选样本的后果。为查明其中一种阅读路径在更换抽签序列后是否仍会出现，我们另行写定核查标准，在同一固定网设定下更换四个随机种子，每批模拟 1,024 对场景。追加批次与原来的 18 项比较分列。附表 C 汇总原验证批次及局部比较的设定。</p>
-<figure id="f2"><figcaption><strong>表 2　各项比较的依据和解释范围</strong></figcaption><div aria-label="表 2　各项比较的依据和解释范围" class="wide" role="region" tabindex="0"><table>
+<h3 id="sub10">3.6　新批次如何检验三条规则</h3>
+<p>前述比较完成后，我们依据原结果和对模型的质疑，另写运行前方案。原验证批次和第 6 节的路径核查均已看过。新方案单独检验三个问题，原检验组不作扩充。方案在本地写定，未公开预注册。</p>
+<p><strong>只允许攻击外组。</strong> 新批次的所有条件都保留了同一条行为假设。旁人读到针对自己或本组的攻击时，当次从沉默的概率中划出 15 个百分点给攻击。接下来才决定能否发出这条攻击。原规则允许攻击同组作者或其全组。若只在计数时排除这些攻击，它们仍有机会被别人读到。我们改在发帖前拦下所有指向同组的攻击。主条件让当事人沉默，补充条件让他改发普通回复，保留这次发帖。两种做法都不把攻击改向外组。</p>
+<p><strong>先决定看不看争执。</strong> 原规则下，某位读者当次有 k 条合格帖子，读到争执的概率为 k/(k+1)。增加一条帖子的边际作用为 1/[(k+1)(k+2)]。改动后，无帖可读仍然读无关内容。有帖时先按固定概率选择是否读争执，再从合格帖子中读原先排名最前的一条。这个概率取自原验证批次点名条件下所有有帖可读的旁人到场，按次平均 k/(k+1)，固定网为 59.92%，公共池为 80.25%。两种开场在同一次到场共用原无关项的排序抽签。另以 50% 和 75% 对照。校准保留一项平均值，单条帖子的机会可能上升，多帖时可能下降。全程读帖总数并未固定。模型中的人仍按计划到场，不存在永久退出。</p>
+<p><strong>普通回复可读，读后不发言。</strong> 主条件保留普通回复的排序和 16 次到场的可读期限。读者若进入争执并读到普通回复，当次不发言，也不再看第二条。下文称为“只占阅读机会”。另设三种条件。隐藏时，发帖仍有记录，别人却看不到。只允许接着交谈时，读者可以沉默或继续作普通回复，原会转为攻击的抽签全部改发普通回复，当次发帖概率不变。缩短展示时，只把可读期限从 16 次到场改为 1 次。模型没有给普通回复附加语义。</p>
+<p><strong>样本与配对。</strong> 新取种子 7294316 至 7294323，每个种子取场号 0–1023。每个场景分别用于固定网和公共池。三项主改动各有开关，共八种组合，加上上述六种补充条件，共 14 种。两种网络合计 229,376 对开场，独立抽样单位仍为 8,192 个场景键。同一场景键下所有条件共用原来的抽签安排。第 446、902 场另行对照，不进入新样本。</p>
+<p><strong>比较的对象。</strong> 禁止组内攻击会直接排除一类原来计入参与的行为。为在所有条件下比较同一种行为，新批次主要数至少攻击过一次外组的旁人，点名外组成员和指责整个外组都计入。所有攻击者的计数保留在附表 D。另一项主要结果仍为晚期接力，按作者组别交替判断。</p>
+<p>在每一场中，用群体指责下的结果减去点名下的结果，得到开场差。再用改动规则后的开场差减去原规则下的开场差，得到差中差。前者回答扩大指责范围以后怎样，后者回答改动规则后这一影响变了多少。</p>
+<p>两种网络各有五个主要条件，即原规则、逐项改动和三项合用。每项结果估计五个开场差及四个相对原规则的差中差，共 36 项。按逐场差值的样本标准差除以 8,192 的平方根计算标准误，以标准正态 1 − 0.05/72 分位数约 3.197 构造近似 95% 同时置信区间。非零场数不足 30 时只作描述。最少的一项有 35 场，正态近似在此处尤其需要谨慎。区间以校准值为给定，不计校准误差。旧批次的二元检验和区间构造保留原方法。新旧两组检验分列。</p>
+<p>生成新资料前，新实现与原批次两种网络的 4,096 条轨迹逐次比对，另核第 902 场。生成后另写程序读取全部 458,752 条轨迹，按实际作者、目标和所读父帖重建统计。每个种子每隔 128 个场号抽查一场，并纳入所有两种开场下宽口径或严格口径接力有无不同的场景，逐次复核可读候选和排序。</p>
+<figure id="f2"><figcaption><strong>表 2　各项比较的依据和解释范围</strong></figcaption><div aria-label="表 2　各项比较的依据和解释范围" class="scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">依据</th>
@@ -271,12 +267,17 @@ th,td{white-space:normal}
 <td>改变所试条件后，哪些排序会反转</td>
 <td>哪组参数最符合真实平台</td>
 </tr>
+<tr>
+<td>新批次的 36 项比较</td>
+<td>改变规则后，开场差是否保留、改变多少</td>
+<td>若旁人主动退出或平台降低此类帖子的可见度，结果会怎样</td>
+</tr>
 </tbody>
-</table></div><p class="foot"><em>追加批次不并入原 18 项主比较。符合路径条件的场数与接力的净增量分开计算。</em></p></figure>
-<h2 id="s5">4　旁人参与和晚期接力的配对结果</h2>
-<h3 id="sub10">4.1　九种设定中参与人数均有增加，晚期接力仅固定网通过校正</h3>
+</table></div><p class="note"><em>衡量参与人数时，原研究的 18 项比较计入所有攻击者，新批次的 36 项比较只计至少攻击过一次外组的旁人。两组比较分别作多重比较校正。另四批核查阅读路径的资料单独报告，符合路径条件的场数与接力净增量分别计算。</em></p></figure>
+<h2 id="s5">4　原验证批次的旁人参与和晚期接力</h2>
+<h3 id="sub11">4.1　九种设定中参与人数均有增加，晚期接力仅固定网通过校正</h3>
 <p>九种设定中，改为指责整个群体后，平均每场多 0.078 至 0.192 位旁人发起攻击。九个均差的近似 95% 同时置信区间均在零以上。表 3 列出行为规则相同、可见范围不同的两个设定。全部九种设定列于附表 A 和附表 B。</p>
-<figure id="f3"><figcaption><strong>表 3　两种展示环境下的主要结果，每行 1,024 对场景</strong></figcaption><div aria-label="表 3　两种展示环境下的主要结果，每行 1,024 对场景" class="wide" role="region" tabindex="0"><table>
+<figure id="f3"><figcaption><strong>表 3　两种展示环境下的主要结果，每行 1,024 对场景</strong></figcaption><div aria-label="表 3　两种展示环境下的主要结果，每行 1,024 对场景" class="scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">结果与展示环境</th>
@@ -316,16 +317,16 @@ th,td{white-space:normal}
 <td style="text-align: right;">−0.572 至 1.957</td>
 </tr>
 </tbody>
-</table></div><p class="foot"><em>人数的区间采用正态近似，接力发生率差的区间采用保守构造。区间单位同差值列。公共池指基准设定。</em></p></figure>
+</table></div><p class="note"><em>人数的区间采用正态近似，接力发生率差的区间采用保守构造。区间单位同差值列。公共池指基准设定。</em></p></figure>
 <p>在固定网中，群体指责下有 73 场攻击人数增加，951 场持平，没有一场减少。增加的 197 人场集中在这 73 场里，平均每场多 2.70 人。以全部 1,024 对为分母，平均每场增加 0.192 人。</p>
 <p>公共池中，每场攻击人数从 4.966 人增至 5.044 人。其中有 35 场增加，988 场持平，另有 1 场减少。即使模型只在读者受到指责时提高攻击概率，整场参与攻击的人数也可能下降。</p>
 <p>晚期接力的九项比较中，只有固定网的差异通过了多重比较校正。接力发生率从 16.21% 升到 17.68%。15 场只在群体指责下出现接力，没有一场只在点名下出现，校正后 <em>p</em> = 0.00110。公共池基准的发生率从 42.29% 升到 42.97%，校正后 <em>p</em> = 0.281。</p>
 <p>两种环境的点名基线已经不同。公共池里每人能看到更多作者的帖子，参与和接力的基线也都更高。表 3 只检验各自环境中的开场差异。要判断固定网中的增幅是否大于公共池，还须直接比较两个增幅。</p>
-<h3 id="sub11">4.2　当即加入攻击的人，有多少本来就会出手</h3>
+<h3 id="sub12">4.2　当即加入攻击的人，有多少本来就会出手</h3>
 <p>先看公共池基准。两种开场下，旁人一共发出 11,939 条和 12,239 条攻击帖。多出的 300 条攻击中，按每人每场的第一条计数，首次攻击净增 80 条，其后的重复攻击净增 220 条。</p>
 <p>这 80 个人场是双向变化相抵后的净数。表 4 按人对照两次经历，81 个人场只在群体指责下攻击，1 个人场只在点名时攻击。两次都出手的旁人中，有 135 个人场在群体指责下更早攻击，6 个人场在点名时更早攻击。</p>
 <p>只在群体指责下攻击的 81 个人场合计发出 160 条攻击帖，含 79 条重复攻击。只在点名时攻击的是第 370 场的 A1，他只发过一条攻击帖。因此，220 条重复攻击净增量中，其余 141 条来自两种开场下都出手的旁人。</p>
-<figure id="f4"><figcaption><strong>表 4　同一位旁人在同一场争执中的首次攻击（人场）</strong></figcaption><div aria-label="表 4　同一位旁人在同一场争执中的首次攻击（人场）" class="wide" role="region" tabindex="0"><table>
+<figure id="f4"><figcaption><strong>表 4　同一位旁人在同一场争执中的首次攻击（人场）</strong></figcaption><div aria-label="表 4　同一位旁人在同一场争执中的首次攻击（人场）" class="scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">两种开场下的行为</th>
@@ -370,16 +371,16 @@ th,td{white-space:normal}
 <td style="text-align: right;">6,144</td>
 </tr>
 </tbody>
-</table></div><p class="foot"><em>每场六名旁人，按场号、人物、到场次序和抽签逐一配对。只有在两次模拟中都攻击过的人才比较早晚。“只在”限于观察的 80 次到场。仅凭两组累计人数无法恢复表内分类，见第 8.3 节。</em></p></figure>
+</table></div><p class="note"><em>每场六名旁人，按场号、人物、到场次序和抽签逐一配对。只有在两次模拟中都攻击过的人才比较早晚。“只在”限于观察的 80 次到场。仅凭两组累计人数无法恢复表内分类，见第 9.3 节。</em></p></figure>
 <p>有些旁人在两次模拟的同一次到场中都读到了开场回击。他们在点名时沉默，群体指责时转为攻击。在公共池，这样的 128 个人场里，98 个在点名时也会稍后攻击，只有 30 个在点名时一直没有攻击。若把开场时每一位改为攻击的旁人都计作整场新增，便会把 98 次提前也算进去。</p>
 <p>固定网中，两类人的多少正好相反。同样从沉默改为攻击的 95 个人场里，28 个在点名条件下稍后也会出手，67 个只在群体指责下攻击。即使当次行动遵循相同规则，整场结果仍取决于旁人在另一种开场中还有什么机会。</p>
-<p>公共池的总体排序也不适用于每一批人。扣除上述 128 个人场后，首次攻击提前的有 37 个，只在群体指责下攻击的有 51 个。这是按开场以后的行为作的分解。新帖会改变可读内容，也会改变其他帖子被读到的机会，余下的差异无法全部归为间接传播。</p>
-<h3 id="sub12">4.3　固定网新增的 15 场接力由谁完成</h3>
+<p>把公共池中这 128 个人场单独列出，其余旁人中的排序就反了。37 个人场在群体指责下提前攻击，51 个人场只在群体指责下攻击。这一分组依据开场后实际发生的行为。多出来的帖子既改变可读内容，也改变其他帖子被读到的机会，余下的变化不能全归于间接传播。</p>
+<h3 id="sub13">4.3　固定网新增的 15 场接力由谁完成</h3>
 <p>固定网 1,024 对场景中，有 15 对只在群体指责下出现晚期接力。下文把这 15 场称为新增接力的场景。它们全都落在攻击人数增加的 73 场之内。另有 58 场同样多了攻击者，晚期接力的有无却没有改变。</p>
 <p>我们事后逐条核对接力作者，发现每场至少有一位接力作者在点名条件下全场没有攻击过。其中 12 场的重合由判据直接保证。</p>
 <p>点名时，7 场没有旁人发帖，5 场只有普通回复。在这 12 场中，旁人原本的攻击人数为零，群体指责下的每一位接力作者自然都满足条件。余下 3 场在点名时已有旁人攻击，核对具体作者才有区分力。例如，第 680 场在点名时只有 A2 攻击过，群体指责下有一条接力由 B1、A3 和 B3 完成。我们没有在开场相同的条件下另行改变谁能参加，因此不能由这 15 场的重合推断增员导致了接力。</p>
 <p>这 15 场中，有几场出现过第三位接力作者？7 场只有两人往返，8 场有过至少一次三位不同作者的接力。即使三位作者各不相同，也可能没有一位受到自己所读帖子的指责。</p>
-<figure id="f5"><figcaption><strong>表 5　第 324 场中一条由三位不同作者完成的接力</strong></figcaption><div aria-label="表 5　第 324 场中一条由三位不同作者完成的接力" class="wide" role="region" tabindex="0"><table>
+<figure id="f5"><figcaption><strong>表 5　第 324 场中一条由三位不同作者完成的接力</strong></figcaption><div aria-label="表 5　第 324 场中一条由三位不同作者完成的接力" class="scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">全场到场序号</th>
@@ -410,11 +411,11 @@ th,td{white-space:normal}
 </tbody>
 </table></div></figure>
 <p>B3 属于 B 组，A1 属于 A 组，两人读到的攻击都指向另一组。第三位作者 B1 与 B3 同组，但 A1 点名的只是 B3。三位作者的组别按 B、A、B 交替，三次阅读却都没有触发受指后的概率调整。</p>
-<p>把严格判据用于固定网全部 1,024 对场景，两种开场下符合要求的是同一批 20 场，两边均无独有场景。有晚期接力但没有严格接力的场数由 146 增至 161。<strong>此次观察到的增量只出现在较宽的判据下。</strong></p>
+<p>把严格判据用于固定网全部 1,024 对场景，两种开场下符合要求的是同一批 20 场，两边均无独有场景。有晚期接力但没有严格接力的场数由 146 增至 161。此次观察到的增量只出现在较宽的判据下。</p>
 <h2 id="s6">5　沿攻击链追溯，能辨认哪些接力是新增的吗</h2>
-<h3 id="sub13">5.1　有旧链的 63 场里，54 场在点名时已有接力</h3>
+<h3 id="sub14">5.1　有旧链的 63 场里，54 场在点名时已有接力</h3>
 <p>研究一条接力的来历，可以沿实际阅读路径逐帖追查。判断它所在的场景是否新增了接力，则要看另一种开场下整场有没有接力。表 6 比较两种判断。这里的旧链只需沿连续攻击追到前 8 次到场中的旁人攻击，并不要求这位旁人读过开场回击。</p>
-<figure id="f6"><figcaption><strong>表 6　固定网中晚期接力来源的逐场对照</strong></figcaption><div aria-label="表 6　固定网中晚期接力来源的逐场对照" class="wide" role="region" tabindex="0"><table>
+<figure id="f6"><figcaption><strong>表 6　固定网中晚期接力来源的逐场对照</strong></figcaption><div aria-label="表 6　固定网中晚期接力来源的逐场对照" class="scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">点名时的情况</th>
@@ -467,20 +468,55 @@ th,td{white-space:normal}
 <td style="text-align: right;">1,024</td>
 </tr>
 </tbody>
-</table></div><p class="foot"><em>每格是一对一匹配的场景数。行表示点名时的分类，列表示群体指责时的分类。两次模拟即使归入同一类，具体的接力作者或阅读路径仍可能不同。</em></p></figure>
+</table></div><p class="note"><em>每格是一对一匹配的场景数。行表示点名时的分类，列表示群体指责时的分类。两次模拟即使归入同一类，具体的接力作者或阅读路径仍可能不同。</em></p></figure>
 <p>看表 6 的第一行，点名时没有接力、群体指责时出现接力的 15 场中，9 场只有旧链，6 场只有新起。后 6 场的每一条晚期接力往前追，都先遇到普通回复。</p>
-<p>再看最后一行。群体指责下有旧链的共 63 场，其中 59 场只有旧链，4 场两类都有。<strong>这 63 场里，54 场在点名时就有接力。</strong> 因此，若拿有无旧链辨认整场是否新增接力，63 场只认对 9 场，另有 6 场会被漏掉。这里对照的是一场争执中有无接力，两次模拟可以由不同的人完成不同的接力。</p>
+<p>群体指责下有 63 场能把至少一条接力沿攻击链追到早期，其中 59 场只有旧链，4 场两类都有。若用这 63 场来辨认新增接力，会选入 54 场点名时就有接力的争执，只认对 9 场，还漏掉 6 场。我们对照的是整场有无接力，两种开场下完成接力的人和路径都可能不同。</p>
 <p>表中还有一场接力本来就有，来源却变了。第 509 场在点名时只有新起接力，群体指责时又有了旧链，转入“两类都有”。因此，有旧链的场数从 53 增至 63，净增 10 场，其中 9 场才是从无接力变为有接力。“仅新起”的场数则由 113 增至 118，净增 5 场，少于新增接力中只有新起的 6 场。</p>
-<h3 id="sub14">5.2　普通回复隔开了哪两次攻击</h3>
+<h3 id="sub15">5.2　普通回复隔开了哪两次攻击</h3>
 <p>第 446 场是从上述 6 场中事后选出的一个例子。第 7 次到场，A2 在两次模拟中都读到了 B0 的回击。B0 只点名 A0 时，A2 沉默，旁人整场没有发帖。B0 指责整个 A 组时，A2 受指，转而攻击 B0。图 1 从群体指责下的 24 条旁人帖中取出一条分支。</p>
-<figure id="f7"><figcaption><strong>图 1　第 446 场中，从开场回击到晚期接力的一条阅读路径</strong></figcaption><div aria-label="图 1　第 446 场中，从开场回击到晚期接力的一条阅读路径" class="wide" role="region" tabindex="0"><div class="chain"><div class="node attack"><small>第 7 次</small><b>A2</b><div>攻击</div></div><div class="node ordinary"><small>第 13 次</small><b>A1</b><div>普通回复</div></div><div class="node ordinary"><small>第 27 次</small><b>B1</b><div>普通回复</div></div><div class="node ordinary"><small>第 35 次</small><b>A3</b><div>普通回复</div></div><div class="node attack"><small>第 46 次</small><b>B2</b><div>攻击</div></div><div class="node attack"><small>第 49 次</small><b>A3</b><div>攻击</div></div><div class="node attack"><small>第 64 次</small><b>B2</b><div>攻击</div></div></div></div><p class="foot"><em>从左到右，后一位作者实际读了前一条帖子。图中只列出群体指责下 24 条旁人帖中的 7 条。相邻两次发帖之间，其他分支上仍可能有人发言。</em></p></figure>
+<figure id="f7"><figcaption><strong>图 1　第 446 场中，从开场回击到晚期接力的一条阅读路径</strong></figcaption><div aria-label="图 1　第 446 场中，从开场回击到晚期接力的一条阅读路径" class="scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">全场到场序号</th>
+<th scope="col">7</th>
+<th scope="col">13</th>
+<th scope="col">27</th>
+<th scope="col">35</th>
+<th scope="col">46</th>
+<th scope="col">49</th>
+<th scope="col">64</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>发帖人</td>
+<td>A2</td>
+<td>A1</td>
+<td>B1</td>
+<td>A3</td>
+<td>B2</td>
+<td>A3</td>
+<td>B2</td>
+</tr>
+<tr>
+<td>发帖行为</td>
+<td>攻击</td>
+<td>普通回复</td>
+<td>普通回复</td>
+<td>普通回复</td>
+<td>攻击</td>
+<td>攻击</td>
+<td>攻击</td>
+</tr>
+</tbody>
+</table></div><p class="note"><em>从左到右，后一位作者实际读了前一条帖子。图中只列出群体指责下 24 条旁人帖中的 7 条。相邻两次发帖之间，其他分支上仍可能有人发言。</em></p></figure>
 <p>第 7 次发出的攻击最晚只能读到第 23 次。到第 46 次，B2 读到的又是哪一条？沿图 1 所示分支，三条普通回复将两次攻击之间相隔的 39 次到场分成 6、14、8 和 11 四段，每段都在一条帖子的可读期限内。</p>
 <p>第 46 次到场时，B2 读到了 A3 在第 35 次发出的普通回复。读这条帖没有受指加成，B2 仍然攻击了整个 A 组。接着 A3 攻击 B2，B2 再攻击 A 组。最后三条构成晚期接力。</p>
 <p>中断的是图中这条分支上的连续攻击。核对开场帖仍可见的前 8 次到场，只有 A2 读过 B0 的回击。B2 没有读过它，却在第 18 次到场时就在另一条分支上攻击了 B1。第 46 次是图中连续攻击重新开始的时点，B2 本人此前已经出手。</p>
 <p>两种开场下旁人行为的分岔发生在第 7 次。我们改变的是开场指责范围，未单独撤下过第 35 次的普通回复。仅凭这条路径，无法判断撤下回复后整场还会不会出现接力。</p>
-<h3 id="sub15">5.3　如果只保留有人接话的争执</h3>
+<h3 id="sub16">5.3　如果只保留有人接话的争执</h3>
 <p>第 446 场在群体指责时留下 24 条旁人帖，点名时一条也没有。只收集有人接话的争执，可能保留这 24 条帖子，也可能把它们全部排除。两种筛法各在比较什么？表 7 将普通回复和攻击都计作发帖。</p>
-<figure id="f8"><figcaption><strong>表 7　按两种开场下旁人是否发帖划分固定网场景</strong></figcaption><div aria-label="表 7　按两种开场下旁人是否发帖划分固定网场景" class="wide" role="region" tabindex="0"><table>
+<figure id="f8"><figcaption><strong>表 7　按两种开场下旁人是否发帖划分固定网场景</strong></figcaption><div aria-label="表 7　按两种开场下旁人是否发帖划分固定网场景" class="scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">旁人发帖情况</th>
@@ -531,9 +567,9 @@ th,td{white-space:normal}
 <p><strong>两边分别筛选。</strong> 点名时保留 811 场，群体指责时保留 839 场。所有出现接力的场景都还在，发生率分别为 166/811（20.47%）和 181/839（21.57%），相差约 1.10 个百分点。第 446 场的 24 条旁人帖一条没丢，丢掉的是与它对应的那场无人接话的争执。</p>
 <p><strong>两边都有人接话才保留。</strong> 此时只剩 811 对场景，接力发生率分别为 166/811（20.47%）和 174/811（21.45%），相差约 0.99 个百分点。共排除 213 对，其中 185 对在两种开场下都无人发帖，另 28 对只有群体指责时有人发帖。后面这 28 对里有 7 场新增接力，第 446 场也在其中。</p>
 <p>前一种比较的两组争执构成不同，后一种只涉及两种开场下都会有人接话的争执。若要比较全部开场，分母应是 1,024 对，差值为 1.465 个百分点。两种筛法在本批中都得到较小的差值，不能据此推定其他样本中的变化方向。</p>
-<h3 id="sub16">5.4　两种遗漏有多少重合</h3>
+<h3 id="sub17">5.4　两种遗漏有多少重合</h3>
 <p>如果靠连续的攻击链辨认新增接力，会漏掉 6 场。如果要求两边都有旁人发帖，会排除 7 场。逐场核对，二者重合 5 场。包括第 446 场在内，这 5 场在点名时无人接话，群体指责时的晚期接力又都在普通回复后新起。</p>
-<figure id="f9"><figcaption><strong>表 8　固定网新增的 15 场接力按发帖情况和来源交叉分类</strong></figcaption><div aria-label="表 8　固定网新增的 15 场接力按发帖情况和来源交叉分类" class="wide" role="region" tabindex="0"><table>
+<figure id="f9"><figcaption><strong>表 8　固定网新增的 15 场接力按发帖情况和来源交叉分类</strong></figcaption><div aria-label="表 8　固定网新增的 15 场接力按发帖情况和来源交叉分类" class="scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">点名时的情况</th>
@@ -565,7 +601,7 @@ th,td{white-space:normal}
 </table></div></figure>
 <p>第 240 场在点名时已有旁人发帖，新增接力却只有新起这一种来源。另有 2 场在点名时无人接话，群体指责下的接力却能连续追到早期攻击。其余 7 场两种办法都能保留。</p>
 <h2 id="s7">6　更换随机种子后，普通回复衔接的路径能否再现</h2>
-<h3 id="sub17">6.1　追加核查的范围</h3>
+<h3 id="sub18">6.1　追加核查的范围</h3>
 <p>第 446 场是事后从结果中挑出的例子。表 6 已表明，连续攻击中断过的场景也可能在改变开场后新增接力。我们进一步问，换一批抽签，还能否沿同一条阅读路径，从读到开场回击后改为攻击的旁人，经过普通回复，追到晚期接力？核查前写定以下三项条件。</p>
 <ol>
 <li>点名时，整场没有旁人发帖。</li>
@@ -573,9 +609,9 @@ th,td{white-space:normal}
 <li>沿其中至少一条接力回溯，能找到一位在两次模拟的同一次到场都读到了开场回击的旁人。他在点名时沉默，在群体指责时改为攻击。从这次攻击到晚期接力，<strong>普通回复须出现在同一条实际阅读路径上</strong>。</li>
 </ol>
 <p>三项同时满足才计为同类场景。我们再看同一条阅读路径上的发言顺序。最初那位从沉默改为攻击的旁人发帖后，是否紧接着至少三条普通回复，此后一直是攻击，直至形成晚期接力？其中又有几场恰好隔着三条普通回复？每项都按场去重，不要求人物和时点与原例相同。</p>
-<h3 id="sub18">6.2　追加 4,096 对中有 11 场符合条件</h3>
+<h3 id="sub19">6.2　追加 4,096 对中有 11 场符合条件</h3>
 <p>原验证批次中有 5 场符合三项条件，只有第 446 场恰好隔着三条普通回复。两批参与选题的历史资料中，各有 1 场符合三项条件，均未出现上述排列。历史轨迹只需核对一边有接力、另一边没有的 14 对，因其余场景不可能同时满足前两项条件。按照核查前的约定，历史资料中未找到恰好三条的排列，便启用预先选定的四个新种子，每个运行 1,024 对。固定网的生成规则、行为概率和观察期限均不变。</p>
-<figure class="dense" id="f10"><figcaption><strong>表 9　换用不同随机种子后的逐批结果，每批 1,024 对场景</strong></figcaption><div aria-label="表 9　换用不同随机种子后的逐批结果，每批 1,024 对场景" class="wide" role="region" tabindex="0"><table>
+<figure id="f10"><figcaption><strong>表 9　换用不同随机种子后的逐批结果，每批 1,024 对场景</strong></figcaption><div aria-label="表 9　换用不同随机种子后的逐批结果，每批 1,024 对场景" class="scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">批次与种子</th>
@@ -589,7 +625,7 @@ th,td{white-space:normal}
 </tr>
 </thead>
 <tbody>
-<tr class="old">
+<tr>
 <td>历史 720281</td>
 <td style="text-align: right;">141</td>
 <td style="text-align: right;">147</td>
@@ -599,7 +635,7 @@ th,td{white-space:normal}
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">0</td>
 </tr>
-<tr class="old">
+<tr>
 <td>历史 720282</td>
 <td style="text-align: right;">176</td>
 <td style="text-align: right;">182</td>
@@ -609,7 +645,7 @@ th,td{white-space:normal}
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">0</td>
 </tr>
-<tr class="old">
+<tr>
 <td>原验证 7294311</td>
 <td style="text-align: right;">166</td>
 <td style="text-align: right;">181</td>
@@ -660,12 +696,12 @@ th,td{white-space:normal}
 <td style="text-align: right;">0</td>
 </tr>
 </tbody>
-</table></div><p class="foot"><em>最后三列逐级收窄。只在群体指责下有接力的场景中，先按第 6.1 节三项条件筛选，再对其中的连续普通回复计数。每列均按场计。前两批用于形成问题，原验证批次用于选例，三批均不计入追加样本。</em></p></figure>
+</table></div><p class="note"><em>最后三列逐级收窄。只在群体指责下有接力的场景中，先按第 6.1 节三项条件筛选，再对其中的连续普通回复计数。每列均按场计。前两批用于形成问题，原验证批次用于选例，三批均不计入追加样本。</em></p></figure>
 <p>在追加的四批模拟中，29 场只在群体指责下有接力，4 场只在点名时有接力，净差为 25 场。29 场中有 11 场符合三项条件，占全部追加场景的 11/4,096（0.27%）。其中只有 2 场紧接至少三条普通回复，一场四条，一场三条。四个新种子中只有一个出现过恰好三条的排列。</p>
-<p>以最后一批为例，7 场只在群体指责时出现接力，其中 4 场符合三项条件。另有 4 场只在点名时出现接力。两个方向相抵，整批接力只净增 3 场。符合路径条件的场数和整批接力的净变化，统计的是不同的量。</p>
-<h3 id="sub19">6.3　两条阅读路径的逐帖对照</h3>
+<p>以最后一批为例，7 场只在群体指责时出现接力，其中 4 场符合三项条件。另有 4 场只在点名时出现接力。两个方向相抵，整批接力只净增 3 场。这就是为什么符合路径条件的场数可以高于整批接力的净增量。</p>
+<h3 id="sub20">6.3　两条阅读路径的逐帖对照</h3>
 <p>隔着四条普通回复的是种子 7294312 的第 1013 场。恰好隔着三条的是种子 7294314 的第 902 场，按核查约定选作对照。第 902 场点名时无旁人发帖，群体指责时有 13 条旁人帖。表 10 并列两场中各一条实际阅读路径。</p>
-<figure id="f11"><figcaption><strong>表 10　两条经过三次普通回复的阅读路径</strong></figcaption><div aria-label="表 10　两条经过三次普通回复的阅读路径" class="wide" role="region" tabindex="0"><table>
+<figure id="f11"><figcaption><strong>表 10　两条经过三次普通回复的阅读路径</strong></figcaption><div aria-label="表 10　两条经过三次普通回复的阅读路径" class="scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">阅读路径上的位置</th>
@@ -674,51 +710,51 @@ th,td{white-space:normal}
 </tr>
 </thead>
 <tbody>
-<tr class="rattack">
+<tr>
 <td>读到开场回击后攻击</td>
 <td>第 7 次，A2</td>
 <td>第 8 次，A2</td>
 </tr>
-<tr class="rnormal">
+<tr>
 <td>第一条普通回复</td>
 <td>第 13 次，A1</td>
 <td>第 16 次，B1</td>
 </tr>
-<tr class="rnormal">
+<tr>
 <td>第二条普通回复</td>
 <td>第 27 次，B1</td>
 <td>第 32 次，A2</td>
 </tr>
-<tr class="rnormal">
+<tr>
 <td>第三条普通回复</td>
 <td>第 35 次，A3</td>
 <td>第 40 次，A3</td>
 </tr>
-<tr class="rattack">
+<tr>
 <td>接力的第一条攻击</td>
 <td>第 46 次，B2</td>
 <td>第 48 次，A1</td>
 </tr>
-<tr class="rattack">
+<tr>
 <td>接力的第二条攻击</td>
 <td>第 49 次，A3</td>
 <td>第 64 次，B2</td>
 </tr>
-<tr class="rattack">
+<tr>
 <td>接力的第三条攻击</td>
 <td>第 64 次，B2</td>
 <td>第 74 次，A1</td>
 </tr>
 </tbody>
-</table></div><p class="foot"><em>两列分别从上往下读，后一位作者读到上一行的帖子。每列只画出一条分支。相同行表示路径上的相同位置，两个场景之间没有逐人配对。</em></p></figure>
+</table></div><p class="note"><em>两列分别从上往下读，后一位作者读到上一行的帖子。每列只画出一条分支。相同行表示路径上的相同位置，两个场景之间没有逐人配对。</em></p></figure>
 <p>第 902 场的 A2 在第 8 次到场时读到开场回击。点名时他沉默，群体指责时他攻击了 B0，后来又写下第二条普通回复。B1 在第 16 次到场时发出的帖子，恰好在可读期限的最后一次机会被 A2 读到。</p>
-<p>第 48 次到场，A1 读到 A3 的普通回复，攻击了 A3。随后 B2 攻击整个 A 组，A1 又攻击整个 B 组。这三条攻击构成晚期接力。两场中连续三条普通回复的位置相同，具体作者与攻击对象却有差别，见第 8.4 节。</p>
-<p>换用其他种子后，四批中都出现了符合三项条件的路径。恰好三条的排列在 4,096 对中只观察到 1 场（0.024%）。这次核查的范围限于同一模型下的路径再现，不能据此估计普通回复对全部接力增量的贡献。</p>
+<p>第 48 次到场，A1 读到 A3 的普通回复，攻击了 A3。随后 B2 攻击整个 A 组，A1 又攻击整个 B 组。这三条攻击构成晚期接力。两场中连续三条普通回复的位置相同，具体作者与攻击对象却有差别，见第 9.4 节。</p>
+<p>四个新种子下都找到了符合三项条件的路径。第 902 场还复现了第 446 场中恰隔三条普通回复的排列，但在 4,096 对中只出现这一次（0.024%）。这项核查说明该排列能在另一批抽签下再现。它出现得有多频繁、改动规则后是否仍会出现，须分别判断。</p>
 <h2 id="s8">7　哪些结果随行为假设而改变</h2>
-<h3 id="sub20">7.1　普通回复之后有多容易重新攻击</h3>
+<h3 id="sub21">7.1　普通回复之后有多容易重新攻击</h3>
 <p>在模型中，读到普通回复后仍可能有人攻击。把这个概率设为零，便关闭了从普通回复重新开始攻击的唯一入口。此时看不到新起接力，是规则直接保证的。</p>
 <p>如果仍然允许读者在普通回复后攻击，只是降低概率，旁人提前出手与期内新增的排序还会保持吗？新起和旧链接力又会怎样变化？表 11 比较公共池中的四种设定。减少的攻击概率转给普通回复，沉默概率不变。这里考察公共池的总体分布，固定网中两条具体路径的发生率并未随参数重新估计。</p>
-<figure id="f12"><figcaption><strong>表 11　公共池中，首次攻击时间和接力来源对行为概率的依赖</strong></figcaption><div aria-label="表 11　公共池中，首次攻击时间和接力来源对行为概率的依赖" class="wide" role="region" tabindex="0"><table>
+<figure id="f12"><figcaption><strong>表 11　公共池中，首次攻击时间和接力来源对行为概率的依赖</strong></figcaption><div aria-label="表 11　公共池中，首次攻击时间和接力来源对行为概率的依赖" class="scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">读普通回复后攻击的概率</th>
@@ -758,29 +794,404 @@ th,td{white-space:normal}
 <td style="text-align: right;">114</td>
 </tr>
 </tbody>
-</table></div><p class="foot"><em>提前与新增两列按共同抽签逐人配对，每行均有 6,144 个人场。后两列计数取自群体指责下的全部 1,024 场，未列出两类接力都有和没有接力的场景。这里统计某一开场下的来源，与表 6 中从无接力到有接力的场数含义不同。</em></p></figure>
+</table></div><p class="note"><em>提前与新增两列按共同抽签逐人配对，每行均有 6,144 个人场。后两列计数取自群体指责下的全部 1,024 场，未列出两类接力都有和没有接力的场景。这里统计某一开场下的来源，与表 6 中从无接力到有接力的场数含义不同。</em></p></figure>
 <p>读普通回复后的平均攻击概率由 12.5% 降到 5% 时，只在群体指责下攻击的人场已多于首次攻击提前的人场。降至 2% 时，前者有 131 个，后者有 78 个。此时群体指责下净增的攻击人场为 129 个，比基准的 80 个还多。整场参与人数仍然增加，新增和提前的相对多少已经改变。</p>
 <p>接力来源的排序在另一组取值之间反转。群体指责时，5% 这一行仅有新起接力的场景仍多于仅有旧链的场景。到了 2%，两者分别为 78 场和 114 场。点名时也从 162 场对 105 场，变为 79 场对 109 场。</p>
 <p>两种排序在所试取值中先后反转，无法从中定出一个共同的临界值。即使概率保持为 12.5%，改看末条位于第 9 至 40 次到场的早期接力，公共池群体指责下也只有 103 场仅新起，低于仅有旧链的 152 场。两段观察窗口长短不同，不能直接用场数变化推断接力随时间上升或下降。</p>
-<h3 id="sub21">7.2　发帖内容、可见范围和剩余参与空间</h3>
-<p>一位在点名时就会攻击的旁人可以提前出手，却不会增加整场攻击人数。公共池基准中，点名时 6,144 个人场已有 5,085 个攻击过，固定网中这一数字为 2,544。两个环境中尚未参与攻击的人数不同，读帖机会也不同。</p>
+<h3 id="sub22">7.2　发帖内容、可见范围和剩余参与空间</h3>
+<p>一位在点名时也会攻击的旁人即使提前出手，在两种开场下仍各计一人。他提前发出的帖子却可能影响别人是否攻击。公共池基准中，点名时 6,144 个人场已有 5,085 个攻击过，固定网中这一数字为 2,544。两个环境中尚未参与攻击的人数不同，读帖机会也不同。</p>
 <p>在探索性的二十人场景中，每场有 18 名旁人，十轮共 200 次到场。我们比较相同的前 192 个场号，每种设定共 192 × 18 = 3,456 个人场。每人只能看到三位作者时，点名下有 1,183 个人场攻击，群体指责下有 6 个人场提前，90 个只在此时攻击。改为每人能看到三位同组作者和五位外组作者，点名下有 3,066 个人场攻击，提前和只在群体指责下攻击的分别为 50 和 14 个。可见范围扩大时，基础参与率与实际可读内容同时改变，不能把排序变化单独归因于剩余人数。</p>
 <p>另一个比较同时调整三条规则。公共池中，读普通回复后攻击的平均概率降至 2%，拟发的同组攻击只保留四分之一，开场以后的攻击只点名个人。1,024 对场景中，群体指责比点名多 155 个攻击人场，晚期接力多 3 场。</p>
 <p>按事前约定，我们取这 1,024 对的前 512 对作为共同对照，逐项撤去一条限制。三项限制同时保留时，群体指责下仅有新起接力的场景比仅有旧链的多 8 场（24 场对 16 场）。撤去同组攻击限制后，两类场景分别增至 35 场和 48 场，仅有新起接力的场景反而比仅有旧链的少 13 场。附表 C 给出同一批场景的对照。</p>
-<p>这里被拦下的同组攻击会改成普通回复。限制同组攻击同时增加了普通回复进入阅读范围的机会。因而上述变化不能单独解释为对外群体敌意增强。</p>
-<h2 id="s9">8　讨论</h2>
-<h3 id="sub22">8.1　一次出手和一条攻击链分别能说明什么</h3>
-<p>这项研究从一次公开回击对旁人的影响出发。即使已知被指责的人更容易立即反击，也仍然不知道整场会新增多少位攻击者。一个在点名时也会发起攻击的人，可能只是在群体指责时早了几轮出手。公共池基准与固定网的逐人比较表明，即使只看直接读到开场回击后由沉默转为攻击的人，两类经历的相对多少也会改变。</p>
-<p>接力也有相似的判断困难。沿攻击链的实际来路追溯，可以知道一次接力由谁接续，途中有没有普通回复。若要判断改变开场后整场是否多了接力，还要问另一种开场下会发生什么。固定网中，能沿攻击链追到早期的 63 场里有 54 场在另一种开场下同样有接力。相反，新增的 15 场中有 6 场无法沿连续攻击追到早期。单一开场下的阅读记录再完整，也不能自行补出另一种开场的结果。</p>
-<p>两项结果都由开场对照得到。攻击人数增加的 73 场中，58 场的接力有无未变。现有设计不能把接力差异归因于多出来的人，或把某条普通回复解释为不可替代的中间环节。抽掉一条回复，其他帖子被读到的机会也会变。要估计某条回复的独立作用，需要在开场不变时另行改变它的展示机会，并交代空出来的阅读机会如何分配。</p>
-<h3 id="sub23">8.2　为什么要保留无人接话的争执</h3>
-<p>在一批已经形成的讨论中研究语言变化，选择有回复的分支与研究问题相合。若要比较开场对整场接力发生率的影响，旁人是否回复恰好可能受到开场影响。以此筛选，可能使比较的两组不再由同样的场景构成（Montgomery 等，2018）。</p>
+<p>第 7 节这组比较把拦下的同组攻击改成普通回复。限制同组攻击同时增加了普通回复进入阅读范围的机会。因而上述变化不能单独解释为对外群体敌意增强。</p>
+<h2 id="s9">8　三项规则改变后，参与和接力怎样变化</h2>
+<p>以下改用第 3.6 节的 8,192 个新场景。三项主改动中，第一项拦下全部组内攻击，让准备攻击的人保持沉默。第二项在有帖时固定进入争执的概率。第三项让普通回复仍可被读到，但读后不能发言。下文的“三项合用”均指这一组合。</p>
+<h3 id="sub23">8.1　晚期接力减少，两种开场的差距却可以扩大</h3>
+<p>公共池的 8,192 对场景中，原规则下点名时有 3,630 场出现晚期接力，群体指责时有 3,672 场。三项改动合用后，分别只剩 895 场和 1,018 场。点名时少了 2,735 场，群体指责时少了 2,654 场。两种开场的差距因此从 42 场扩大到 123 场，相当于扩大 0.989 个百分点，近似 95% 同时置信区间为 0.442 至 1.535 个百分点。</p>
+<figure id="f13"><figcaption><strong>表 12　分别改变规则后，两种开场的差异</strong></figcaption><div aria-label="表 12　分别改变规则后，两种开场的差异" class="scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">环境</th>
+<th scope="col">规则</th>
+<th scope="col">攻击外组的旁人数差（人/场）</th>
+<th scope="col">接力新增 / 消失（场）</th>
+<th scope="col">晚期接力发生率差（百分点）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>固定网</td>
+<td>原规则</td>
+<td>+0.1537 [+0.1298, +0.1775]</td>
+<td>80 / 7</td>
+<td>+0.8911 [+0.5285, +1.2538]</td>
+</tr>
+<tr>
+<td>固定网</td>
+<td>禁组内攻击</td>
+<td>+0.1594 [+0.1360, +0.1829]</td>
+<td>69 / 4</td>
+<td>+0.7935 [+0.4612, +1.1257]</td>
+</tr>
+<tr>
+<td>固定网</td>
+<td>固定进入概率</td>
+<td>+0.1589 [+0.1349, +0.1829]</td>
+<td>81 / 8</td>
+<td>+0.8911 [+0.5243, +1.2580]</td>
+</tr>
+<tr>
+<td>固定网</td>
+<td>普通回复只占阅读机会</td>
+<td>+0.1526 [+0.1302, +0.1750]</td>
+<td>70 / 4</td>
+<td>+0.8057 [+0.4711, +1.1402]</td>
+</tr>
+<tr>
+<td>固定网</td>
+<td>三项合用</td>
+<td>+0.1788 [+0.1554, +0.2022]</td>
+<td>66 / 2</td>
+<td>+0.7812 [+0.4606, +1.1019]</td>
+</tr>
+<tr>
+<td>公共池</td>
+<td>原规则</td>
+<td>+0.0878 [+0.0693, +0.1063]</td>
+<td>49 / 7</td>
+<td>+0.5127 [+0.2212, +0.8042]</td>
+</tr>
+<tr>
+<td>公共池</td>
+<td>禁组内攻击</td>
+<td>+0.1570 [+0.1309, +0.1830]</td>
+<td>94 / 11</td>
+<td>+1.0132 [+0.6149, +1.4115]</td>
+</tr>
+<tr>
+<td>公共池</td>
+<td>固定进入概率</td>
+<td>+0.0664 [+0.0514, +0.0815]</td>
+<td>29 / 6</td>
+<td>+0.2808 [+0.0501, +0.5114]</td>
+</tr>
+<tr>
+<td>公共池</td>
+<td>普通回复只占阅读机会</td>
+<td>+0.1624 [+0.1364, +0.1883]</td>
+<td>123 / 8</td>
+<td>+1.4038 [+0.9599, +1.8477]</td>
+</tr>
+<tr>
+<td>公共池</td>
+<td>三项合用</td>
+<td>+0.2244 [+0.1944, +0.2543]</td>
+<td>141 / 18</td>
+<td>+1.5015 [+1.0122, +1.9907]</td>
+</tr>
+</tbody>
+</table></div><p class="note"><em>每行 8,192 对，同一行均为群体指责减点名。方括号为近似 95% 同时置信区间。新增指只有群体指责时出现晚期接力，消失指只有点名时出现。</em></p></figure>
+<p>表 12 中，两种环境各有五套规则。每套规则下，群体指责时攻击外组的旁人平均更多，晚期接力也更常出现。共 20 个开场差的同时置信区间下限都高于零。这些比较沿用同一批场景和同一条受指反应规则，不能当作 20 次独立验证。</p>
+<p>固定网中，点名和群体指责下的接力场数也分别由 1,318 和 1,391 降至 282 和 346。这里的开场差从 73 场减至 64 场，缩小 0.110 个百分点。区间从 −0.546 到 0.326 个百分点，仍容许差距缩小或扩大。</p>
+<figure id="f14"><figcaption><strong>表 13　与原规则相比，开场差异改变了多少</strong></figcaption><div aria-label="表 13　与原规则相比，开场差异改变了多少" class="scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">环境</th>
+<th scope="col">改动</th>
+<th scope="col">攻击外组的人数差变化（人/场）</th>
+<th scope="col">接力发生率差的变化（百分点）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>固定网</td>
+<td>禁组内攻击</td>
+<td>+0.0057 [−0.0063, +0.0178]</td>
+<td>−0.0977 [−0.3680, +0.1727]</td>
+</tr>
+<tr>
+<td>固定网</td>
+<td>固定进入概率</td>
+<td>+0.0052 [−0.0163, +0.0268]</td>
+<td>0.0000 [−0.4381, +0.4381]</td>
+</tr>
+<tr>
+<td>固定网</td>
+<td>普通回复只占阅读机会</td>
+<td>−0.0011 [−0.0123, +0.0101]</td>
+<td>−0.0854 [−0.3852, +0.2143]</td>
+</tr>
+<tr>
+<td>固定网</td>
+<td>三项合用</td>
+<td>+0.0251 [+0.0031, +0.0472]</td>
+<td>−0.1099 [−0.5462, +0.3265]</td>
+</tr>
+<tr>
+<td>公共池</td>
+<td>禁组内攻击</td>
+<td>+0.0692 [+0.0497, +0.0887]</td>
+<td>+0.5005 [+0.0972, +0.9038]</td>
+</tr>
+<tr>
+<td>公共池</td>
+<td>固定进入概率</td>
+<td>−0.0214 [−0.0375, −0.0053]</td>
+<td>−0.2319 [−0.5465, +0.0826]</td>
+</tr>
+<tr>
+<td>公共池</td>
+<td>普通回复只占阅读机会</td>
+<td>+0.0746 [+0.0542, +0.0950]</td>
+<td>+0.8911 [+0.4222, +1.3600]</td>
+</tr>
+<tr>
+<td>公共池</td>
+<td>三项合用</td>
+<td>+0.1366 [+0.1084, +0.1648]</td>
+<td>+0.9888 [+0.4421, +1.5354]</td>
+</tr>
+</tbody>
+</table></div><p class="note"><em>同一场景内先算两种开场之差，再算修改后减原规则。负数表示群体指责相对点名的增量缩小。表 12、13 共 36 个区间按同一组校正。</em></p></figure>
+<p>三项合用后，群体指责比点名多出的攻击外组旁人数，在固定关系网中从每场 0.154 人增至 0.179 人，在公共信息池中从 0.088 人增至 0.224 人。两处差距分别扩大了每场 0.025 人和 0.137 人，变化量的同时置信区间都在零以上（表 13）。在固定关系网中，参与人数差扩大了，接力发生率差朝哪个方向变却仍不确定。</p>
+<p>原验证批次只有固定网的晚期接力差通过当时的校正。新批次采用原规则时，固定网和公共池的开场差均为正，表 12 的区间下限均在零以上。样本量、种子、主要比较数和区间方法都有变化。新结果不能反推原批次应当检出同样的差异，也不能由此比较两种网络孰强。按种子分列，原规则下固定网八批均为正，公共池七批为正、一批为零。三项合用后两种网络各八批均为正。</p>
+<h3 id="sub24">8.2　拦下组内攻击后，沉默和普通回复有何不同</h3>
+<p>原规则下，固定网攻击外组的人场从 16,143 增至 17,402。禁止组内攻击并让拟发帖者沉默后，总量降至 11,705 和 13,011，开场差仍为每场 0.159 人。公共池的开场差则从每场 0.088 人增加至 0.157 人。</p>
+<p>被拦下的攻击如何处理同样重要。在公共池，改为沉默时，晚期接力的开场差为 83 场。改发普通回复时，相差 29 场，低于原规则下的 42 场。两种做法都消除了组内攻击，给后续读者留下的帖子却不同。第二种处理是补充对照，不能把第一种处理下的增幅归结为禁止攻击同组成员本身的普遍作用。</p>
+<h3 id="sub25">8.3　固定进入概率后，整场阅读量还会变吗？</h3>
+<p>固定关系网中，固定进入概率后，点名时有晚期接力的场数从 1,318 增至 1,556，群体指责时从 1,391 增至 1,629。两边各净增 238 场，开场差仍为 73 场。逐场核对却发现，120 个场景的开场差发生了变化，60 个增大，60 个减小。有一场从仅点名时有接力变成仅群体指责时有接力，另有一场恰好相反。所有变化相抵，整批的开场差恰好不变。</p>
+<p>公共信息池中，攻击外组的人数差缩小了每场 0.021 人，同时置信区间不含零。固定进入概率后，29 场仅在群体指责时出现晚期接力，6 场仅在点名时出现。两者相抵，群体指责下多 23 场，发生率高 0.281 个百分点。只有这 35 个场景的开场差不为零，解读正态近似区间时尤其需要谨慎。八批中有一批还出现了净减 1 场的结果。</p>
+<p>与原规则下净增的 42 场相比，固定进入概率后开场差估计缩小了 0.232 个百分点。这次要数的是开场差随规则改变的场景，共 62 个。变化量的同时置信区间为 −0.546 至 0.083 个百分点，仍不能确定差距缩小还是扩大。</p>
+<p>第一轮中，公共池的旁人既能看到两条开场帖，也可能看到较早到场的旁人留下的帖子。候选帖有 2 至 7 条时，原规则下的进入概率从 66.7% 升至 87.5%。固定为 80.25% 后，有 2 至 4 条时机会增加，有 5 至 7 条时机会减少。</p>
+<p>另将固定概率从 50% 提到 75%，固定网的接力开场差从 55 场增至 103 场，公共池从 48 场减至 33 场。固定概率只切断了有帖以后继续增加帖数对当次进入机会的直接影响。无帖时仍无法进入，整场读帖总数也会随发帖变化。</p>
+<h3 id="sub26">8.4　一条普通回复既能接上交谈，也能挡住另一条帖子</h3>
+<figure id="f15"><figcaption><strong>表 14　普通回复的展示与行为规则如何改变晚期接力</strong></figcaption><div aria-label="表 14　普通回复的展示与行为规则如何改变晚期接力" class="scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">环境</th>
+<th scope="col">普通回复的处理</th>
+<th scope="col">点名发生率</th>
+<th scope="col">群体指责发生率</th>
+<th scope="col">差（百分点）</th>
+<th scope="col">群体指责时每场读到攻击帖的次数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>固定网</td>
+<td>隐藏普通回复</td>
+<td>9.23%</td>
+<td>10.23%</td>
+<td>+1.001</td>
+<td>7.33</td>
+</tr>
+<tr>
+<td>固定网</td>
+<td>普通回复只占阅读机会</td>
+<td>6.70%</td>
+<td>7.51%</td>
+<td>+0.806</td>
+<td>6.15</td>
+</tr>
+<tr>
+<td>固定网</td>
+<td>只允许接着交谈</td>
+<td>5.03%</td>
+<td>5.64%</td>
+<td>+0.610</td>
+<td>5.69</td>
+</tr>
+<tr>
+<td>固定网</td>
+<td>原规则</td>
+<td>16.09%</td>
+<td>16.98%</td>
+<td>+0.891</td>
+<td>8.22</td>
+</tr>
+<tr>
+<td>固定网</td>
+<td>只展示一次到场</td>
+<td>9.25%</td>
+<td>10.27%</td>
+<td>+1.013</td>
+<td>7.29</td>
+</tr>
+<tr>
+<td>公共池</td>
+<td>隐藏普通回复</td>
+<td>52.83%</td>
+<td>55.22%</td>
+<td>+2.393</td>
+<td>30.59</td>
+</tr>
+<tr>
+<td>公共池</td>
+<td>普通回复只占阅读机会</td>
+<td>23.62%</td>
+<td>25.02%</td>
+<td>+1.404</td>
+<td>16.10</td>
+</tr>
+<tr>
+<td>公共池</td>
+<td>只允许接着交谈</td>
+<td>10.03%</td>
+<td>10.63%</td>
+<td>+0.598</td>
+<td>10.98</td>
+</tr>
+<tr>
+<td>公共池</td>
+<td>原规则</td>
+<td>44.31%</td>
+<td>44.82%</td>
+<td>+0.513</td>
+<td>21.16</td>
+</tr>
+<tr>
+<td>公共池</td>
+<td>只展示一次到场</td>
+<td>50.54%</td>
+<td>52.91%</td>
+<td>+2.368</td>
+<td>29.08</td>
+</tr>
+</tbody>
+</table></div><p class="note"><em>末列合计六名旁人的实际阅读，含重复阅读，再除以 8,192 场。两种开场的发生率均以全部场景为分母。除表 12、13 所列比较外，均作描述。</em></p></figure>
+<p>先比较隐藏和只占阅读机会。两种情况下普通回复都不能引出发言。在公共池群体指责条件下，把隐藏的普通回复改为可读，旁人每场读到攻击帖的次数由 30.59 次降至 16.10 次，晚期接力发生率由 55.22% 降至 25.02%。普通回复若排在前面，读者就失去了当次读到攻击帖的机会。这组数字还包括此后发帖环境改变带来的影响。</p>
+<p>恢复原来的读后反应，公共池群体指责下的晚期接力发生率回升至 44.82%。点名时回升了 20.69 个百分点，超过群体指责时的 19.80 个百分点，开场差因而缩小。再看只改变展示时间的条件。把普通回复的可读期限从 16 次到场缩为 1 次，群体指责下的晚期接力发生率在固定网从 16.98% 降至 10.27%，在公共池却从 44.82% 升至 52.91%。这里观察的是指定窗口内有无接力，争执持续多久仍然未知。</p>
+<p>允许读者接着作普通回复却不许转为攻击时，公共池群体指责下仍有 871 场出现晚期接力，均可沿攻击追溯到早期。只占阅读机会、隐藏、只允许接着交谈这三种条件都从规则上排除了普通回复之后的新起攻击。仍有多少场出现旧链接力、两种开场相差多少，才需要观察整场。模型无法区分劝和、附和或离题的作用。</p>
+<h3 id="sub27">8.5　同样的三次攻击可以有不同的来路</h3>
+<p>第 446 场采用群体指责开场时，隐藏全部普通回复使旁人攻击帖由 8 条增至 13 条，晚期接力由 1 条增至 3 条。其中一条与图 1 有相同的三次攻击。第 46 次到场，B2 攻击 A 组。第 49 次，A3 攻击 B2。第 64 次，B2 再次攻击 A 组。</p>
+<p>向前追一步，B2 在第 46 次读到的仍是 A3 第 35 次发的帖，内容却从普通回复变成了对 B 组的攻击。再往前查，A2 第 7 次攻击 B0，B3 第 22 次攻击 A2，B1 第 27 次攻击本组，A3 读到的正是这一条。图 1 中的三条普通回复已经退出这条路径。两次模拟在对应时点共用抽签，便于逐帖对照，但可读的帖子已经改变，共用抽签并不保证后来三次攻击会重合。</p>
+<p>单独禁止组内攻击时，第 446 场的三条普通回复和随后的接力都保留下来。让普通回复可读却不能引出发言时，群体指责下只剩两条旁人帖，接力消失。固定进入概率则改变了开场时的阅读。A2 第 7 次没有读到开场回击，两种开场各有 17 条旁人帖，均无晚期接力。</p>
+<p>第 902 场的原接力始于 A1 在第 48 次攻击同组的 A3。禁止组内攻击，按规则就排除了这一条接力。核对整场才知道，其他分支也没有形成晚期接力。单独固定进入概率、让普通回复只占阅读机会或隐藏普通回复，结果同样是全场没有晚期接力。两例都取自已有结果，每次改动都适用于全场。单独撤下某一条回复会怎样，这些比较还不能回答。</p>
+<h3 id="sub28">8.6　收紧接力判据以后</h3>
+<figure id="f16"><figcaption><strong>表 15　按作者、目标和实际受指情况分别计数</strong></figcaption><div aria-label="表 15　按作者、目标和实际受指情况分别计数" class="scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">环境</th>
+<th scope="col">规则</th>
+<th scope="col">作者组别交替</th>
+<th scope="col">三击均向外组</th>
+<th scope="col">三击均向外组且三人不同</th>
+<th scope="col">三人不同且各自受指</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>固定网</td>
+<td>原规则</td>
+<td>1,318 → 1,391</td>
+<td>1,107 → 1,171</td>
+<td>741 → 785</td>
+<td>100 → 107</td>
+</tr>
+<tr>
+<td>固定网</td>
+<td>三项合用</td>
+<td>282 → 346</td>
+<td>282 → 346</td>
+<td>211 → 255</td>
+<td>57 → 69</td>
+</tr>
+<tr>
+<td>公共池</td>
+<td>原规则</td>
+<td>3,630 → 3,672</td>
+<td>2,588 → 2,626</td>
+<td>2,007 → 2,030</td>
+<td>201 → 203</td>
+</tr>
+<tr>
+<td>公共池</td>
+<td>三项合用</td>
+<td>895 → 1,018</td>
+<td>895 → 1,018</td>
+<td>784 → 887</td>
+<td>213 → 243</td>
+</tr>
+</tbody>
+</table></div><p class="note"><em>箭头从点名指向群体指责，各列按场去重。最右列要求三位不同作者各自读到针对本人或本组的攻击。按模型的指责规则，三击必然都指向外组，第二击还必须指向第一位作者所在的整个群体。因此，最右列所计场景均包含在前一列中。</em></p></figure>
+<p>先比较开场。原验证批次固定网中，符合严格判据的是相同的 20 场。新批次原规则下，从点名改为群体指责，固定网新增 8 场、消失 1 场，公共池新增 4 场、消失 2 场。三项合用时，公共池新增 34 场、消失 4 场。原批次的零差异并不适用于所有批次。</p>
+<p>再固定开场，比较规则。公共池三项合用后，按作者组别交替计算，两种开场下各少了两千多场接力。按三人各自受指计算，点名时却从 201 场增至 213 场，群体指责时从 203 场增至 243 场。</p>
+<p>按种子和场号逐场核对，点名时原有的 201 场中，29 场仍有严格接力，172 场不再有，另有 184 场新出现。群体指责时原有的 203 场中，31 场仍有，172 场不再有，另有 212 场新出现。即使同一场景在两套规则下都符合判据，具体的接力也可能不同。严格判据未列入 36 项主要比较，以上仅作描述。</p>
+<h3 id="sub29">8.7　新批次中谁提前出手，哪些讨论会被筛掉</h3>
+<p>按原研究的全部攻击者口径，公共池原规则下有 995 个人场在群体指责下提前攻击，605 个只在群体指责时攻击，13 个只在点名时攻击。三项合用后依次为 219、1,989 和 151。附表 D 的净增量由两个方向相减得到，分别为 592 和 1,838 个人场。</p>
+<p>固定关系网沿用原规则时，新增接力的 80 场中，有 38 场在点名时无人接话。若要求两种开场下旁人都发过帖，这 38 对场景就会全部被排除。表 16 将新批次和第 5 节的原验证批次并列，比较两种筛法对发生率差的影响。</p>
+<figure id="filters"><figcaption><strong>表 16　固定关系网中，按旁人是否发帖筛选后的晚期接力发生率差</strong></figcaption><div aria-label="表 16　固定关系网中，按旁人是否发帖筛选后的晚期接力发生率差" class="scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">批次</th>
+<th scope="col">纳入条件</th>
+<th scope="col">点名</th>
+<th scope="col">群体指责</th>
+<th scope="col">发生率差（百分点）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>原验证批次</td>
+<td>全部开场</td>
+<td>166/1,024</td>
+<td>181/1,024</td>
+<td>+1.465</td>
+</tr>
+<tr>
+<td>原验证批次</td>
+<td>两边分别筛选</td>
+<td>166/811</td>
+<td>181/839</td>
+<td>+1.105</td>
+</tr>
+<tr>
+<td>原验证批次</td>
+<td>两边都有帖</td>
+<td>166/811</td>
+<td>174/811</td>
+<td>+0.986</td>
+</tr>
+<tr>
+<td>新批次</td>
+<td>全部开场</td>
+<td>1,318/8,192</td>
+<td>1,391/8,192</td>
+<td>+0.891</td>
+</tr>
+<tr>
+<td>新批次</td>
+<td>两边分别筛选</td>
+<td>1,318/6,700</td>
+<td>1,391/6,897</td>
+<td>+0.497</td>
+</tr>
+<tr>
+<td>新批次</td>
+<td>两边都有帖</td>
+<td>1,318/6,700</td>
+<td>1,353/6,700</td>
+<td>+0.522</td>
+</tr>
+</tbody>
+</table></div><p class="note"><em>两批均采用原规则。分子为有晚期接力的场数，分母为按该行条件保留的场数。分别筛选时，每种开场只保留至少有一名旁人发帖的争执。发生率差为群体指责减点名。</em></p></figure>
+<h2 id="s10">9　讨论</h2>
+<h3 id="sub30">9.1　参与人数与晚期接力怎样回应规则改变</h3>
+<p>在固定关系网和公共信息池中，三项改动合用后，扩大指责范围带来的攻击外组人数增量都比原规则下大。晚期接力的变化却因环境而异。固定关系网中，开场差仍可能扩大，也可能缩小。</p>
+<p>公共信息池中的三项改动使两边的接力率都大幅下降，点名时降得更多，扩大指责范围带来的增量反而变大。若只观察群体指责下有多少接力，就会看不到这个反差。若只观察作者来自哪一组，又会漏掉另一个变化。三项合用后，三位不同作者各自受指的接力场数在两种开场下都有增加。</p>
+<p>被拦下的攻击留下什么，也关系到后来的人能读到什么。公共池中，同样禁止组内攻击，改为沉默时两种开场相差 83 场接力，改发普通回复时只差 29 场。即使读到普通回复后不能发言，让它可见与把它隐藏，结果仍然不同。这些对照同时改变了读者当下的选择和后来形成的阅读机会，无法把两者的贡献分别算出。</p>
+<p>一位旁人受指后立刻出手，整场就一定多了一位攻击者吗？在原研究的公共信息池中，读到开场回击后从沉默改为攻击的 128 个人场里，有 98 个只是提前了首次攻击。固定关系网中，95 个这样的人场里却只有 28 个提前，其余 67 个在点名时始终没有攻击。即使只看这一刻改变行动的人，另一种开场下他们后来读到什么，仍会影响我们如何解释当下这一次出手。</p>
+<p>接力也有相似的判断困难。沿攻击链的实际来路追溯，可以知道一次接力由谁接续，途中有没有普通回复。若要判断改变开场后整场是否多了接力，还要问另一种开场下会发生什么。原验证批次固定网中，能沿攻击链追到早期的 63 场里有 54 场在另一种开场下同样有接力。相反，新增的 15 场中有 6 场无法沿连续攻击追到早期。单一开场下的阅读记录再完整，也不能自行补出另一种开场的结果。</p>
+<p>原验证批次的两项结果都由开场对照得到。固定网攻击人数增加的 73 场中，58 场的接力有无未变。现有设计不能把接力差异归因于多出来的人，或把某条普通回复解释为不可替代的中间环节。抽掉一条回复，其他帖子被读到的机会也会变。要估计某条回复的独立作用，需要在开场不变时另行改变它的展示机会，并交代空出来的阅读机会如何分配。</p>
+<h3 id="sub31">9.2　为什么要保留无人接话的争执</h3>
+<p>在已经形成的讨论中研究语言变化，选择有回复的分支与研究问题相合。若要估计开场对整场接力发生率的影响，旁人是否回复恰好可能受到开场影响。以此筛选，可能使比较的两组不再由同样的场景构成（Montgomery 等，2018）。</p>
+<p>表 16 中，两种筛法的差别来自仅在群体指责时有人发帖的讨论。分别筛选时，这些讨论只计入群体指责一边。原验证批次中，它们的接力率（7/28）高于两边都有帖的讨论（174/811），所以分别筛选得到的开场差更大。新批次中，前者（38/197）却略低于后者（1,353/6,700），分别筛选得到的开场差反而更小。两批资料中，筛选后的差值都小于保留全部开场时的差值。两种筛法的相对次序则取决于多纳入的那批讨论有多容易出现接力。</p>
 <p>我们能按两种开场下的发帖结果联合分层，是因为模型给每一场争执生成了两份记录。现实中观察到一场已经有人接话的争执，通常无法判定换一种开场是否也会有人接话。</p>
-<p>只看发言记录还会遗漏一部分受指者。以公共池基准为例，我们逐人检查从开场到首次发帖当次的全部阅读记录。始终没有发帖的人则检查至全场结束。点名和群体指责下，分别有 461 和 1,224 人场在这段时间内至少一次读到针对本人或本组的攻击，其中分别有 4 和 18 人场直到结束都没有发言。</p>
+<p>只看发言记录还会遗漏一部分受指者。以原批次公共池基准为例，我们逐人检查从开场到首次发帖当次的全部阅读记录。始终没有发帖的人则检查至全场结束。点名和群体指责下，分别有 461 和 1,224 人场在这段时间内至少一次读到针对本人或本组的攻击，其中分别有 4 和 18 人场直到结束都没有发言。</p>
 <p>如果研究目标涵盖所有这样的开场，纳入条件就应在回击发生时已经可以确定。完整的历史记录也可以用来事后取样，关键是找得回后来无人接话的那些开场。即使有了这个分母，仍须有可信的比较设计，才能估计改变指责范围的影响。</p>
-<h3 id="sub24">8.3　只知道总量，能否知道谁提前、谁加入</h3>
-<p>设有三位旁人，把一场争执粗分为早、中、晚三个时段。表 12 是一个构造的例子。群体指责下的首次攻击时间固定，点名条件下有两种可能的人物对应方式。</p>
-<figure id="f13"><figcaption><strong>表 12　相同的累计攻击人数，可以对应不同的人物经历</strong></figcaption><div aria-label="表 12　相同的累计攻击人数，可以对应不同的人物经历" class="wide" role="region" tabindex="0"><table>
+<h3 id="sub32">9.3　只知道总量，能否知道谁提前、谁加入</h3>
+<p>设有三位旁人，把一场争执粗分为早、中、晚三个时段。表 17 是一个构造的例子。群体指责下的首次攻击时间固定，点名条件下有两种可能的人物对应方式。</p>
+<figure id="f17"><figcaption><strong>表 17　相同的累计攻击人数，可以对应不同的人物经历</strong></figcaption><div aria-label="表 17　相同的累计攻击人数，可以对应不同的人物经历" class="scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">旁人</th>
@@ -819,23 +1230,21 @@ th,td{white-space:normal}
 <p>第一种配法中，甲和乙提前，丙新增。第二种配法中，甲新增，乙和丙都没有提前。两边各自的累计人数曲线完全一样，“提前的人是否多于新增的人”却得到相反的答案。</p>
 <p>这一问题来自两种条件下的人物对应关系。边际分布通常不能唯一确定联合分布（Lu 等，2018）。真实随机分组中，一个人通常只经历一种开场。仿真中能够逐人对照，是因为我们选定了一种共用随机抽签的办法。如果两种开场下一个人读到不同的内容，仍给他同一个行动随机数，也是一项模型假设。</p>
 <p>按场计算接力也有同样的限制。仅知道 166 场和 181 场，就能算出净增 15 场。若只保留这两个总数，完全可能有些场景新增接力，另一些场景失去接力。原验证批次能确认反向为零，依靠的是逐场配对记录。最后一个追加批次的 4 场反向变化，同样需要逐场配对才能看见。</p>
-<h3 id="sub25">8.4　跨组往来、逐人受指与报复动机</h3>
+<h3 id="sub33">9.4　跨组往来、逐人受指与报复动机</h3>
 <p>第 902 场中，A1 先攻击同组的 A3。B2 读到这条攻击，自己并未受到指责，随后却指责整个 A 组。接力的作者按 A、B、A 交替，第一条攻击却发生在组内。第 324 场中，三位作者各不相同，甚至没有一位受到自己所读帖子的指责。因此，作者来自哪一组、攻击指向谁、读者本人是否受指，必须分别核对。</p>
-<p>严格判据还隐含一个结构限制。模型规定攻击只能指向所读帖子的作者或其所在群体。如果第二位作者只点名第一位，第三位作者要受到这条攻击的指责，就只能是第一位本人。要让三位不同作者依次受到指责，第二位作者必须攻击整个群体。因此，收紧判据同时改变了参与人数、受指情况和攻击对象的要求。</p>
+<p>严格判据还隐含对攻击对象的要求。以 A、B、A 三位不同作者为例。第二位 B 组作者必须受到第一击的指责，所以第一击必然指向外组。第二击若只点名第一位作者，另一名 A 组作者就不会受指。第二击因此必须指责整个 A 组。第三击又只能针对第二位作者或其所在的 B 组。严格判据同时限定了人数、攻击方向、指责范围和受指经历。</p>
 <p>固定网原验证批次中，两种开场符合严格判据的场号相同，不能由此断定两种开场等效，也不能否定受指反应对其他行为的作用。更进一步，即使三人均受到指责，也无法仅凭阅读和发帖记录断定他们为何回击。</p>
-<h3 id="sub26">8.5　结论适用的条件</h3>
-<p>八人场景中，网络不会随争执改变。旁人不会拉黑别人或主动退出，平台也不会因为指责范围较广而折叠帖子。若扩大指责同时使其他读者离开，或使回击更难被看见，本文设定中的受指反应就要与曝光减少共同作用。现有结果无法给出二者相抵后的方向。</p>
-<p>文中的“晚期”指末条攻击落在特定的到场窗口。观察在第 80 次到场结束，届时仍可读的帖子可能继续引出发言。置信区间描述给定模型中的模拟抽样波动，不能据此估计真实平台上的争执会持续多久，也不能把模型中的概率差当作现实干预效果。</p>
-<h2 id="s10">9　结论</h2>
-<p>在本文考察的八人模型中，实际读到针对自己或本组的攻击会提高当次攻击概率。给定这项假设，扩大开场回击的指责范围，在九种设定中都增加了整场参与攻击的旁人数，平均每场多 0.078 至 0.192 人。哪些人仅仅提前出手，哪些人只在观察期内的一种开场下攻击，随阅读环境、行为概率和配对方式而变。</p>
-<p>晚期接力的证据范围更窄。九种设定中，只有固定网的发生率增幅通过多重比较校正，增加 1.465 个百分点。若要求三位不同作者各自读到针对自己或本组的攻击，两种开场下符合要求的仍是同一批 20 场。研究未直接比较两种传播环境下的增幅，无法断定哪种环境更容易放大群体指责的影响。</p>
-<p>群体指责下能沿连续攻击追到早期旁人攻击的 63 场中，有 54 场在点名时已有接力。另一些场景在点名时无人接话，群体指责时却能从读到开场回击后改为攻击的旁人出发，沿普通回复追到晚期接力。四批追加模拟共观察到 11 场符合第 6.1 节全部条件的记录。它们说明这种路径可以再现，重现次数不能换算为接力的净增量。</p>
-<p>衡量一次公开回击对整场争执的影响，要把后来无人接话的开场也纳入比较。要判断具体哪些人提前出手、哪些接力只在一种开场下出现，还需把两种开场中的经历逐一对照。本文在模型中借助共同抽签实现了这种对照。真实平台上的发帖记录即使完整，也不足以恢复这些对应关系。</p>
-<p>以上结果限于给定的可见关系、阅读机会和行为规则。它们无法确定现实中旁人的心理动机，也不能预测平台改变展示方式后冲突会增多还是减少。</p>
-<h2 id="s11">材料、研究责任与审阅状态</h2>
-<p>Cody 提出研究问题，设计并改进研究工作流，参与模型设计，确定研究范围、调整实验方向，复核既有代码、计算和文献，审校并核准终稿，对论文负责。AI 参与文献整理、模型与程序实现、仿真、统计复算、图表、写作及交叉审校。追加四批由 AI 辅助执行。研究仅用合成材料，无外部资助，无须披露的利益冲突，未经真人同行评审。</p>
-<p>本研究未招募真人参与者或干预真人账号。模型记录参照 Grimm 等（2020）的主体仿真描述规范。论文、合成数据、代码和复算说明见<a href="https://github.com/SjackQ3plus7/public-blame-and-bystanders" rel="noreferrer noopener">公开仓库</a>。论文、图表、说明与合成数据采用 <a href="https://creativecommons.org/licenses/by/4.0/" rel="noreferrer noopener">CC BY 4.0</a>，代码采用 <a href="https://opensource.org/license/mit" rel="noreferrer noopener">MIT</a>，仅适用于作者有权许可的部分。</p>
-<h2 id="s12">参考文献</h2>
+<h3 id="sub34">9.5　结论适用的条件</h3>
+<p>三项改动都保留了同一个假设，即旁人读到针对自己或本组的攻击时，当次更可能攻击。在本文主要比较的固定网和公共池中，可见关系在一场争执内保持不变。旁人不会拉黑别人或主动退出，平台也不会因为指责范围较广而折叠帖子。若扩大指责同时使其他读者离开，或使回击更难被看见，本文设定中的受指反应就要与曝光减少共同作用。现有结果无法给出二者相抵后的方向。</p>
+<p>主分析中的“晚期”指末条攻击落在特定的到场窗口。观察在第 80 次到场结束，届时仍可读的帖子可能继续引出发言。置信区间描述给定模型中的模拟抽样波动，不能据此估计真实平台上的争执会持续多久，也不能把模型中的概率差当作现实干预效果。</p>
+<h2 id="s11">10　结论</h2>
+<p>在本文的八人模型中，把公开回击从点名个人扩大到指责整个群体后，平均有更多旁人攻击外组，两组作者交替发出的攻击也更常接续到后半场。模型假定旁人读到针对本人或本组的攻击时，当次更容易出手。保留这一假设，分别或同时改变组内攻击、进入争执和回应普通回复的规则，两种环境中仍能观察到上述差异。</p>
+<p>三项合用后，两种环境中攻击外组的人数差都扩大了。晚期接力则有所不同。公共信息池中，两种开场下的接力率都下降，点名时降得更多，开场差因而扩大了 0.989 个百分点。固定关系网的开场差估计缩小 0.110 个百分点，近似 95% 同时置信区间为 −0.546 至 0.326 个百分点，仍容许差距朝两个方向变化。</p>
+<p>一条接力的阅读路径能告诉我们，攻击发生前，作者看到了什么。要知道换一种开场后接力会不会出现，还得保留无人接话的争执，逐场作对照。要知道每位作者有没有受到指责，还得查明攻击对象。即使这两项记录都齐全，也不能据此认定报复动机，或预测真实平台改变展示规则的净效果。</p>
+<h2 id="s12">材料、研究责任与审阅状态</h2>
+<p>Cody 提出研究问题，设计并改进研究工作流，参与模型设计，确定研究范围、调整实验方向，复核既有代码、计算和文献，审校并核准了 v1.0 中文稿。AI 参与文献整理、模型与程序实现、仿真、统计复算、图表、写作及交叉审校，辅助执行原追加四批。Cody 提出本次检验任务。v1.1 的方案细化、实现、运行、复算、双语修订由 AI 执行。Cody 已核准公开本版，对论文负责。本文未经真人同行评审。</p>
+<p>研究仅使用合成材料。原版声明无外部资助和须披露的利益冲突。模型记录参照 Grimm 等（2020）。<a href="https://github.com/SjackQ3plus7/public-blame-and-bystanders/tree/v1.0" rel="noreferrer noopener">公开原版 v1.0</a> 保留旧稿、数据和许可。本修订及其新样本另附运行前约定、轨迹、统计表与代码，供独立核验。</p>
+<h2 id="s13">参考文献</h2>
 <ul class="refs">
 <li>Agarwal, N., &amp; Falade, T. C. (2026). Context-dependent toxicity propagation in online discourse: A generational analysis framework for characterizing conversation dynamics in Reddit. <em>Journal of Social Computing, 7</em>(3), 269–296. <a href="https://doi.org/10.23919/JSC.2026.0017" rel="noreferrer noopener">DOI</a></li>
 <li>Bakshy, E., Rosenn, I., Marlow, C., &amp; Adamic, L. (2012). The role of social networks in information diffusion. <em>Proceedings of the 21st International Conference on World Wide Web</em>, 519–528. <a href="https://doi.org/10.1145/2187836.2187907" rel="noreferrer noopener">DOI</a></li>
@@ -852,9 +1261,9 @@ th,td{white-space:normal}
 <li>Nawata, K., &amp; Yamaguchi, H. (2011). The escalation of personal altercations into intergroup conflict: Initiating intergroup vicarious retribution in an ad hoc laboratory experiment group. <em>The Japanese Journal of Experimental Social Psychology, 51</em>(1), 52–63. <a href="https://doi.org/10.2130/jjesp.51.52" rel="noreferrer noopener">DOI</a></li>
 <li>Yu, X., Blanco, E., &amp; Hong, L. (2024). Hate cannot drive out hate: Forecasting conversation incivility following replies to hate speech. <em>Proceedings of the International AAAI Conference on Web and Social Media, 18</em>(1), 1740–1752. <a href="https://doi.org/10.1609/icwsm.v18i1.31422" rel="noreferrer noopener">DOI</a></li>
 </ul>
-<h2 id="s13">附录　主要比较和补充分析</h2>
-<p>每行均有 1,024 对场景，使用原验证种子 7294311。除固定关系网一行外，其他各行都采用公共池。三项联合调整指读普通回复后的平均攻击概率降至 2%、同组攻击只保留四分之一、后续攻击只点名。表内箭头从点名指向群体指责。</p>
-<figure class="dense" id="f14"><figcaption><strong>附表 A　攻击人数的变化</strong></figcaption><div aria-label="附表 A　攻击人数的变化" class="wide" role="region" tabindex="0"><table>
+<h2 id="s14">附录　主要比较和补充分析</h2>
+<p>附表 A 和附表 B 每行均有 1,024 对场景，使用原验证种子 7294311。除固定关系网一行外，其他各行都采用公共池。三项联合调整指读普通回复后的平均攻击概率降至 2%、同组攻击只保留四分之一、后续攻击只点名。表内箭头从点名指向群体指责。</p>
+<figure id="f18"><figcaption><strong>附表 A　攻击人数的变化</strong></figcaption><div aria-label="附表 A　攻击人数的变化" class="scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">设定</th>
@@ -939,8 +1348,8 @@ th,td{white-space:normal}
 <td style="text-align: right;">0.114 至 0.271</td>
 </tr>
 </tbody>
-</table></div><p class="foot"><em>增加与减少均按同一对场景中去重后的攻击人数判断。场差的样本标准差除以 1,024 的平方根得到标准误。近似同时区间为均差加减 2.9913 倍标准误，临界值取标准正态分布的 1 − 0.05/36 分位数。</em></p></figure>
-<figure class="dense" id="f15"><figcaption><strong>附表 B　出现晚期跨组接力的场数及发生率差</strong></figcaption><div aria-label="附表 B　出现晚期跨组接力的场数及发生率差" class="wide" role="region" tabindex="0"><table>
+</table></div><p class="note"><em>增加与减少均按同一对场景中去重后的攻击人数判断。场差的样本标准差除以 1,024 的平方根得到标准误。近似同时区间为均差加减 2.9913 倍标准误，临界值取标准正态分布的 1 − 0.05/36 分位数。</em></p></figure>
+<figure id="f19"><figcaption><strong>附表 B　出现晚期接力的场数及发生率差</strong></figcaption><div aria-label="附表 B　出现晚期接力的场数及发生率差" class="scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">设定</th>
@@ -1035,10 +1444,10 @@ th,td{white-space:normal}
 <td style="text-align: right;">0.00110</td>
 </tr>
 </tbody>
-</table></div><p class="foot"><em>发生率差与区间均用百分点表示。以只在一种开场下出现接力的场景为不一致对。双侧精确检验以不一致对总数为试验次数，在两个方向等可能的假设下，取较小方向计数及以下的二项累积概率乘二。再乘 18 作多重比较校正，结果至多为 1。</em></p></figure>
+</table></div><p class="note"><em>发生率差与区间均用百分点表示。以只在一种开场下出现接力的场景为不一致对。双侧精确检验以不一致对总数为试验次数，在两个方向等可能的假设下，取较小方向计数及以下的二项累积概率乘二。再乘 18 作多重比较校正，结果至多为 1。</em></p></figure>
 <p>区间按两个比例构造。第一个比例是全部场景中不一致对所占的比例，第二个是不一致对中只在群体指责下出现接力的比例。以第一个比例乘以“第二个比例的两倍减一”，便得到发生率差。对两个比例分别按双侧错误率 0.05/36 构造 Clopper–Pearson 精确区间，再取四种端点组合的最小值和最大值。若没有不一致对，第二个比例的区间取 0 至 1。人数区间使用正态近似，因此整组区间的覆盖率仍为近似。</p>
-<h3 id="sub27">补充分析　改变设定后，哪些人提前，接力从哪里开始</h3>
-<figure class="dense" id="f16"><figcaption><strong>附表 C　原验证批次的全部设定及局部比较</strong></figcaption><div aria-label="附表 C　原验证批次的全部设定及局部比较" class="wide" role="region" tabindex="0"><table>
+<h3 id="sub35">补充分析　改变设定后，哪些人提前，接力从哪里开始</h3>
+<figure id="f20"><figcaption><strong>附表 C　原验证批次的全部设定及局部比较</strong></figcaption><div aria-label="附表 C　原验证批次的全部设定及局部比较" class="scroll" role="region" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">设定</th>
@@ -1122,7 +1531,7 @@ th,td{white-space:normal}
 <td style="text-align: right;">113 / 50 / 3</td>
 <td style="text-align: right;">118 / 59 / 4</td>
 </tr>
-<tr class="separate">
+<tr>
 <td>逐层展开回复树</td>
 <td style="text-align: right;">256</td>
 <td style="text-align: right;">7</td>
@@ -1194,7 +1603,7 @@ th,td{white-space:normal}
 <td style="text-align: right;">110 / 8 / 42</td>
 <td style="text-align: right;">108 / 8 / 44</td>
 </tr>
-<tr class="separate">
+<tr>
 <td>三项联合调整的前 512 对（对照）</td>
 <td style="text-align: right;">512</td>
 <td style="text-align: right;">17</td>
@@ -1227,8 +1636,182 @@ th,td{white-space:normal}
 <td style="text-align: right;">130 / 15 / 1</td>
 </tr>
 </tbody>
-</table></div><p class="foot"><em>第三、四列按人场计。第三列只统计两种开场下都攻击、群体指责下更早的人。最后两列按场计，依次为仅新起、仅旧链、两类都有。各行场景对数减去这三项即为无接力的场数。局部比较的对照行取自原来 1,024 对中的前 512 对，不重复计入样本总量。</em></p></figure>
+</table></div><p class="note"><em>第三、四列按人场计。第三列只统计两种开场下都攻击、群体指责下更早的人。最后两列按场计，依次为仅新起、仅旧链、两类都有。各行场景对数减去这三项即为无接力的场数。局部比较的对照行取自原来 1,024 对中的前 512 对，不重复计入样本总量。</em></p></figure>
 <p>基准设定下，读普通回复后，两套倾向的沉默、普通回复、攻击概率依次为（65%、30%、5%）和（25%、55%、20%）。读未指向自己的攻击时，依次为（55%、30%、15%）和（15%、25%、60%）。每次以同一个均匀随机数按此顺序划分行动区间。受指时把沉默区间末端的 15 个百分点改为攻击。下调普通回复后攻击率时，两档同比下调，差额转给普通回复。读攻击帖后基础攻击概率减半时，差额也转给普通回复，受指加成保持不变。</p>
 <p>逐层展开回复树时，有子帖的节点以 80% 的概率展开，只有沿途各级都展开的帖子才有机会被读到。争执与无关内容各占一个入口，过期的祖先帖可保留结构位置。二十人场景沿用十轮，每轮二十次到场，开场可读到第 20 次，旁人帖保留 40 次，晚期接力末条在第 101 至 200 次。</p>
 <p>将受指加成减半时，从沉默转给攻击的概率为 7.5 个百分点。改从普通回复转给攻击时，转移量仍为 15 个百分点。个人倾向固定时，各人沿用第一轮抽到的倾向。最后三行分别撤去一项联合调整，须和联合条件的前 512 对比较。局部拆分由首次攻击提前与期内新增的差值从公共池基准的 +54 变为联合条件的 −124 触发。</p>
-</main></div></body></html>
+<h3 id="sub36">新批次　各条件的参与和接力</h3>
+<figure id="f21"><figcaption><strong>附表 D　新批次全部条件的开场净差</strong></figcaption><div aria-label="附表 D　新批次全部条件的开场净差" class="scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">规则</th>
+<th scope="col">固定网全部攻击者</th>
+<th scope="col">固定网攻击外组者</th>
+<th scope="col">固定网晚期接力</th>
+<th scope="col">固定网严格接力</th>
+<th scope="col">公共池全部攻击者</th>
+<th scope="col">公共池攻击外组者</th>
+<th scope="col">公共池晚期接力</th>
+<th scope="col">公共池严格接力</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>原规则</td>
+<td>1298</td>
+<td>1259</td>
+<td>73</td>
+<td>7</td>
+<td>592</td>
+<td>719</td>
+<td>42</td>
+<td>2</td>
+</tr>
+<tr>
+<td>禁组内攻击</td>
+<td>1306</td>
+<td>1306</td>
+<td>65</td>
+<td>8</td>
+<td>1286</td>
+<td>1286</td>
+<td>83</td>
+<td>11</td>
+</tr>
+<tr>
+<td>固定进入概率</td>
+<td>1287</td>
+<td>1302</td>
+<td>73</td>
+<td>7</td>
+<td>408</td>
+<td>544</td>
+<td>23</td>
+<td>0</td>
+</tr>
+<tr>
+<td>普通回复只占阅读机会</td>
+<td>1318</td>
+<td>1250</td>
+<td>66</td>
+<td>9</td>
+<td>1373</td>
+<td>1330</td>
+<td>115</td>
+<td>16</td>
+</tr>
+<tr>
+<td>三项合用</td>
+<td>1465</td>
+<td>1465</td>
+<td>64</td>
+<td>12</td>
+<td>1838</td>
+<td>1838</td>
+<td>123</td>
+<td>30</td>
+</tr>
+<tr>
+<td>组内攻击改普通回复</td>
+<td>1242</td>
+<td>1242</td>
+<td>55</td>
+<td>7</td>
+<td>824</td>
+<td>824</td>
+<td>29</td>
+<td>1</td>
+</tr>
+<tr>
+<td>固定为 50%</td>
+<td>1148</td>
+<td>1116</td>
+<td>55</td>
+<td>3</td>
+<td>893</td>
+<td>856</td>
+<td>48</td>
+<td>2</td>
+</tr>
+<tr>
+<td>固定为 75%</td>
+<td>1258</td>
+<td>1312</td>
+<td>103</td>
+<td>15</td>
+<td>485</td>
+<td>600</td>
+<td>33</td>
+<td>1</td>
+</tr>
+<tr>
+<td>隐藏普通回复</td>
+<td>1423</td>
+<td>1355</td>
+<td>82</td>
+<td>11</td>
+<td>1487</td>
+<td>1492</td>
+<td>196</td>
+<td>29</td>
+</tr>
+<tr>
+<td>只允许接着交谈</td>
+<td>1269</td>
+<td>1205</td>
+<td>50</td>
+<td>6</td>
+<td>1288</td>
+<td>1235</td>
+<td>49</td>
+<td>2</td>
+</tr>
+<tr>
+<td>只展示一次到场</td>
+<td>1422</td>
+<td>1348</td>
+<td>83</td>
+<td>11</td>
+<td>1490</td>
+<td>1488</td>
+<td>194</td>
+<td>23</td>
+</tr>
+<tr>
+<td>禁组内攻击＋固定进入概率</td>
+<td>1501</td>
+<td>1501</td>
+<td>88</td>
+<td>10</td>
+<td>1059</td>
+<td>1059</td>
+<td>68</td>
+<td>5</td>
+</tr>
+<tr>
+<td>禁组内攻击＋普通回复只占阅读机会</td>
+<td>1248</td>
+<td>1248</td>
+<td>49</td>
+<td>8</td>
+<td>1711</td>
+<td>1711</td>
+<td>86</td>
+<td>21</td>
+</tr>
+<tr>
+<td>固定进入概率＋普通回复只占阅读机会</td>
+<td>1397</td>
+<td>1367</td>
+<td>70</td>
+<td>12</td>
+<td>1337</td>
+<td>1281</td>
+<td>108</td>
+<td>15</td>
+</tr>
+</tbody>
+</table></div><p class="note"><em>每项均为 8,192 对场景中的群体指责合计减点名合计。每种环境的前两列为人场净差，分别数所有攻击者和至少攻击过一次外组的人。后两列为场数净差，分别数有晚期接力和有严格接力的场景。</em></p></figure>
+<p>固定进入概率采用各环境的校准值，除非表内另列概率。组合条件中，禁止组内攻击时一律改为沉默。普通回复只占阅读机会时，读者当次不发言。两种开场的合计、按种子分列的结果和区间见配套数据表。</p>
+<p><strong>两种环境的补充比较。</strong> 三项合用对晚期接力开场差的改变，在公共信息池比固定关系网大 1.099 个百分点。用表 13 中公共池的同时区间下限减去固定网的上限，再用公共池的上限减去固定网的下限，得到近似的保守范围 0.116 至 2.082 个百分点。这项事后比较包含两种环境各自校准的进入概率，不能把差别单独归因于网络结构。</p>
+</main></body></html>
